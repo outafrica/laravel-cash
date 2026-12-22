@@ -49,7 +49,9 @@ func fieldsOf(f *testing.F) ([]fieldOf, []string) {
 	return fields, values
 }
 
-var validE164 = regexp.MustCompile(`^\+[1-9][0-9]{6,19}$`)
+// validE164 sets no shortest length: E.164 sets none, and Google's data has valid numbers as short
+// as +43 1 114 in Vienna. The longest is a calling code and the 17 digits docs/answers.md allows.
+var validE164 = regexp.MustCompile(`^\+[1-9][0-9]{1,19}$`)
 
 // kindOf gives the kind of a field, from the service's options in its first currency.
 func kindOf(t *testing.T, at fieldOf) Kind {

@@ -467,6 +467,16 @@
   "why": "18 digits"
  },
  {
+  "service": "ke.xoom",
+  "field": "phone",
+  "value": "+43 1 114",
+  "valid": true,
+  "complete": true,
+  "can_complete": true,
+  "formatted": "+431114",
+  "why": "a short Vienna number, valid in Google's data: E.164 sets no shortest length. Found by fuzzing"
+ },
+ {
   "service": "ke.western_union",
   "field": "phone",
   "value": "",
