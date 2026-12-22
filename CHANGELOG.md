@@ -6,6 +6,7 @@
 - `options(country, currency, from)` lists the cash pickup services that pay out in a country and currency, with the fields to ask about the recipient.
 - `check(service, field, value, from)` checks a recipient's name, address, city, phone number or email address as it is typed, with the same answers in PHP, Go and Rust, and the Laravel rule `cash:<service>,<field>` and `Rules\Field` fail only when it isn't valid.
 - `stale(today)` and `php artisan cash:report` list the entries not checked against their source for over a year.
+- Angola: Western Union and Remitly.
 - Benin: Western Union, Remitly, WorldRemit and Xoom.
 - Botswana: Western Union, Remitly and WorldRemit.
 - Burkina Faso: Western Union, Remitly, WorldRemit and Xoom.

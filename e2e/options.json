@@ -517,5 +517,13 @@
   "services": [
    "sd.western_union"
   ]
+ },
+ {
+  "country": "AO",
+  "currency": "AOA",
+  "services": [
+   "ao.western_union",
+   "ao.remitly"
+  ]
  }
 ]
