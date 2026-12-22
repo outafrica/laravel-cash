@@ -58,6 +58,16 @@ Rules the maintainer set on 2026-12-22:
 
 - **Xoom** isn't listed: its calculator from the US offers AMD, EUR, USD and the page doesn't say which is paid out in cash.
 
+## Australia
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `au.western_union` Western Union | AUD | `name` (required) | none named for cash | [Send money to Australia](https://www.westernunion.com/us/en/send-money-to-australia.html) |
+| `au.remitly` Remitly | AUD | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Australia](https://www.remitly.com/us/en/money-transfer/send-money-to-australia) |
+| `au.xoom` Xoom | AUD | `name`, `address`, `phone` (required) | Ria | [Send money to Australia](https://www.xoom.com/australia/send-money) |
+
 ## Bahamas
 
 **Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.

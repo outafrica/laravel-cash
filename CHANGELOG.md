@@ -11,6 +11,7 @@
 - Angola: Western Union and Remitly.
 - Argentina: Western Union, Remitly, WorldRemit and Xoom.
 - Armenia: Remitly.
+- Australia: Western Union, Remitly and Xoom.
 - Bahamas: Western Union and Remitly.
 - Bahrain: Western Union, Remitly and Xoom.
 - Bangladesh: Western Union, Remitly, WorldRemit and Xoom.
