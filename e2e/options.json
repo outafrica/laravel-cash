@@ -1398,5 +1398,14 @@
   "services": [
    "sk.western_union"
   ]
+ },
+ {
+  "country": "DK",
+  "currency": "DKK",
+  "services": [
+   "dk.western_union",
+   "dk.remitly",
+   "dk.xoom"
+  ]
  }
 ]

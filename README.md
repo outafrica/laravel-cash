@@ -92,6 +92,7 @@ The services each country lists, read on the providers' own pages; [docs/data-so
 | Czechia | Western Union, Remitly |
 | Côte d'Ivoire | Western Union, Remitly, WorldRemit, Xoom |
 | Democratic Republic of the Congo | Western Union, Remitly, Xoom |
+| Denmark | Western Union, Remitly, Xoom |
 | Djibouti | Western Union, Remitly |
 | Dominica | Western Union |
 | Dominican Republic | Western Union, Remitly, WorldRemit |

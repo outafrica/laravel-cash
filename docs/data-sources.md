@@ -346,6 +346,16 @@ Rules the maintainer set on 2026-12-22:
 | `cd.remitly` Remitly | USD | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to the Democratic Republic of the Congo](https://www.remitly.com/us/en/money-transfer/send-money-to-dr-congo) |
 | `cd.xoom` Xoom | USD | `name`, `address`, `phone` (required) | Sofibanque, Malu Transfert | [Send money to the Democratic Republic of the Congo](https://www.xoom.com/democratic-republic-of-the-congo/send-money) |
 
+## Denmark
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `dk.western_union` Western Union | DKK | `name` (required) | none named for cash | [Send money to Denmark](https://www.westernunion.com/us/en/send-money-to-denmark.html) |
+| `dk.remitly` Remitly | DKK | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Denmark](https://www.remitly.com/us/en/money-transfer/send-money-to-denmark) |
+| `dk.xoom` Xoom | DKK | `name`, `address`, `phone` (required) | Ria | [Send money to Denmark](https://www.xoom.com/denmark/send-money) |
+
 ## Djibouti
 
 **Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.

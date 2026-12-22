@@ -40,6 +40,7 @@
 - Czechia: Western Union and Remitly.
 - Côte d'Ivoire: Western Union, Remitly, WorldRemit and Xoom.
 - Democratic Republic of the Congo: Western Union, Remitly and Xoom.
+- Denmark: Western Union, Remitly and Xoom.
 - Djibouti: Western Union and Remitly.
 - Dominica: Western Union.
 - Dominican Republic: Western Union, Remitly and WorldRemit.
