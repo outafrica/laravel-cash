@@ -1,0 +1,100 @@
+{
+    "country": "ER",
+    "services": [
+        {
+            "service": "er.western_union",
+            "network": "western_union",
+            "name": "Western Union",
+            "provider": "Western Union",
+            "currencies": [
+                "ERN"
+            ],
+            "partners": [],
+            "fields": [
+                {
+                    "name": "name",
+                    "kind": "full_name",
+                    "required": true,
+                    "label": "Receiver's name"
+                }
+            ],
+            "source": {
+                "name": "Western Union: send money to Eritrea. The page says receivers can pick up cash at a Western Union agent location in Eritrea, and Western Union's agent locator lists locations there; ERN is the only currency its calculator offers. The page names no receiver details for cash pickup: the name is required because the receiver collects with ID. No lengths are published.",
+                "url": "https://www.westernunion.com/us/en/send-money-to-eritrea.html",
+                "date": "2026-12-22"
+            }
+        },
+        {
+            "service": "er.remitly",
+            "network": "remitly",
+            "name": "Remitly",
+            "provider": "Remitly",
+            "currencies": [
+                "ERN"
+            ],
+            "partners": [],
+            "fields": [
+                {
+                    "name": "name",
+                    "kind": "full_name",
+                    "required": true,
+                    "label": "Full name as it appears on their ID"
+                },
+                {
+                    "name": "address",
+                    "kind": "address",
+                    "required": false,
+                    "label": "Address"
+                },
+                {
+                    "name": "phone",
+                    "kind": "phone",
+                    "required": false,
+                    "label": "Phone number"
+                }
+            ],
+            "source": {
+                "name": "Remitly: send money to Eritrea. Cash pickup is one of its delivery methods from the United States, received in ERN; the required details \"may include\" the full name as on the recipient's ID, their address and contact details such as a phone number. The pickup location is chosen in Remitly's own flow. No lengths are published.",
+                "url": "https://www.remitly.com/us/en/money-transfer/send-money-to-eritrea",
+                "date": "2026-12-22"
+            }
+        },
+        {
+            "service": "er.xoom",
+            "network": "xoom",
+            "name": "Xoom",
+            "provider": "PayPal",
+            "currencies": [
+                "ERN"
+            ],
+            "partners": [
+                "Himbol"
+            ],
+            "fields": [
+                {
+                    "name": "name",
+                    "kind": "full_name",
+                    "required": true,
+                    "label": "Recipient's name"
+                },
+                {
+                    "name": "address",
+                    "kind": "address",
+                    "required": true,
+                    "label": "Address"
+                },
+                {
+                    "name": "phone",
+                    "kind": "phone",
+                    "required": true,
+                    "label": "Phone number"
+                }
+            ],
+            "source": {
+                "name": "Xoom: send money to Eritrea. Cash pickup, USD to ERN, the only currency its calculator offers from the US; the recipient's name, address and phone number are asked for. No lengths are published.",
+                "url": "https://www.xoom.com/eritrea/send-money",
+                "date": "2026-12-22"
+            }
+        }
+    ]
+}

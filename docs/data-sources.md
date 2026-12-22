@@ -152,6 +152,16 @@ Rules the maintainer set on 2026-12-22:
 | `gq.western_union` Western Union | XAF | `name` (required) | none named for cash | [Send money to Equatorial Guinea](https://www.westernunion.com/us/en/send-money-to-equatorial-guinea.html) |
 | `gq.remitly` Remitly | XAF | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Equatorial Guinea](https://www.remitly.com/us/en/money-transfer/send-money-to-equatorial-guinea) |
 
+## Eritrea
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `er.western_union` Western Union | ERN | `name` (required) | none named for cash | [Send money to Eritrea](https://www.westernunion.com/us/en/send-money-to-eritrea.html) |
+| `er.remitly` Remitly | ERN | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Eritrea](https://www.remitly.com/us/en/money-transfer/send-money-to-eritrea) |
+| `er.xoom` Xoom | ERN | `name`, `address`, `phone` (required) | Himbol | [Send money to Eritrea](https://www.xoom.com/eritrea/send-money) |
+
 ## Ethiopia
 
 **Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.

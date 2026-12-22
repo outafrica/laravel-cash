@@ -559,5 +559,14 @@
    "sc.remitly",
    "sc.xoom"
   ]
+ },
+ {
+  "country": "ER",
+  "currency": "ERN",
+  "services": [
+   "er.western_union",
+   "er.remitly",
+   "er.xoom"
+  ]
  }
 ]

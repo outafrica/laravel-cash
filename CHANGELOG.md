@@ -20,6 +20,7 @@
 - Djibouti: Western Union and Remitly.
 - Egypt: Remitly.
 - Equatorial Guinea: Western Union and Remitly.
+- Eritrea: Western Union, Remitly and Xoom.
 - Ethiopia: Western Union, Remitly, WorldRemit and Xoom.
 - Gabon: Western Union, Remitly and Xoom.
 - Gambia: Western Union, Remitly, WorldRemit and Xoom.
