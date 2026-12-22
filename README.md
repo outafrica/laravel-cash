@@ -135,6 +135,7 @@ The services each country lists, read on the providers' own pages; [docs/data-so
 | India | Western Union, Remitly, Xoom |
 | Indonesia | Western Union, Remitly, WorldRemit, Xoom |
 | Iraq | Western Union |
+| Ireland | Western Union, Remitly, Xoom |
 | Israel | Remitly |
 | Italy | Western Union, Remitly, Xoom |
 | Jamaica | Western Union, Remitly, WorldRemit |

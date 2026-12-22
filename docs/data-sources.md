@@ -773,6 +773,16 @@ Rules the maintainer set on 2026-12-22:
 |---|---|---|---|---|
 | `iq.western_union` Western Union | IQD | `name` (required) | none named for cash | [Send money to Iraq](https://www.westernunion.com/us/en/send-money-to-iraq.html) |
 
+## Ireland
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `ie.western_union` Western Union | EUR | `name` (required) | none named for cash | [Send money to Ireland](https://www.westernunion.com/us/en/send-money-to-ireland.html) |
+| `ie.remitly` Remitly | EUR | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Ireland](https://www.remitly.com/us/en/money-transfer/send-money-to-ireland) |
+| `ie.xoom` Xoom | EUR | `name`, `address`, `phone` (required) | Ria | [Send money to Ireland](https://www.xoom.com/ireland/send-money) |
+
 ## Israel
 
 **Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.

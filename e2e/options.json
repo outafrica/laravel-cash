@@ -1655,5 +1655,14 @@
   "services": [
    "gu.western_union"
   ]
+ },
+ {
+  "country": "IE",
+  "currency": "EUR",
+  "services": [
+   "ie.western_union",
+   "ie.remitly",
+   "ie.xoom"
+  ]
  }
 ]
