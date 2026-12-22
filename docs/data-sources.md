@@ -1178,6 +1178,17 @@ Rules the maintainer set on 2026-12-22:
 | `ng.remitly` Remitly | NGN | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Nigeria](https://www.remitly.com/us/en/money-transfer/send-money-to-nigeria) |
 | `ng.xoom` Xoom | NGN | `name`, `address`, `phone` (required) | First Bank, Ecobank, Skye Bank | [Send money to Nigeria](https://www.xoom.com/nigeria/send-money) |
 
+## North Macedonia
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `mk.remitly` Remitly | EUR | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to North Macedonia](https://www.remitly.com/us/en/money-transfer/send-money-to-north-macedonia) |
+
+- **Western Union** isn't listed: its calculator offers MKD, EUR and the page doesn't say which is paid out in cash.
+- **Xoom** isn't listed: its calculator from the US offers EUR, USD and the page doesn't say which is paid out in cash.
+
 ## Norway
 
 **Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.

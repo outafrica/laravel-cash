@@ -176,6 +176,7 @@ The services each country lists, read on the providers' own pages; [docs/data-so
 | Nicaragua | Western Union, Remitly, WorldRemit, Xoom |
 | Niger | Western Union, Remitly, Xoom |
 | Nigeria | Western Union, Remitly, Xoom |
+| North Macedonia | Remitly |
 | Norway | Western Union, Xoom |
 | Oman | Western Union, Remitly, Xoom |
 | Pakistan | Western Union, Remitly, WorldRemit, Xoom |

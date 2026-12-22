@@ -1724,5 +1724,12 @@
   "services": [
    "mh.western_union"
   ]
+ },
+ {
+  "country": "MK",
+  "currency": "EUR",
+  "services": [
+   "mk.remitly"
+  ]
  }
 ]
