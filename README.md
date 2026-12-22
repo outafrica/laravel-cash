@@ -150,6 +150,7 @@ The services each country lists, read on the providers' own pages; [docs/data-so
 | Lesotho | Western Union, Remitly |
 | Liberia | Western Union, Remitly, Xoom |
 | Liechtenstein | Western Union |
+| Lithuania | Western Union, Remitly |
 | Luxembourg | Western Union, Remitly, Xoom |
 | Macao | Western Union |
 | Madagascar | Western Union, Remitly, Xoom |

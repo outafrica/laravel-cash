@@ -1693,5 +1693,13 @@
   "services": [
    "li.western_union"
   ]
+ },
+ {
+  "country": "LT",
+  "currency": "EUR",
+  "services": [
+   "lt.western_union",
+   "lt.remitly"
+  ]
  }
 ]
