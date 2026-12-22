@@ -1043,6 +1043,16 @@ Rules the maintainer set on 2026-12-22:
 | `pl.remitly` Remitly | PLN | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Poland](https://www.remitly.com/us/en/money-transfer/send-money-to-poland) |
 | `pl.xoom` Xoom | PLN | `name`, `address`, `phone` (required) | Poczta Polska | [Send money to Poland](https://www.xoom.com/poland/send-money) |
 
+## Portugal
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `pt.western_union` Western Union | EUR | `name` (required) | none named for cash | [Send money to Portugal](https://www.westernunion.com/us/en/send-money-to-portugal.html) |
+| `pt.remitly` Remitly | EUR | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Portugal](https://www.remitly.com/us/en/money-transfer/send-money-to-portugal) |
+| `pt.xoom` Xoom | EUR | `name`, `address`, `phone` (required) | Ria | [Send money to Portugal](https://www.xoom.com/portugal/send-money) |
+
 ## Qatar
 
 **Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.

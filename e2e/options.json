@@ -1457,5 +1457,14 @@
    "it.remitly",
    "it.xoom"
   ]
+ },
+ {
+  "country": "PT",
+  "currency": "EUR",
+  "services": [
+   "pt.western_union",
+   "pt.remitly",
+   "pt.xoom"
+  ]
  }
 ]
