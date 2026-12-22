@@ -308,6 +308,18 @@ Rules the maintainer set on 2026-12-22:
 | `gw.remitly` Remitly | XOF | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Guinea-Bissau](https://www.remitly.com/us/en/money-transfer/send-money-to-guinea-bissau) |
 | `gw.xoom` Xoom | XOF | `name`, `address`, `phone` (required) | Orabank | [Send money to Guinea-Bissau](https://www.xoom.com/guinea-bissau/send-money) |
 
+## Haiti
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `ht.western_union` Western Union | HTG | `name` (required) | none named for cash | [Send money to Haiti](https://www.westernunion.com/us/en/send-money-to-haiti.html) |
+| `ht.remitly` Remitly | USD | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Haiti](https://www.remitly.com/us/en/money-transfer/send-money-to-haiti) |
+| `ht.worldremit` WorldRemit | USD | `first_name`, `last_name`, `city`, `phone` mobile (required); `email` (optional) | Unitransfer | [Cash pickup in Haiti](https://www.worldremit.com/en/haiti/cash-pickup) |
+
+- **Xoom** isn't listed: its calculator from the US offers HTG, USD and the page doesn't say which is paid out in cash.
+
 ## India
 
 **Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.

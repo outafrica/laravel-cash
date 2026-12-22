@@ -910,5 +910,20 @@
   "services": [
    "do.worldremit"
   ]
+ },
+ {
+  "country": "HT",
+  "currency": "HTG",
+  "services": [
+   "ht.western_union"
+  ]
+ },
+ {
+  "country": "HT",
+  "currency": "USD",
+  "services": [
+   "ht.remitly",
+   "ht.worldremit"
+  ]
  }
 ]
