@@ -20,6 +20,7 @@ pub(crate) const FILES: &[&str] = &[
     include_str!("../data/cd.json"),
     include_str!("../data/ke.json"),
     include_str!("../data/rw.json"),
+    include_str!("../data/so.json"),
     include_str!("../data/tz.json"),
     include_str!("../data/ug.json"),
 ];

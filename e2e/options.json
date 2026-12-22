@@ -225,5 +225,19 @@
    "cd.remitly",
    "cd.xoom"
   ]
+ },
+ {
+  "country": "SO",
+  "currency": "SOS",
+  "services": [
+   "so.remitly"
+  ]
+ },
+ {
+  "country": "SO",
+  "currency": "USD",
+  "services": [
+   "so.worldremit"
+  ]
  }
 ]

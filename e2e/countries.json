@@ -5,6 +5,7 @@
    "CD",
    "KE",
    "RW",
+   "SO",
    "TZ",
    "UG"
   ],
@@ -26,7 +27,8 @@
  {
   "currency": "USD",
   "countries": [
-   "CD"
+   "CD",
+   "SO"
   ],
   "why": "No service pays out US dollars yet."
  },
