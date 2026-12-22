@@ -24,6 +24,7 @@
 - Brunei: Western Union and Remitly.
 - Burkina Faso: Western Union, Remitly, WorldRemit and Xoom.
 - Burundi: Remitly and Xoom.
+- Cabo Verde: Western Union and Remitly.
 - Cambodia: Western Union, Remitly and WorldRemit.
 - Cameroon: Western Union, Remitly, WorldRemit and Xoom.
 - Central African Republic: Western Union.

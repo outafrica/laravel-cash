@@ -184,6 +184,15 @@ Rules the maintainer set on 2026-12-22:
 
 - **Western Union** isn't listed: its calculator offers BIF, USD and the page doesn't say which is paid out in cash.
 
+## Cabo Verde
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `cv.western_union` Western Union | CVE | `name` (required) | none named for cash | [Send money to Cabo Verde](https://www.westernunion.com/us/en/send-money-to-cape-verde.html) |
+| `cv.remitly` Remitly | CVE | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Cabo Verde](https://www.remitly.com/us/en/money-transfer/send-money-to-cabo-verde) |
+
 ## Cambodia
 
 **Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.

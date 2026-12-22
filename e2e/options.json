@@ -1305,5 +1305,13 @@
   "services": [
    "uy.remitly"
   ]
+ },
+ {
+  "country": "CV",
+  "currency": "CVE",
+  "services": [
+   "cv.western_union",
+   "cv.remitly"
+  ]
  }
 ]
