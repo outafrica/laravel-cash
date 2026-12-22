@@ -302,5 +302,14 @@
    "cg.remitly",
    "cg.worldremit"
   ]
+ },
+ {
+  "country": "BW",
+  "currency": "BWP",
+  "services": [
+   "bw.western_union",
+   "bw.remitly",
+   "bw.worldremit"
+  ]
  }
 ]
