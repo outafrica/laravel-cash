@@ -249,5 +249,14 @@
    "et.worldremit",
    "et.xoom"
   ]
+ },
+ {
+  "country": "ZM",
+  "currency": "ZMW",
+  "services": [
+   "zm.western_union",
+   "zm.remitly",
+   "zm.xoom"
+  ]
  }
 ]

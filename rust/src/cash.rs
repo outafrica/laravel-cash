@@ -24,6 +24,7 @@ pub(crate) const FILES: &[&str] = &[
     include_str!("../data/so.json"),
     include_str!("../data/tz.json"),
     include_str!("../data/ug.json"),
+    include_str!("../data/zm.json"),
 ];
 
 /// What a name may hold: letters, marks, digits, spaces and `'’-.,`.
