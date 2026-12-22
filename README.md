@@ -80,6 +80,7 @@ The services each country lists, read on the providers' own pages; [docs/data-so
 | Bosnia and Herzegovina | Western Union, Remitly, Xoom |
 | Botswana | Western Union, Remitly, WorldRemit |
 | Brazil | Western Union |
+| British Virgin Islands | Western Union |
 | Brunei | Western Union, Remitly |
 | Burkina Faso | Western Union, Remitly, WorldRemit, Xoom |
 | Burundi | Remitly, Xoom |

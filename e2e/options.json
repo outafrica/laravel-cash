@@ -1839,5 +1839,12 @@
   "services": [
    "vc.western_union"
   ]
+ },
+ {
+  "country": "VG",
+  "currency": "USD",
+  "services": [
+   "vg.western_union"
+  ]
  }
 ]

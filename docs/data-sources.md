@@ -217,6 +217,14 @@ Rules the maintainer set on 2026-12-22:
 |---|---|---|---|---|
 | `br.western_union` Western Union | BRL | `name` (required) | none named for cash | [Send money to Brazil](https://www.westernunion.com/us/en/send-money-to-brazil.html) |
 
+## British Virgin Islands
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `vg.western_union` Western Union | USD | `name` (required) | none named for cash | [Send money to the British Virgin Islands](https://www.westernunion.com/us/en/send-money-to-british-virgin-islands.html) |
+
 ## Brunei
 
 **Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
