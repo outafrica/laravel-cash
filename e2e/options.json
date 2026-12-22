@@ -1504,5 +1504,13 @@
    "at.western_union",
    "at.xoom"
   ]
+ },
+ {
+  "country": "BE",
+  "currency": "EUR",
+  "services": [
+   "be.western_union",
+   "be.xoom"
+  ]
  }
 ]

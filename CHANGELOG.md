@@ -17,6 +17,7 @@
 - Bahrain: Western Union, Remitly and Xoom.
 - Bangladesh: Western Union, Remitly, WorldRemit and Xoom.
 - Barbados: Western Union.
+- Belgium: Western Union and Xoom.
 - Belize: Western Union.
 - Benin: Western Union, Remitly, WorldRemit and Xoom.
 - Bhutan: Western Union, Remitly and Xoom.

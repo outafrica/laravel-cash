@@ -115,6 +115,15 @@ Rules the maintainer set on 2026-12-22:
 |---|---|---|---|---|
 | `bb.western_union` Western Union | BBD | `name` (required) | none named for cash | [Send money to Barbados](https://www.westernunion.com/us/en/send-money-to-barbados.html) |
 
+## Belgium
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `be.western_union` Western Union | EUR | `name` (required) | none named for cash | [Send money to Belgium](https://www.westernunion.com/us/en/send-money-to-belgium.html) |
+| `be.xoom` Xoom | EUR | `name`, `address`, `phone` (required) | Ria | [Send money to Belgium](https://www.xoom.com/belgium/send-money) |
+
 ## Belize
 
 **Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
