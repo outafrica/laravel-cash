@@ -444,5 +444,12 @@
    "td.western_union",
    "td.xoom"
   ]
+ },
+ {
+  "country": "CF",
+  "currency": "XAF",
+  "services": [
+   "cf.western_union"
+  ]
  }
 ]
