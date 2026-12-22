@@ -48,7 +48,7 @@ The example shows the shape only; its values aren't data.
 | `name`, `provider` | As the provider writes them. |
 | `currencies` | The ISO 4217 currencies the service pays out in cash in this country. |
 | `partners` | The companies whose agents pay the cash, as the provider's pages name them. Empty when they name none, or when the provider's own agents pay. |
-| `fields` | What the user types about the recipient, in order, as in [answers.md](answers.md). `min_length` and `max_length` are left out for a `phone` field, and left out otherwise means no limit. Where the provider documents no exact rule, the loosest rule its documents allow, and the source's `name` says so. |
+| `fields` | What the user types about the recipient, in order, as in [answers.md](answers.md). `min_length` and `max_length` are left out for a `phone` or `email` field, and left out otherwise means no limit. `mobile` is given, as true, only for a phone field the provider needs to be a mobile. Where the provider documents no exact rule, the loosest rule its documents allow, and the source's `name` says so. |
 | `source` | Where the service and its fields come from. |
 | `routes` | Left out, or the sending countries for which the provider's own pages show different recipient fields: each with `from`, a list of two-letter countries, the whole list of `fields` on that route, and its own `source`. |
 
@@ -62,5 +62,6 @@ Each language's tests read every file and fail when:
 - the country, a currency or a route's sending country isn't laravel-country-utils', or the file's name doesn't match its country;
 - a service code is repeated, or doesn't start with its country and end with its network;
 - a field name is repeated within a service's or a route's fields, or a sending country is in two of a service's routes;
-- a `phone` field has a length, or a length isn't a whole number from 1, or `min_length` is over `max_length`;
+- a `phone` or `email` field has a length, a field other than `phone` has `mobile`, a length isn't a whole number from 1, or `min_length` is over `max_length`;
+- a service has no required name: a `full_name`, or a `first_name` and a `last_name`;
 - a source has no `name`, an `url` that isn't `https`, or a `date` that isn't a real day, not in the future.

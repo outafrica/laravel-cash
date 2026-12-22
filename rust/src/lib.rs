@@ -1,9 +1,11 @@
 //! The fields a cash pickup payout needs, and checks for them, with the same answers as the PHP
 //! and Go packages. See docs/answers.md.
 
+mod answer;
 mod cash;
 
-pub use cash::countries;
+pub use answer::{Answer, Field, Kind, PayoutOption, Reason, Source, StaleEntry, Warning};
+pub use cash::{Error, check, countries, options, stale};
 
 #[cfg(test)]
 mod tests {

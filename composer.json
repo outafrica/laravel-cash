@@ -5,13 +5,19 @@
     "license": "MIT",
     "homepage": "https://github.com/outafrica/laravel-cash",
     "support": {
-        "issues": "https://github.com/outafrica/laravel-cash/issues", "source": "https://github.com/outafrica/laravel-cash", "security": "https://github.com/outafrica/laravel-cash/security/policy"
+        "issues": "https://github.com/outafrica/laravel-cash/issues",
+        "source": "https://github.com/outafrica/laravel-cash",
+        "security": "https://github.com/outafrica/laravel-cash/security/policy"
     },
     "require": {
-        "php": "^8.3", "illuminate/support": "^12.0 || ^13.0"
+        "php": "^8.3",
+        "illuminate/support": "^12.0 || ^13.0",
+        "outafrica/laravel-country-utils": "^0.5.1"
     },
     "require-dev": {
-        "orchestra/testbench": "^10.0 || ^11.0", "larastan/larastan": "^3.16", "laravel/pint": "^1.33"
+        "orchestra/testbench": "^10.0 || ^11.0",
+        "larastan/larastan": "^3.16",
+        "laravel/pint": "^1.33"
     },
     "autoload": {
         "psr-4": {
@@ -24,7 +30,9 @@
         }
     },
     "scripts": {
-        "test": "phpunit", "analyse": "phpstan analyse --no-progress --memory-limit=1G", "format": "pint"
+        "test": "phpunit",
+        "analyse": "phpstan analyse --no-progress --memory-limit=1G",
+        "format": "pint"
     },
     "config": {
         "sort-packages": true

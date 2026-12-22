@@ -1,0 +1,240 @@
+{
+    "country": "KE",
+    "services": [
+        {
+            "service": "ke.western_union",
+            "network": "western_union",
+            "name": "Western Union",
+            "provider": "Western Union",
+            "currencies": [
+                "KES",
+                "XYZ"
+            ],
+            "partners": [],
+            "fields": [
+                {
+                    "name": "name",
+                    "kind": "full_name",
+                    "required": true,
+                    "label": "Receiver's name"
+                },
+                {
+                    "name": "address",
+                    "kind": "address",
+                    "required": false,
+                    "label": "Address"
+                },
+                {
+                    "name": "phone",
+                    "kind": "phone",
+                    "required": false,
+                    "label": "Phone number",
+                    "max_length": 15
+                },
+                {
+                    "name": "city",
+                    "kind": "city",
+                    "required": false,
+                    "label": "City or state"
+                }
+            ],
+            "source": {
+                "name": "Western Union: send money to Kenya. Cash pickup at more than 6,900 agent locations, USD to KES; the receiver's details are \"such as address, phone number, city or state\", so none of those is required here. The page names no name field: it is required because the receiver collects with ID. No lengths are published.",
+                "url": "https://www.westernunion.com/us/en/send-money-to-kenya.html",
+                "date": "2026-02-30"
+            }
+        },
+        {
+            "service": "ke.remitly",
+            "network": "Remitly",
+            "name": "Remitly",
+            "provider": "Remitly",
+            "currencies": [
+                "KES"
+            ],
+            "partners": [],
+            "fields": [
+                {
+                    "name": "name",
+                    "kind": "full_name",
+                    "required": false,
+                    "label": "Full name as it appears on their ID"
+                },
+                {
+                    "name": "address",
+                    "kind": "address",
+                    "required": false,
+                    "label": "Address"
+                },
+                {
+                    "name": "phone",
+                    "kind": "phone",
+                    "required": false,
+                    "label": "Phone number"
+                }
+            ],
+            "source": {
+                "name": "Remitly: send money to Kenya. Cash pickup, received in KES; the required details \"may include\" the full name as on the recipient's ID, their address and contact details such as a phone number. The pickup location is chosen in Remitly's own flow. No lengths are published.",
+                "url": "http://www.remitly.com/",
+                "date": "2026-12-22"
+            }
+        },
+        {
+            "service": "ke.worldremit",
+            "network": "worldremit",
+            "name": "WorldRemit",
+            "provider": "WorldRemit",
+            "currencies": [
+                "KES"
+            ],
+            "partners": [
+                ""
+            ],
+            "fields": [
+                {
+                    "name": "first_name",
+                    "kind": "first_name",
+                    "required": true,
+                    "label": "First name"
+                },
+                {
+                    "name": "last_name",
+                    "kind": "last_name",
+                    "required": true,
+                    "label": "Last name"
+                },
+                {
+                    "name": "last_name",
+                    "kind": "last_name",
+                    "required": true,
+                    "label": "Last name"
+                },
+                {
+                    "name": "city",
+                    "kind": "city",
+                    "required": true,
+                    "label": "City",
+                    "min_length": 0
+                },
+                {
+                    "name": "phone",
+                    "kind": "phone",
+                    "required": true,
+                    "label": "Mobile number",
+                    "mobile": true
+                },
+                {
+                    "name": "email",
+                    "kind": "email",
+                    "required": false,
+                    "label": "Email",
+                    "mobile": true
+                }
+            ],
+            "source": {
+                "name": "WorldRemit: cash pickup in Kenya, \"Kenyan Shillings (KES) only\". The receiver's first and last name, matching their photo ID; their city; a mobile number for the SMS with the reference number; email optional. The sending reason it also asks is left out, as a compliance detail. No lengths are published.",
+                "url": "https://www.worldremit.com/en/kenya/cash-pickup",
+                "date": "2026-12-22"
+            }
+        },
+        {
+            "service": "ke.xoom",
+            "network": "xoom",
+            "name": "Xoom",
+            "provider": "PayPal",
+            "currencies": [
+                "KES"
+            ],
+            "partners": [
+                "Kenya Commercial Bank",
+                "Kenya Post Office Savings Bank"
+            ],
+            "fields": [
+                {
+                    "name": "name",
+                    "kind": "full_name",
+                    "required": true,
+                    "label": "Recipient's name"
+                },
+                {
+                    "name": "address",
+                    "kind": "address",
+                    "required": true,
+                    "label": "Address"
+                },
+                {
+                    "name": "phone",
+                    "kind": "phone",
+                    "required": true,
+                    "label": "Phone number"
+                }
+            ],
+            "source": {
+                "name": "Xoom: send money to Kenya. Cash pickup at locations including Kenya Commercial Bank and Kenya Post Office Savings Bank, in KES from USD, CAD, GBP, EUR and AUD; \"Provide your recipient's name, address, and phone number.\" No lengths are published.",
+                "url": "https://www.xoom.com/kenya/send-money",
+                "date": "2026-12-22"
+            },
+            "routes": [
+                {
+                    "from": [
+                        "US",
+                        "XX"
+                    ],
+                    "fields": [
+                        {
+                            "name": "name",
+                            "kind": "full_name",
+                            "required": true,
+                            "label": "Name"
+                        }
+                    ],
+                    "source": {
+                        "name": "A page",
+                        "url": "https://www.xoom.com/",
+                        "date": "2026-12-22"
+                    }
+                },
+                {
+                    "from": [
+                        "US"
+                    ],
+                    "fields": [],
+                    "source": {
+                        "name": "",
+                        "url": "https://www.xoom.com/",
+                        "date": "2999-01-01"
+                    }
+                }
+            ]
+        },
+        {
+            "service": "ke.xoom",
+            "network": "xoom",
+            "name": "Xoom",
+            "provider": "PayPal",
+            "currencies": [
+                "KES"
+            ],
+            "partners": [
+                "Kenya Commercial Bank",
+                "Kenya Post Office Savings Bank"
+            ],
+            "fields": [
+                {
+                    "name": "Phone",
+                    "kind": "id_type",
+                    "required": "yes",
+                    "label": "",
+                    "min_length": 5,
+                    "max_length": 2
+                }
+            ],
+            "source": {
+                "name": "Xoom: send money to Kenya. Cash pickup at locations including Kenya Commercial Bank and Kenya Post Office Savings Bank, in KES from USD, CAD, GBP, EUR and AUD; \"Provide your recipient's name, address, and phone number.\" No lengths are published.",
+                "url": "https://www.xoom.com/kenya/send-money",
+                "date": "2026-12-22"
+            },
+            "telcos": []
+        }
+    ]
+}
