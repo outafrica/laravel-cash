@@ -1086,6 +1086,14 @@ Rules the maintainer set on 2026-12-22:
 | `sg.western_union` Western Union | SGD | `name` (required) | none named for cash | [Send money to Singapore](https://www.westernunion.com/us/en/send-money-to-singapore.html) |
 | `sg.xoom` Xoom | SGD | `name`, `address`, `phone` (required) | BKK Forex, Ameertech, Mass Express and Remittance and Exchange | [Send money to Singapore](https://www.xoom.com/singapore/send-money) |
 
+## Slovakia
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `sk.western_union` Western Union | EUR | `name` (required) | none named for cash | [Send money to Slovakia](https://www.westernunion.com/us/en/send-money-to-slovakia.html) |
+
 ## Solomon Islands
 
 **Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
