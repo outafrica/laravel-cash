@@ -282,6 +282,18 @@ Rules the maintainer set on 2026-12-22:
 |---|---|---|---|---|
 | `ck.western_union` Western Union | NZD | `name` (required) | none named for cash | [Send money to Cook Islands](https://www.westernunion.com/us/en/send-money-to-cook-islands.html) |
 
+## Costa Rica
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `cr.remitly` Remitly | CRC | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Costa Rica](https://www.remitly.com/us/en/money-transfer/send-money-to-costa-rica) |
+| `cr.worldremit` WorldRemit | CRC, USD | `first_name`, `last_name`, `city`, `phone` mobile (required); `email` (optional) | Teledolar | [Cash pickup in Costa Rica](https://www.worldremit.com/en/costa-rica/cash-pickup) |
+
+- **Western Union** isn't listed: its calculator offers CRC, USD and the page doesn't say which is paid out in cash.
+- **Xoom** isn't listed: its calculator from the US offers CRC, USD and the page doesn't say which is paid out in cash.
+
 ## Côte d'Ivoire
 
 **Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.

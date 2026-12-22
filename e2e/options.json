@@ -1320,5 +1320,20 @@
   "services": [
    "kw.western_union"
   ]
+ },
+ {
+  "country": "CR",
+  "currency": "CRC",
+  "services": [
+   "cr.remitly",
+   "cr.worldremit"
+  ]
+ },
+ {
+  "country": "CR",
+  "currency": "USD",
+  "services": [
+   "cr.worldremit"
+  ]
  }
 ]

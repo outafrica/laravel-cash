@@ -29,6 +29,7 @@
    "CM",
    "CN",
    "CO",
+   "CR",
    "CV",
    "DJ",
    "DM",
@@ -146,6 +147,7 @@
   "currency": "USD",
   "countries": [
    "CD",
+   "CR",
    "DO",
    "EC",
    "EG",

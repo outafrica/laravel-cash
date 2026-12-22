@@ -34,6 +34,7 @@
 - Colombia: Western Union, Remitly, WorldRemit and Xoom.
 - Comoros: Western Union, Remitly and Xoom.
 - Cook Islands: Western Union.
+- Costa Rica: Remitly and WorldRemit.
 - Côte d'Ivoire: Western Union, Remitly, WorldRemit and Xoom.
 - Democratic Republic of the Congo: Western Union, Remitly and Xoom.
 - Djibouti: Western Union and Remitly.
