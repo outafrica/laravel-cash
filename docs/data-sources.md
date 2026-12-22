@@ -150,6 +150,17 @@ Rules the maintainer set on 2026-12-22:
 
 - **Western Union** isn't listed: its calculator offers RWF, USD and the page doesn't say which is paid out in cash.
 
+## Senegal
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `sn.western_union` Western Union | XOF | `name` (required) | none named for cash | [Send money to Senegal](https://www.westernunion.com/us/en/send-money-to-senegal.html) |
+| `sn.remitly` Remitly | XOF | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Senegal](https://www.remitly.com/us/en/money-transfer/send-money-to-senegal) |
+| `sn.worldremit` WorldRemit | XOF | `first_name`, `last_name`, `city`, `phone` mobile (required); `email` (optional) | ATPS, Joni Joni, CPS, Wizall, Cofina, Wafacash, OraBank, Banque Regionale De Marches, FDEA, Coopec Microfinance | [Cash pickup in Senegal](https://www.worldremit.com/en/senegal/cash-pickup) |
+| `sn.xoom` Xoom | XOF | `name`, `address`, `phone` (required) | Ecobank, UBA, Credit Agricole | [Send money to Senegal](https://www.xoom.com/senegal/send-money) |
+
 ## Sierra Leone
 
 **Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.

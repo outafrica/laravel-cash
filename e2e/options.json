@@ -349,5 +349,15 @@
    "gm.worldremit",
    "gm.xoom"
   ]
+ },
+ {
+  "country": "SN",
+  "currency": "XOF",
+  "services": [
+   "sn.western_union",
+   "sn.remitly",
+   "sn.worldremit",
+   "sn.xoom"
+  ]
  }
 ]
