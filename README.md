@@ -103,6 +103,7 @@ The services each country lists, read on the providers' own pages; [docs/data-so
 | Niger | Western Union, Remitly, Xoom |
 | Nigeria | Western Union, Remitly, Xoom |
 | Pakistan | Western Union, Remitly, WorldRemit, Xoom |
+| Philippines | Western Union, Remitly, WorldRemit |
 | Republic of the Congo | Western Union, Remitly, WorldRemit |
 | Rwanda | Remitly, WorldRemit, Xoom |
 | Senegal | Western Union, Remitly, WorldRemit, Xoom |

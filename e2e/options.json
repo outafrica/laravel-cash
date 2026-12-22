@@ -714,5 +714,21 @@
    "mm.western_union",
    "mm.remitly"
   ]
+ },
+ {
+  "country": "PH",
+  "currency": "PHP",
+  "services": [
+   "ph.western_union",
+   "ph.remitly",
+   "ph.worldremit"
+  ]
+ },
+ {
+  "country": "PH",
+  "currency": "USD",
+  "services": [
+   "ph.worldremit"
+  ]
  }
 ]

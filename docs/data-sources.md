@@ -468,6 +468,18 @@ Rules the maintainer set on 2026-12-22:
 | `pk.worldremit` WorldRemit | PKR | `first_name`, `last_name`, `city`, `phone` mobile (required); `email` (optional) | Allied Bank, Bank Al Habib, U Microfinance Bank, MCB, National Bank of Pakistan, The Bank of Punjab | [Cash pickup in Pakistan](https://www.worldremit.com/en/pakistan/cash-pickup) |
 | `pk.xoom` Xoom | PKR | `name`, `address`, `phone` (required) | Bank Alfalah, UBL, MCB, Allied Bank | [Send money to Pakistan](https://www.xoom.com/pakistan/send-money) |
 
+## Philippines
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `ph.western_union` Western Union | PHP | `name` (required) | none named for cash | [Send money to Philippines](https://www.westernunion.com/us/en/send-money-to-philippines.html) |
+| `ph.remitly` Remitly | PHP | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Philippines](https://www.remitly.com/us/en/money-transfer/send-money-to-philippines) |
+| `ph.worldremit` WorldRemit | PHP, USD | `first_name`, `last_name`, `city`, `phone` mobile (required); `email` (optional) | Metrobank, Pera Hub, PSBank, BDO Unibank, SM Department Stores, SM Business Services, Waltermart Malls, Servicio, BDO Network Bank, RD Pawnshop, Villarica Pawnshop, M. Lhuillier, Palawan Pawnshop, LBC, Cebuana Lhuillier, TrueMoney | [Cash pickup in Philippines](https://www.worldremit.com/en/philippines/cash-pickup) |
+
+- **Xoom** isn't listed: its calculator from the US offers PHP, USD and the page doesn't say which is paid out in cash.
+
 ## Republic of the Congo
 
 **Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
