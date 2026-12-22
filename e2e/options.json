@@ -762,5 +762,13 @@
   "services": [
    "tl.remitly"
   ]
+ },
+ {
+  "country": "BN",
+  "currency": "BND",
+  "services": [
+   "bn.western_union",
+   "bn.remitly"
+  ]
  }
 ]
