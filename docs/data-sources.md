@@ -37,6 +37,16 @@ Rules the maintainer set on 2026-12-22:
 
 - **Xoom** isn't listed: its calculator from the US offers AMD, EUR, USD and the page doesn't say which is paid out in cash.
 
+## Bahrain
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `bh.western_union` Western Union | BHD | `name` (required) | none named for cash | [Send money to Bahrain](https://www.westernunion.com/us/en/send-money-to-bahrain.html) |
+| `bh.remitly` Remitly | BHD | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Bahrain](https://www.remitly.com/us/en/money-transfer/send-money-to-bahrain) |
+| `bh.xoom` Xoom | BHD | `name`, `address`, `phone` (required) | Zenjex | [Send money to Bahrain](https://www.xoom.com/bahrain/send-money) |
+
 ## Bangladesh
 
 **Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.

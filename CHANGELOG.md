@@ -9,6 +9,7 @@
 - Afghanistan: Western Union.
 - Angola: Western Union and Remitly.
 - Armenia: Remitly.
+- Bahrain: Western Union, Remitly and Xoom.
 - Bangladesh: Western Union, Remitly, WorldRemit and Xoom.
 - Benin: Western Union, Remitly, WorldRemit and Xoom.
 - Bhutan: Western Union, Remitly and Xoom.

@@ -869,5 +869,14 @@
    "lb.remitly",
    "lb.worldremit"
   ]
+ },
+ {
+  "country": "BH",
+  "currency": "BHD",
+  "services": [
+   "bh.western_union",
+   "bh.remitly",
+   "bh.xoom"
+  ]
  }
 ]
