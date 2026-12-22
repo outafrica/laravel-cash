@@ -1062,5 +1062,13 @@
    "jp.western_union",
    "jp.remitly"
   ]
+ },
+ {
+  "country": "BS",
+  "currency": "BSD",
+  "services": [
+   "bs.western_union",
+   "bs.remitly"
+  ]
  }
 ]

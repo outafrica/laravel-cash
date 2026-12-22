@@ -61,6 +61,7 @@ The services each country lists, read on the providers' own pages; [docs/data-so
 | Afghanistan | Western Union |
 | Angola | Western Union, Remitly |
 | Armenia | Remitly |
+| Bahamas | Western Union, Remitly |
 | Bahrain | Western Union, Remitly, Xoom |
 | Bangladesh | Western Union, Remitly, WorldRemit, Xoom |
 | Belize | Western Union |
