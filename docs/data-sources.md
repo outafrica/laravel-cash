@@ -139,6 +139,16 @@ Rules the maintainer set on 2026-12-22:
 
 - **Western Union** isn't listed: its calculator offers RWF, USD and the page doesn't say which is paid out in cash.
 
+## Sierra Leone
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `sl.western_union` Western Union | SLE | `name` (required) | none named for cash | [Send money to Sierra Leone](https://www.westernunion.com/us/en/send-money-to-sierra-leone.html) |
+| `sl.remitly` Remitly | SLE | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Sierra Leone](https://www.remitly.com/us/en/money-transfer/send-money-to-sierra-leone) |
+| `sl.worldremit` WorldRemit | SLE | `first_name`, `last_name`, `city`, `phone` mobile (required); `email` (optional) | Afro International | [Cash pickup in Sierra Leone](https://www.worldremit.com/en/sierra-leone/cash-pickup) |
+
 ## Somalia
 
 **Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.

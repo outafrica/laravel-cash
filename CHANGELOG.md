@@ -18,6 +18,7 @@
 - Mozambique: Western Union and Remitly.
 - Republic of the Congo: Western Union, Remitly and WorldRemit.
 - Rwanda: Remitly, WorldRemit and Xoom.
+- Sierra Leone: Western Union, Remitly and WorldRemit.
 - Somalia: Remitly and WorldRemit.
 - Tanzania: Western Union, Remitly, WorldRemit and Xoom.
 - Uganda: Western Union, Remitly, WorldRemit and Xoom.

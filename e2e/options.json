@@ -330,5 +330,14 @@
    "lr.remitly",
    "lr.xoom"
   ]
+ },
+ {
+  "country": "SL",
+  "currency": "SLE",
+  "services": [
+   "sl.western_union",
+   "sl.remitly",
+   "sl.worldremit"
+  ]
  }
 ]
