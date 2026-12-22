@@ -96,6 +96,17 @@ Rules the maintainer set on 2026-12-22:
 | `gh.worldremit` WorldRemit | GHS | `first_name`, `last_name`, `city`, `phone` mobile (required); `email` (optional) | Access Bank (Gh) Ltd, ADB Bank Gh Ltd, Apex Bank Gh Ltd, Consolidated Bank Ghana Ltd, Ecobank (Gh) Ltd, FBNBank Ghana Ltd, Fidelity Bank Ghana Ltd, First Atlantic Bank Ltd, GCB Bank Ltd, Golden Link, Guaranty Trust (Gh) Ltd, Omnibank Ghana Ltd, Prudential Bank Ltd, Republic Bank (Gh) Ltd, Sinapi Aba, United Bank for Africa, Universal Merchant Bank, Zenith Bank Limited | [Cash pickup in Ghana](https://www.worldremit.com/en/ghana/cash-pickup) |
 | `gh.xoom` Xoom | GHS | `name`, `address`, `phone` (required) | Ecobank, Unibank, Access | [Send money to Ghana](https://www.xoom.com/ghana/send-money) |
 
+## Guinea
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `gn.western_union` Western Union | GNF | `name` (required) | none named for cash | [Send money to Guinea](https://www.westernunion.com/us/en/send-money-to-guinea.html) |
+| `gn.remitly` Remitly | GNF | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Guinea](https://www.remitly.com/us/en/money-transfer/send-money-to-guinea) |
+| `gn.worldremit` WorldRemit | GNF | `first_name`, `last_name`, `city`, `phone` mobile (required); `email` (optional) | Afro International | [Cash pickup in Guinea](https://www.worldremit.com/en/guinea-conakry/cash-pickup) |
+| `gn.xoom` Xoom | GNF | `name`, `address`, `phone` (required) | Jalloh, Wely Transfert, Afro International | [Send money to Guinea](https://www.xoom.com/guinea/send-money) |
+
 ## Kenya
 
 **Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them.

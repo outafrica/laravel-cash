@@ -388,5 +388,15 @@
    "bf.worldremit",
    "bf.xoom"
   ]
+ },
+ {
+  "country": "GN",
+  "currency": "GNF",
+  "services": [
+   "gn.western_union",
+   "gn.remitly",
+   "gn.worldremit",
+   "gn.xoom"
+  ]
  }
 ]
