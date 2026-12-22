@@ -476,5 +476,12 @@
    "dj.western_union",
    "dj.remitly"
   ]
+ },
+ {
+  "country": "MR",
+  "currency": "MRU",
+  "services": [
+   "mr.remitly"
+  ]
  }
 ]
