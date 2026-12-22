@@ -33,6 +33,7 @@
 - Lesotho: Western Union and Remitly.
 - Liberia: Western Union, Remitly and Xoom.
 - Madagascar: Western Union, Remitly and Xoom.
+- Maldives: Western Union.
 - Mali: Western Union, Remitly and Xoom.
 - Mauritania: Remitly.
 - Mauritius: Western Union, Remitly and Xoom.
