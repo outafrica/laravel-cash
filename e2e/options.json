@@ -853,5 +853,12 @@
   "services": [
    "tj.western_union"
   ]
+ },
+ {
+  "country": "AM",
+  "currency": "EUR",
+  "services": [
+   "am.remitly"
+  ]
  }
 ]

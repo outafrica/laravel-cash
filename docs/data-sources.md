@@ -27,6 +27,16 @@ Rules the maintainer set on 2026-12-22:
 | `ao.western_union` Western Union | AOA | `name` (required) | none named for cash | [Send money to Angola](https://www.westernunion.com/us/en/send-money-to-angola.html) |
 | `ao.remitly` Remitly | AOA | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Angola](https://www.remitly.com/us/en/money-transfer/send-money-to-angola) |
 
+## Armenia
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `am.remitly` Remitly | EUR | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Armenia](https://www.remitly.com/us/en/money-transfer/send-money-to-armenia) |
+
+- **Xoom** isn't listed: its calculator from the US offers AMD, EUR, USD and the page doesn't say which is paid out in cash.
+
 ## Bangladesh
 
 **Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
