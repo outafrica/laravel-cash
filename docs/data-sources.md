@@ -224,6 +224,18 @@ Rules the maintainer set on 2026-12-22:
 | `td.western_union` Western Union | XAF | `name` (required) | none named for cash | [Send money to Chad](https://www.westernunion.com/us/en/send-money-to-chad.html) |
 | `td.xoom` Xoom | XAF | `name`, `address`, `phone` (required) | Orabank Chad, Express Union SA, United Bank For Africa Tchad | [Send money to Chad](https://www.xoom.com/chad/send-money) |
 
+## Chile
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `cl.western_union` Western Union | CLP | `name` (required) | none named for cash | [Send money to Chile](https://www.westernunion.com/us/en/send-money-to-chile.html) |
+| `cl.remitly` Remitly | CLP | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Chile](https://www.remitly.com/us/en/money-transfer/send-money-to-chile) |
+| `cl.worldremit` WorldRemit | CLP | `first_name`, `last_name`, `city`, `phone` mobile (required); `email` (optional) | Interservice | [Cash pickup in Chile](https://www.worldremit.com/en/chile/cash-pickup) |
+
+- **Xoom** isn't listed: its calculator from the US offers CLP, USD and the page doesn't say which is paid out in cash.
+
 ## China
 
 **Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.

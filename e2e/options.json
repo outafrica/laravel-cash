@@ -1265,5 +1265,14 @@
    "pa.remitly",
    "pa.worldremit"
   ]
+ },
+ {
+  "country": "CL",
+  "currency": "CLP",
+  "services": [
+   "cl.western_union",
+   "cl.remitly",
+   "cl.worldremit"
+  ]
  }
 ]

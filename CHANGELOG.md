@@ -28,6 +28,7 @@
 - Cameroon: Western Union, Remitly, WorldRemit and Xoom.
 - Central African Republic: Western Union.
 - Chad: Western Union and Xoom.
+- Chile: Western Union, Remitly and WorldRemit.
 - China: Western Union.
 - Colombia: Western Union, Remitly, WorldRemit and Xoom.
 - Comoros: Western Union, Remitly and Xoom.
