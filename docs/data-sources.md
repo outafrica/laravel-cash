@@ -128,6 +128,16 @@ Rules the maintainer set on 2026-12-22:
 | `mg.remitly` Remitly | MGA | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Madagascar](https://www.remitly.com/us/en/money-transfer/send-money-to-madagascar) |
 | `mg.xoom` Xoom | MGA | `name`, `address`, `phone` (required) | SIPEM, Banque Des Mascareignes | [Send money to Madagascar](https://www.xoom.com/madagascar/send-money) |
 
+## Mali
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `ml.western_union` Western Union | XOF | `name` (required) | none named for cash | [Send money to Mali](https://www.westernunion.com/us/en/send-money-to-mali.html) |
+| `ml.remitly` Remitly | XOF | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Mali](https://www.remitly.com/us/en/money-transfer/send-money-to-mali) |
+| `ml.xoom` Xoom | XOF | `name`, `address`, `phone` (required) | Banque Atlantique, Ecobank, Orabank, BMS | [Send money to Mali](https://www.xoom.com/mali/send-money) |
+
 ## Mozambique
 
 **Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.

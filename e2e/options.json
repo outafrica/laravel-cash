@@ -369,5 +369,14 @@
    "ci.worldremit",
    "ci.xoom"
   ]
+ },
+ {
+  "country": "ML",
+  "currency": "XOF",
+  "services": [
+   "ml.western_union",
+   "ml.remitly",
+   "ml.xoom"
+  ]
  }
 ]
