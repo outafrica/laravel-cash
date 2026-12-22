@@ -84,6 +84,7 @@
 - Lebanon: Western Union, Remitly and WorldRemit.
 - Lesotho: Western Union and Remitly.
 - Liberia: Western Union, Remitly and Xoom.
+- Luxembourg: Western Union, Remitly and Xoom.
 - Macao: Western Union.
 - Madagascar: Western Union, Remitly and Xoom.
 - Malawi: Western Union, Remitly, WorldRemit and Xoom.

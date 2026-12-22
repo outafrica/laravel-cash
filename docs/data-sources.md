@@ -798,6 +798,16 @@ Rules the maintainer set on 2026-12-22:
 | `lr.remitly` Remitly | USD | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Liberia](https://www.remitly.com/us/en/money-transfer/send-money-to-liberia) |
 | `lr.xoom` Xoom | USD | `name`, `address`, `phone` (required) | Ecobank, International Bank Liberia, Access Bank | [Send money to Liberia](https://www.xoom.com/liberia/send-money) |
 
+## Luxembourg
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `lu.western_union` Western Union | EUR | `name` (required) | none named for cash | [Send money to Luxembourg](https://www.westernunion.com/us/en/send-money-to-luxembourg.html) |
+| `lu.remitly` Remitly | EUR | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Luxembourg](https://www.remitly.com/us/en/money-transfer/send-money-to-luxembourg) |
+| `lu.xoom` Xoom | EUR | `name`, `address`, `phone` (required) | ING, BGL BNP Paribas | [Send money to Luxembourg](https://www.xoom.com/luxembourg/send-money) |
+
 ## Macao
 
 **Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
