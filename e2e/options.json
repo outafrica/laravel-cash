@@ -285,5 +285,13 @@
    "mg.remitly",
    "mg.xoom"
   ]
+ },
+ {
+  "country": "LS",
+  "currency": "LSL",
+  "services": [
+   "ls.western_union",
+   "ls.remitly"
+  ]
  }
 ]
