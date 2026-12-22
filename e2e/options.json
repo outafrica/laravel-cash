@@ -586,5 +586,15 @@
    "za.remitly",
    "za.worldremit"
   ]
+ },
+ {
+  "country": "BD",
+  "currency": "BDT",
+  "services": [
+   "bd.western_union",
+   "bd.remitly",
+   "bd.worldremit",
+   "bd.xoom"
+  ]
  }
 ]

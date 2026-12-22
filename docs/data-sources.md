@@ -19,6 +19,17 @@ Rules the maintainer set on 2026-12-22:
 | `ao.western_union` Western Union | AOA | `name` (required) | none named for cash | [Send money to Angola](https://www.westernunion.com/us/en/send-money-to-angola.html) |
 | `ao.remitly` Remitly | AOA | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Angola](https://www.remitly.com/us/en/money-transfer/send-money-to-angola) |
 
+## Bangladesh
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `bd.western_union` Western Union | BDT | `name` (required) | none named for cash | [Send money to Bangladesh](https://www.westernunion.com/us/en/send-money-to-bangladesh.html) |
+| `bd.remitly` Remitly | BDT | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Bangladesh](https://www.remitly.com/us/en/money-transfer/send-money-to-bangladesh) |
+| `bd.worldremit` WorldRemit | BDT | `first_name`, `last_name`, `city`, `phone` mobile (required); `email` (optional) | Dutch-Bangla Bank | [Cash pickup in Bangladesh](https://www.worldremit.com/en/bangladesh/cash-pickup) |
+| `bd.xoom` Xoom | BDT | `name`, `address`, `phone` (required) | Prabhu, Dutch-Bangla Bank | [Send money to Bangladesh](https://www.xoom.com/bangladesh/send-money) |
+
 ## Benin
 
 **Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
