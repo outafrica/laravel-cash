@@ -1187,6 +1187,15 @@ Rules the maintainer set on 2026-12-22:
 | `sr.western_union` Western Union | USD | `name` (required) | none named for cash | [Send money to Suriname](https://www.westernunion.com/us/en/send-money-to-suriname.html) |
 | `sr.remitly` Remitly | EUR | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Suriname](https://www.remitly.com/us/en/money-transfer/send-money-to-suriname) |
 
+## Sweden
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `se.western_union` Western Union | SEK | `name` (required) | none named for cash | [Send money to Sweden](https://www.westernunion.com/us/en/send-money-to-sweden.html) |
+| `se.xoom` Xoom | SEK | `name`, `address`, `phone` (required) | Ria | [Send money to Sweden](https://www.xoom.com/sweden/send-money) |
+
 ## Taiwan
 
 **Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.

@@ -1,0 +1,65 @@
+{
+    "country": "SE",
+    "services": [
+        {
+            "service": "se.western_union",
+            "network": "western_union",
+            "name": "Western Union",
+            "provider": "Western Union",
+            "currencies": [
+                "SEK"
+            ],
+            "partners": [],
+            "fields": [
+                {
+                    "name": "name",
+                    "kind": "full_name",
+                    "required": true,
+                    "label": "Receiver's name"
+                }
+            ],
+            "source": {
+                "name": "Western Union: send money to Sweden. The page says receivers can pick up cash at a Western Union agent location in Sweden, and Western Union's agent locator lists locations there; SEK is the only currency its calculator offers. The page names no receiver details for cash pickup: the name is required because the receiver collects with ID. No lengths are published.",
+                "url": "https://www.westernunion.com/us/en/send-money-to-sweden.html",
+                "date": "2026-12-22"
+            }
+        },
+        {
+            "service": "se.xoom",
+            "network": "xoom",
+            "name": "Xoom",
+            "provider": "PayPal",
+            "currencies": [
+                "SEK"
+            ],
+            "partners": [
+                "Ria"
+            ],
+            "fields": [
+                {
+                    "name": "name",
+                    "kind": "full_name",
+                    "required": true,
+                    "label": "Recipient's name"
+                },
+                {
+                    "name": "address",
+                    "kind": "address",
+                    "required": true,
+                    "label": "Address"
+                },
+                {
+                    "name": "phone",
+                    "kind": "phone",
+                    "required": true,
+                    "label": "Phone number"
+                }
+            ],
+            "source": {
+                "name": "Xoom: send money to Sweden. Cash pickup, USD to SEK, the only currency its calculator offers from the US; the recipient's name, address and phone number are asked for. No lengths are published.",
+                "url": "https://www.xoom.com/sweden/send-money",
+                "date": "2026-12-22"
+            }
+        }
+    ]
+}

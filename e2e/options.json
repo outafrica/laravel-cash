@@ -1424,5 +1424,13 @@
    "no.western_union",
    "no.xoom"
   ]
+ },
+ {
+  "country": "SE",
+  "currency": "SEK",
+  "services": [
+   "se.western_union",
+   "se.xoom"
+  ]
  }
 ]
