@@ -96,6 +96,7 @@ The services each country lists, read on the providers' own pages; [docs/data-so
 | Cook Islands | Western Union |
 | Costa Rica | Remitly, WorldRemit |
 | Croatia | Western Union |
+| Cyprus | Western Union, Remitly |
 | Czechia | Western Union, Remitly |
 | Côte d'Ivoire | Western Union, Remitly, WorldRemit, Xoom |
 | Democratic Republic of the Congo | Western Union, Remitly, Xoom |

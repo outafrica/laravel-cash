@@ -376,6 +376,17 @@ Rules the maintainer set on 2026-12-22:
 |---|---|---|---|---|
 | `hr.western_union` Western Union | EUR | `name` (required) | none named for cash | [Send money to Croatia](https://www.westernunion.com/us/en/send-money-to-croatia.html) |
 
+## Cyprus
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `cy.western_union` Western Union | EUR | `name` (required) | none named for cash | [Send money to Cyprus](https://www.westernunion.com/us/en/send-money-to-cyprus.html) |
+| `cy.remitly` Remitly | EUR | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Cyprus](https://www.remitly.com/us/en/money-transfer/send-money-to-cyprus) |
+
+- **Xoom** isn't listed: its calculator from the US offers EUR, USD and the page doesn't say which is paid out in cash.
+
 ## Czechia
 
 **Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.

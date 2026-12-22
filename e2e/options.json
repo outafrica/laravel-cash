@@ -1588,5 +1588,13 @@
    "ba.remitly",
    "ba.xoom"
   ]
+ },
+ {
+  "country": "CY",
+  "currency": "EUR",
+  "services": [
+   "cy.western_union",
+   "cy.remitly"
+  ]
  }
 ]

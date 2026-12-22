@@ -44,6 +44,7 @@
 - Cook Islands: Western Union.
 - Costa Rica: Remitly and WorldRemit.
 - Croatia: Western Union.
+- Cyprus: Western Union and Remitly.
 - Czechia: Western Union and Remitly.
 - Côte d'Ivoire: Western Union, Remitly, WorldRemit and Xoom.
 - Democratic Republic of the Congo: Western Union, Remitly and Xoom.
