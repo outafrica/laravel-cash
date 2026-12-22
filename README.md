@@ -200,6 +200,7 @@ The services each country lists, read on the providers' own pages; [docs/data-so
 | Republic of the Congo | Western Union, Remitly, WorldRemit |
 | Romania | Remitly |
 | Rwanda | Remitly, WorldRemit, Xoom |
+| Réunion | Xoom |
 | Saint Kitts and Nevis | Remitly, Xoom |
 | Saint Lucia | Western Union |
 | Samoa | Western Union, Remitly |

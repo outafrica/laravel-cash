@@ -1797,5 +1797,12 @@
   "services": [
    "pw.western_union"
   ]
+ },
+ {
+  "country": "RE",
+  "currency": "EUR",
+  "services": [
+   "re.xoom"
+  ]
  }
 ]

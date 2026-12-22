@@ -1413,6 +1413,14 @@ Rules the maintainer set on 2026-12-22:
 
 - **Western Union** isn't listed: its calculator offers RWF, USD and the page doesn't say which is paid out in cash.
 
+## Réunion
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `re.xoom` Xoom | EUR | `name`, `address`, `phone` (required) | none named for cash | [Send money to Réunion](https://www.xoom.com/reunion/send-money) |
+
 ## Saint Kitts and Nevis
 
 **Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
