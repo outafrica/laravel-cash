@@ -92,6 +92,7 @@
 - Japan: Western Union and Remitly.
 - Jordan: Western Union and Remitly.
 - Kenya: Western Union, Remitly, WorldRemit and Xoom.
+- Kosovo: Western Union and Remitly.
 - Kuwait: Western Union.
 - Kyrgyzstan: Western Union and Remitly.
 - Laos: Western Union, Remitly and Xoom.

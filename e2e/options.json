@@ -1853,5 +1853,13 @@
   "services": [
    "vi.xoom"
   ]
+ },
+ {
+  "country": "XK",
+  "currency": "EUR",
+  "services": [
+   "xk.western_union",
+   "xk.remitly"
+  ]
  }
 ]

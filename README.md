@@ -144,6 +144,7 @@ The services each country lists, read on the providers' own pages; [docs/data-so
 | Japan | Western Union, Remitly |
 | Jordan | Western Union, Remitly |
 | Kenya | Western Union, Remitly, WorldRemit, Xoom |
+| Kosovo | Western Union, Remitly |
 | Kuwait | Western Union |
 | Kyrgyzstan | Western Union, Remitly |
 | Laos | Western Union, Remitly, Xoom |
