@@ -1384,5 +1384,12 @@
    "pl.remitly",
    "pl.xoom"
   ]
+ },
+ {
+  "country": "RO",
+  "currency": "RON",
+  "services": [
+   "ro.remitly"
+  ]
  }
 ]

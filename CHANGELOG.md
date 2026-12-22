@@ -104,6 +104,7 @@
 - Poland: Western Union, Remitly and Xoom.
 - Qatar: Western Union, Remitly, WorldRemit and Xoom.
 - Republic of the Congo: Western Union, Remitly and WorldRemit.
+- Romania: Remitly.
 - Rwanda: Remitly, WorldRemit and Xoom.
 - Samoa: Western Union and Remitly.
 - Saudi Arabia: Western Union.

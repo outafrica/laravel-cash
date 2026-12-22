@@ -156,6 +156,7 @@ The services each country lists, read on the providers' own pages; [docs/data-so
 | Poland | Western Union, Remitly, Xoom |
 | Qatar | Western Union, Remitly, WorldRemit, Xoom |
 | Republic of the Congo | Western Union, Remitly, WorldRemit |
+| Romania | Remitly |
 | Rwanda | Remitly, WorldRemit, Xoom |
 | Samoa | Western Union, Remitly |
 | Saudi Arabia | Western Union |
