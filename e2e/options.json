@@ -1432,5 +1432,12 @@
    "se.western_union",
    "se.xoom"
   ]
+ },
+ {
+  "country": "HR",
+  "currency": "EUR",
+  "services": [
+   "hr.western_union"
+  ]
  }
 ]

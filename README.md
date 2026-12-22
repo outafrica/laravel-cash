@@ -89,6 +89,7 @@ The services each country lists, read on the providers' own pages; [docs/data-so
 | Comoros | Western Union, Remitly, Xoom |
 | Cook Islands | Western Union |
 | Costa Rica | Remitly, WorldRemit |
+| Croatia | Western Union |
 | Czechia | Western Union, Remitly |
 | Côte d'Ivoire | Western Union, Remitly, WorldRemit, Xoom |
 | Democratic Republic of the Congo | Western Union, Remitly, Xoom |

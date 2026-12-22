@@ -314,6 +314,14 @@ Rules the maintainer set on 2026-12-22:
 - **Western Union** isn't listed: its calculator offers CRC, USD and the page doesn't say which is paid out in cash.
 - **Xoom** isn't listed: its calculator from the US offers CRC, USD and the page doesn't say which is paid out in cash.
 
+## Croatia
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `hr.western_union` Western Union | EUR | `name` (required) | none named for cash | [Send money to Croatia](https://www.westernunion.com/us/en/send-money-to-croatia.html) |
+
 ## Czechia
 
 **Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
