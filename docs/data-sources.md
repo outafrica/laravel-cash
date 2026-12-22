@@ -31,6 +31,17 @@ Rules the maintainer set on 2026-12-22:
 | `cd.remitly` Remitly | USD | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to the Democratic Republic of the Congo](https://www.remitly.com/us/en/money-transfer/send-money-to-dr-congo) |
 | `cd.xoom` Xoom | USD | `name`, `address`, `phone` (required) | Sofibanque, Malu Transfert | [Send money to the Democratic Republic of the Congo](https://www.xoom.com/democratic-republic-of-the-congo/send-money) |
 
+## Ethiopia
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `et.western_union` Western Union | ETB | `name`, `email`, `phone` (required) | none named for cash | [Send money to Ethiopia](https://www.westernunion.com/us/en/send-money-to-ethiopia.html) |
+| `et.remitly` Remitly | ETB | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Ethiopia](https://www.remitly.com/us/en/money-transfer/send-money-to-ethiopia) |
+| `et.worldremit` WorldRemit | ETB | `first_name`, `last_name`, `address`, `phone` mobile (required); `email` (optional) | Commercial Bank of Ethiopia, Dashen Bank, Awash Bank, Bank of Abyssinia | [Cash pickup in Ethiopia](https://www.worldremit.com/en/ethiopia/cash-pickup) |
+| `et.xoom` Xoom | ETB | `name`, `address`, `phone` (required) | Atlantic International, Dashen Bank | [Send money to Ethiopia](https://www.xoom.com/ethiopia/send-money) |
+
 ## Kenya
 
 **Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them.

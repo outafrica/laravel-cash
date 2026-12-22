@@ -239,5 +239,15 @@
   "services": [
    "so.worldremit"
   ]
+ },
+ {
+  "country": "ET",
+  "currency": "ETB",
+  "services": [
+   "et.western_union",
+   "et.remitly",
+   "et.worldremit",
+   "et.xoom"
+  ]
  }
 ]
