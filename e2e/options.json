@@ -625,5 +625,14 @@
    "np.worldremit",
    "np.xoom"
   ]
+ },
+ {
+  "country": "BT",
+  "currency": "BTN",
+  "services": [
+   "bt.western_union",
+   "bt.remitly",
+   "bt.xoom"
+  ]
  }
 ]

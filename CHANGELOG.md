@@ -9,6 +9,7 @@
 - Angola: Western Union and Remitly.
 - Bangladesh: Western Union, Remitly, WorldRemit and Xoom.
 - Benin: Western Union, Remitly, WorldRemit and Xoom.
+- Bhutan: Western Union, Remitly and Xoom.
 - Botswana: Western Union, Remitly and WorldRemit.
 - Burkina Faso: Western Union, Remitly, WorldRemit and Xoom.
 - Burundi: Remitly and Xoom.

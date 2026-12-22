@@ -61,6 +61,7 @@ The services each country lists, read on the providers' own pages; [docs/data-so
 | Angola | Western Union, Remitly |
 | Bangladesh | Western Union, Remitly, WorldRemit, Xoom |
 | Benin | Western Union, Remitly, WorldRemit, Xoom |
+| Bhutan | Western Union, Remitly, Xoom |
 | Botswana | Western Union, Remitly, WorldRemit |
 | Burkina Faso | Western Union, Remitly, WorldRemit, Xoom |
 | Burundi | Remitly, Xoom |
