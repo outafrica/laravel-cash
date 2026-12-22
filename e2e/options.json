@@ -1626,5 +1626,12 @@
   "services": [
    "gd.western_union"
   ]
+ },
+ {
+  "country": "GE",
+  "currency": "EUR",
+  "services": [
+   "ge.remitly"
+  ]
  }
 ]

@@ -583,6 +583,17 @@ Rules the maintainer set on 2026-12-22:
 | `gm.worldremit` WorldRemit | GMD | `first_name`, `last_name`, `city`, `phone` mobile (required); `email` (optional) | MJ Financial Services, Easy Financial Services, Guaranty Trust Bank (GTBank), TC Bureau de Change, First International Bank, OG Financial Services | [Cash pickup in Gambia](https://www.worldremit.com/en/gambia/cash-pickup) |
 | `gm.xoom` Xoom | GMD | `name`, `address`, `phone` (required) | Zenith Bank, AGIB Bank, Skye Bank | [Send money to Gambia](https://www.xoom.com/gambia/send-money) |
 
+## Georgia
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `ge.remitly` Remitly | EUR | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Georgia](https://www.remitly.com/us/en/money-transfer/send-money-to-georgia) |
+
+- **Western Union** isn't listed: its calculator offers GEL, USD and the page doesn't say which is paid out in cash.
+- **Xoom** isn't listed: its calculator from the US offers GEL, EUR, USD and the page doesn't say which is paid out in cash.
+
 ## Germany
 
 **Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
