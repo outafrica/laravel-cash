@@ -997,5 +997,12 @@
    "vu.western_union",
    "vu.remitly"
   ]
+ },
+ {
+  "country": "CK",
+  "currency": "NZD",
+  "services": [
+   "ck.western_union"
+  ]
  }
 ]

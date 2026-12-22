@@ -188,6 +188,14 @@ Rules the maintainer set on 2026-12-22:
 | `km.remitly` Remitly | KMF | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Comoros](https://www.remitly.com/us/en/money-transfer/send-money-to-comoros) |
 | `km.xoom` Xoom | KMF | `name`, `address`, `phone` (required) | Union Regionale Des Sanduk, Umecto, Comores Assistance | [Send money to Comoros](https://www.xoom.com/comoros/send-money) |
 
+## Cook Islands
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `ck.western_union` Western Union | NZD | `name` (required) | none named for cash | [Send money to Cook Islands](https://www.westernunion.com/us/en/send-money-to-cook-islands.html) |
+
 ## Côte d'Ivoire
 
 **Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
