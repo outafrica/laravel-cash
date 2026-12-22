@@ -38,6 +38,7 @@
 - Mozambique: Western Union and Remitly.
 - Namibia: Western Union.
 - Niger: Western Union, Remitly and Xoom.
+- Nigeria: Western Union, Remitly and Xoom.
 - Republic of the Congo: Western Union, Remitly and WorldRemit.
 - Rwanda: Remitly, WorldRemit and Xoom.
 - Senegal: Western Union, Remitly, WorldRemit and Xoom.

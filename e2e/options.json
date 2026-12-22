@@ -568,5 +568,14 @@
    "er.remitly",
    "er.xoom"
   ]
+ },
+ {
+  "country": "NG",
+  "currency": "NGN",
+  "services": [
+   "ng.western_union",
+   "ng.remitly",
+   "ng.xoom"
+  ]
  }
 ]

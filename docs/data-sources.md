@@ -337,6 +337,16 @@ Rules the maintainer set on 2026-12-22:
 | `ne.remitly` Remitly | XOF | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Niger](https://www.remitly.com/us/en/money-transfer/send-money-to-niger) |
 | `ne.xoom` Xoom | XOF | `name`, `address`, `phone` (required) | Banque Atlantique, BSIC, Orabank | [Send money to Niger](https://www.xoom.com/niger/send-money) |
 
+## Nigeria
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `ng.western_union` Western Union | NGN | `name`, `address` (required) | none named for cash | [Send money to Nigeria](https://www.westernunion.com/us/en/send-money-to-nigeria.html) |
+| `ng.remitly` Remitly | NGN | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Nigeria](https://www.remitly.com/us/en/money-transfer/send-money-to-nigeria) |
+| `ng.xoom` Xoom | NGN | `name`, `address`, `phone` (required) | First Bank, Ecobank, Skye Bank | [Send money to Nigeria](https://www.xoom.com/nigeria/send-money) |
+
 ## Republic of the Congo
 
 **Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
