@@ -1204,5 +1204,13 @@
   "services": [
    "sa.western_union"
   ]
+ },
+ {
+  "country": "UZ",
+  "currency": "USD",
+  "services": [
+   "uz.western_union",
+   "uz.remitly"
+  ]
  }
 ]

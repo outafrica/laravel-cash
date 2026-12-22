@@ -165,6 +165,7 @@ The services each country lists, read on the providers' own pages; [docs/data-so
 | Turkey | Remitly, WorldRemit |
 | Uganda | Western Union, Remitly, WorldRemit, Xoom |
 | United Arab Emirates | Western Union, Remitly, Xoom |
+| Uzbekistan | Western Union, Remitly |
 | Vanuatu | Western Union, Remitly |
 | Vietnam | Western Union, Remitly |
 | Yemen | Western Union |
