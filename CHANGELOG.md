@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.1.0
 
 - `countries(currency)` gives the countries with at least one cash pickup service, in the currency if one is given, in PHP, Go and Rust, to narrow laravel-country-utils' country picker.
 - `options(country, currency, from)` lists the cash pickup services that pay out in a country and currency, with the fields to ask about the recipient.
