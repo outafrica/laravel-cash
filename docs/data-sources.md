@@ -992,6 +992,14 @@ Rules the maintainer set on 2026-12-22:
 | `za.remitly` Remitly | ZAR | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to South Africa](https://www.remitly.com/us/en/money-transfer/send-money-to-south-africa) |
 | `za.worldremit` WorldRemit | ZAR | `first_name`, `last_name`, `city`, `phone` mobile (required); `email` (optional) | Sikhona, Mukuru | [Cash pickup in South Africa](https://www.worldremit.com/en/south-africa/cash-pickup) |
 
+## South Korea
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `kr.western_union` Western Union | KRW | `name` (required); `address`, `phone`, `city` (optional) | none named for cash | [Send money to South Korea](https://www.westernunion.com/us/en/send-money-to-south-korea.html) |
+
 ## Sri Lanka
 
 **Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.

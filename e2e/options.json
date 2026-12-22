@@ -1233,5 +1233,12 @@
   "services": [
    "mn.remitly"
   ]
+ },
+ {
+  "country": "KR",
+  "currency": "KRW",
+  "services": [
+   "kr.western_union"
+  ]
  }
 ]

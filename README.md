@@ -155,6 +155,7 @@ The services each country lists, read on the providers' own pages; [docs/data-so
 | Solomon Islands | Western Union |
 | Somalia | Remitly, WorldRemit |
 | South Africa | Western Union, Remitly, WorldRemit |
+| South Korea | Western Union |
 | Sri Lanka | Western Union, Remitly, WorldRemit |
 | Sudan | Western Union |
 | Tajikistan | Western Union |

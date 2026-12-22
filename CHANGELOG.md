@@ -103,6 +103,7 @@
 - Solomon Islands: Western Union.
 - Somalia: Remitly and WorldRemit.
 - South Africa: Western Union, Remitly and WorldRemit.
+- South Korea: Western Union.
 - Sri Lanka: Western Union, Remitly and WorldRemit.
 - Sudan: Western Union.
 - Tajikistan: Western Union.

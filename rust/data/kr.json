@@ -1,0 +1,46 @@
+{
+    "country": "KR",
+    "services": [
+        {
+            "service": "kr.western_union",
+            "network": "western_union",
+            "name": "Western Union",
+            "provider": "Western Union",
+            "currencies": [
+                "KRW"
+            ],
+            "partners": [],
+            "fields": [
+                {
+                    "name": "name",
+                    "kind": "full_name",
+                    "required": true,
+                    "label": "Receiver's name"
+                },
+                {
+                    "name": "address",
+                    "kind": "address",
+                    "required": false,
+                    "label": "Address"
+                },
+                {
+                    "name": "phone",
+                    "kind": "phone",
+                    "required": false,
+                    "label": "Phone number"
+                },
+                {
+                    "name": "city",
+                    "kind": "city",
+                    "required": false,
+                    "label": "City or state"
+                }
+            ],
+            "source": {
+                "name": "Western Union: send money to South Korea. Cash pickup at a Western Union agent location; the calculator pays out KRW; the receiver's details are \"such as their address, phone number, city or state\", so none of those is required. The name is required because the receiver collects with ID. No lengths are published.",
+                "url": "https://www.westernunion.com/us/en/send-money-to-south-korea.html",
+                "date": "2026-12-22"
+            }
+        }
+    ]
+}
