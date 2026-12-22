@@ -276,5 +276,14 @@
    "zw.worldremit",
    "zw.xoom"
   ]
+ },
+ {
+  "country": "MG",
+  "currency": "MGA",
+  "services": [
+   "mg.western_union",
+   "mg.remitly",
+   "mg.xoom"
+  ]
  }
 ]
