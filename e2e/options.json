@@ -1731,5 +1731,12 @@
   "services": [
    "mk.remitly"
   ]
+ },
+ {
+  "country": "MP",
+  "currency": "USD",
+  "services": [
+   "mp.western_union"
+  ]
  }
 ]

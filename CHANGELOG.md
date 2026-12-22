@@ -125,6 +125,7 @@
 - Niger: Western Union, Remitly and Xoom.
 - Nigeria: Western Union, Remitly and Xoom.
 - North Macedonia: Remitly.
+- Northern Mariana Islands: Western Union.
 - Norway: Western Union and Xoom.
 - Oman: Western Union, Remitly and Xoom.
 - Pakistan: Western Union, Remitly, WorldRemit and Xoom.
