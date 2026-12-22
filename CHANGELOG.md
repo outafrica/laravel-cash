@@ -37,6 +37,7 @@
 - Ghana: Western Union, Remitly, WorldRemit and Xoom.
 - Guinea-Bissau: Western Union, Remitly and Xoom.
 - Guinea: Western Union, Remitly, WorldRemit and Xoom.
+- Guyana: Western Union, Remitly and Xoom.
 - Haiti: Western Union, Remitly and WorldRemit.
 - Honduras: Western Union, Remitly and WorldRemit.
 - India: Western Union, Remitly and Xoom.

@@ -326,6 +326,16 @@ Rules the maintainer set on 2026-12-22:
 | `gw.remitly` Remitly | XOF | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Guinea-Bissau](https://www.remitly.com/us/en/money-transfer/send-money-to-guinea-bissau) |
 | `gw.xoom` Xoom | XOF | `name`, `address`, `phone` (required) | Orabank | [Send money to Guinea-Bissau](https://www.xoom.com/guinea-bissau/send-money) |
 
+## Guyana
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `gy.western_union` Western Union | GYD | `name` (required) | none named for cash | [Send money to Guyana](https://www.westernunion.com/us/en/send-money-to-guyana.html) |
+| `gy.remitly` Remitly | GYD | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Guyana](https://www.remitly.com/us/en/money-transfer/send-money-to-guyana) |
+| `gy.xoom` Xoom | GYD | `name`, `address`, `phone` (required) | Laparkan, Guyanese post office | [Send money to Guyana](https://www.xoom.com/guyana/send-money) |
+
 ## Haiti
 
 **Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.

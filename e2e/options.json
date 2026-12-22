@@ -950,5 +950,14 @@
    "bo.remitly",
    "bo.xoom"
   ]
+ },
+ {
+  "country": "GY",
+  "currency": "GYD",
+  "services": [
+   "gy.western_union",
+   "gy.remitly",
+   "gy.xoom"
+  ]
  }
 ]
