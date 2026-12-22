@@ -34,6 +34,7 @@
 - Dominica: Western Union.
 - Dominican Republic: Western Union, Remitly and WorldRemit.
 - Egypt: Remitly.
+- El Salvador: Western Union, Remitly, WorldRemit and Xoom.
 - Equatorial Guinea: Western Union and Remitly.
 - Eritrea: Western Union, Remitly and Xoom.
 - Ethiopia: Western Union, Remitly, WorldRemit and Xoom.

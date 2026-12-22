@@ -1117,5 +1117,15 @@
    "jm.remitly",
    "jm.worldremit"
   ]
+ },
+ {
+  "country": "SV",
+  "currency": "USD",
+  "services": [
+   "sv.western_union",
+   "sv.remitly",
+   "sv.worldremit",
+   "sv.xoom"
+  ]
  }
 ]

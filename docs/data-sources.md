@@ -284,6 +284,17 @@ Rules the maintainer set on 2026-12-22:
 - **Western Union** isn't listed: its calculator offers USD, EGP and the page doesn't say which is paid out in cash.
 - **Xoom** isn't listed: its calculator from the US offers EGP, USD and the page doesn't say which is paid out in cash.
 
+## El Salvador
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `sv.western_union` Western Union | USD | `name`, `address` (required) | none named for cash | [Send money to El Salvador](https://www.westernunion.com/us/en/send-money-to-el-salvador.html) |
+| `sv.remitly` Remitly | USD | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to El Salvador](https://www.remitly.com/us/en/money-transfer/send-money-to-el-salvador) |
+| `sv.worldremit` WorldRemit | USD | `first_name`, `last_name`, `city`, `phone` mobile (required); `email` (optional) | Banco Agrícola, Credomatic El Salvador, Banco Azteca El Salvador, Fedecredito, Fedecaces, Davivienda El Salvador | [Cash pickup in El Salvador](https://www.worldremit.com/en/el-salvador/cash-pickup) |
+| `sv.xoom` Xoom | USD | `name`, `address`, `phone` (required) | Super Selectos, Banco Agricola | [Send money to El Salvador](https://www.xoom.com/el-salvador/send-money) |
+
 ## Equatorial Guinea
 
 **Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.

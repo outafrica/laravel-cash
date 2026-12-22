@@ -86,6 +86,7 @@ The services each country lists, read on the providers' own pages; [docs/data-so
 | Dominica | Western Union |
 | Dominican Republic | Western Union, Remitly, WorldRemit |
 | Egypt | Remitly |
+| El Salvador | Western Union, Remitly, WorldRemit, Xoom |
 | Equatorial Guinea | Western Union, Remitly |
 | Eritrea | Western Union, Remitly, Xoom |
 | Ethiopia | Western Union, Remitly, WorldRemit, Xoom |
