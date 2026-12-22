@@ -648,5 +648,14 @@
   "services": [
    "af.western_union"
   ]
+ },
+ {
+  "country": "IN",
+  "currency": "INR",
+  "services": [
+   "in.western_union",
+   "in.remitly",
+   "in.xoom"
+  ]
  }
 ]

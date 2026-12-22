@@ -255,6 +255,16 @@ Rules the maintainer set on 2026-12-22:
 | `gw.remitly` Remitly | XOF | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Guinea-Bissau](https://www.remitly.com/us/en/money-transfer/send-money-to-guinea-bissau) |
 | `gw.xoom` Xoom | XOF | `name`, `address`, `phone` (required) | Orabank | [Send money to Guinea-Bissau](https://www.xoom.com/guinea-bissau/send-money) |
 
+## India
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `in.western_union` Western Union | INR | `name` (required) | none named for cash | [Send money to India](https://www.westernunion.com/us/en/send-money-to-india.html) |
+| `in.remitly` Remitly | INR | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to India](https://www.remitly.com/us/en/money-transfer/send-money-to-india) |
+| `in.xoom` Xoom | INR | `name`, `address`, `phone` (required) | Muthoot Finance, Manappuram Finance | [Send money to India](https://www.xoom.com/india/send-money) |
+
 ## Kenya
 
 **Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them.
