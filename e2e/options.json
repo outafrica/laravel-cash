@@ -1487,5 +1487,14 @@
   "services": [
    "si.western_union"
   ]
+ },
+ {
+  "country": "ES",
+  "currency": "EUR",
+  "services": [
+   "es.western_union",
+   "es.remitly",
+   "es.xoom"
+  ]
  }
 ]

@@ -1213,6 +1213,16 @@ Rules the maintainer set on 2026-12-22:
 |---|---|---|---|---|
 | `kr.western_union` Western Union | KRW | `name` (required); `address`, `phone`, `city` (optional) | none named for cash | [Send money to South Korea](https://www.westernunion.com/us/en/send-money-to-south-korea.html) |
 
+## Spain
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `es.western_union` Western Union | EUR | `name` (required) | none named for cash | [Send money to Spain](https://www.westernunion.com/us/en/send-money-to-spain.html) |
+| `es.remitly` Remitly | EUR | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Spain](https://www.remitly.com/us/en/money-transfer/send-money-to-spain) |
+| `es.xoom` Xoom | EUR | `name`, `address`, `phone` (required) | Ria | [Send money to Spain](https://www.xoom.com/spain/send-money) |
+
 ## Sri Lanka
 
 **Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.

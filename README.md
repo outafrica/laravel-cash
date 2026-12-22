@@ -178,6 +178,7 @@ The services each country lists, read on the providers' own pages; [docs/data-so
 | Somalia | Remitly, WorldRemit |
 | South Africa | Western Union, Remitly, WorldRemit |
 | South Korea | Western Union |
+| Spain | Western Union, Remitly, Xoom |
 | Sri Lanka | Western Union, Remitly, WorldRemit |
 | Sudan | Western Union |
 | Suriname | Western Union, Remitly |

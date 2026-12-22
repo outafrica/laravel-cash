@@ -126,6 +126,7 @@
 - Somalia: Remitly and WorldRemit.
 - South Africa: Western Union, Remitly and WorldRemit.
 - South Korea: Western Union.
+- Spain: Western Union, Remitly and Xoom.
 - Sri Lanka: Western Union, Remitly and WorldRemit.
 - Sudan: Western Union.
 - Suriname: Western Union and Remitly.
