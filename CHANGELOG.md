@@ -94,6 +94,7 @@
 - Kuwait: Western Union.
 - Kyrgyzstan: Western Union and Remitly.
 - Laos: Western Union, Remitly and Xoom.
+- Latvia: Western Union.
 - Lebanon: Western Union, Remitly and WorldRemit.
 - Lesotho: Western Union and Remitly.
 - Liberia: Western Union, Remitly and Xoom.

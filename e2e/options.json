@@ -1701,5 +1701,12 @@
    "lt.western_union",
    "lt.remitly"
   ]
+ },
+ {
+  "country": "LV",
+  "currency": "EUR",
+  "services": [
+   "lv.western_union"
+  ]
  }
 ]

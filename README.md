@@ -146,6 +146,7 @@ The services each country lists, read on the providers' own pages; [docs/data-so
 | Kuwait | Western Union |
 | Kyrgyzstan | Western Union, Remitly |
 | Laos | Western Union, Remitly, Xoom |
+| Latvia | Western Union |
 | Lebanon | Western Union, Remitly, WorldRemit |
 | Lesotho | Western Union, Remitly |
 | Liberia | Western Union, Remitly, Xoom |
