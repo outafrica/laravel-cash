@@ -1020,6 +1020,14 @@ Rules the maintainer set on 2026-12-22:
 |---|---|---|---|---|
 | `sd.western_union` Western Union | SDG | `name` (required) | none named for cash | [Send money to Sudan](https://www.westernunion.com/us/en/send-money-to-sudan.html) |
 
+## Taiwan
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `tw.western_union` Western Union | USD | `name` (required) | none named for cash | [Send money to Taiwan](https://www.westernunion.com/us/en/send-money-to-taiwan.html) |
+
 ## Tajikistan
 
 **Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.

@@ -106,6 +106,7 @@
 - South Korea: Western Union.
 - Sri Lanka: Western Union, Remitly and WorldRemit.
 - Sudan: Western Union.
+- Taiwan: Western Union.
 - Tajikistan: Western Union.
 - Tanzania: Western Union, Remitly, WorldRemit and Xoom.
 - Thailand: Western Union, Remitly and Xoom.

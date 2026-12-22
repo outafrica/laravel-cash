@@ -1240,5 +1240,12 @@
   "services": [
    "kr.western_union"
   ]
+ },
+ {
+  "country": "TW",
+  "currency": "USD",
+  "services": [
+   "tw.western_union"
+  ]
  }
 ]
