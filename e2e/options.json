@@ -973,5 +973,14 @@
   "services": [
    "py.worldremit"
   ]
+ },
+ {
+  "country": "FJ",
+  "currency": "FJD",
+  "services": [
+   "fj.western_union",
+   "fj.remitly",
+   "fj.xoom"
+  ]
  }
 ]
