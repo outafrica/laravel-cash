@@ -1,0 +1,92 @@
+{
+    "country": "TR",
+    "services": [
+        {
+            "service": "tr.remitly",
+            "network": "remitly",
+            "name": "Remitly",
+            "provider": "Remitly",
+            "currencies": [
+                "TRY"
+            ],
+            "partners": [],
+            "fields": [
+                {
+                    "name": "name",
+                    "kind": "full_name",
+                    "required": true,
+                    "label": "Full name as it appears on their ID"
+                },
+                {
+                    "name": "address",
+                    "kind": "address",
+                    "required": false,
+                    "label": "Address"
+                },
+                {
+                    "name": "phone",
+                    "kind": "phone",
+                    "required": false,
+                    "label": "Phone number"
+                }
+            ],
+            "source": {
+                "name": "Remitly: send money to Turkey. Cash pickup is one of its delivery methods from the United States, received in TRY; the required details \"may include\" the full name as on the recipient's ID, their address and contact details such as a phone number. The pickup location is chosen in Remitly's own flow. No lengths are published.",
+                "url": "https://www.remitly.com/us/en/money-transfer/send-money-to-turkey",
+                "date": "2026-12-22"
+            }
+        },
+        {
+            "service": "tr.worldremit",
+            "network": "worldremit",
+            "name": "WorldRemit",
+            "provider": "WorldRemit",
+            "currencies": [
+                "USD",
+                "EUR"
+            ],
+            "partners": [
+                "Turkish Post office",
+                "More Post Office"
+            ],
+            "fields": [
+                {
+                    "name": "first_name",
+                    "kind": "first_name",
+                    "required": true,
+                    "label": "First name"
+                },
+                {
+                    "name": "last_name",
+                    "kind": "last_name",
+                    "required": true,
+                    "label": "Last name"
+                },
+                {
+                    "name": "city",
+                    "kind": "city",
+                    "required": true,
+                    "label": "City"
+                },
+                {
+                    "name": "phone",
+                    "kind": "phone",
+                    "required": true,
+                    "label": "Mobile number",
+                    "mobile": true
+                },
+                {
+                    "name": "email",
+                    "kind": "email",
+                    "required": false,
+                    "label": "Email"
+                }
+            ],
+            "source": {
+                "name": "WorldRemit: cash pickup in Turkey, \"USD or EUR depending on the country you are sending from\". The receiver's first and last name, matching their photo ID; their city; a mobile number for the SMS with the reference number; email optional. The sending reason it also asks is left out, as a compliance detail. No lengths are published.",
+                "url": "https://www.worldremit.com/en/turkey/cash-pickup",
+                "date": "2026-12-22"
+            }
+        }
+    ]
+}

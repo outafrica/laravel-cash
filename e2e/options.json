@@ -795,5 +795,26 @@
    "qa.worldremit",
    "qa.xoom"
   ]
+ },
+ {
+  "country": "TR",
+  "currency": "EUR",
+  "services": [
+   "tr.worldremit"
+  ]
+ },
+ {
+  "country": "TR",
+  "currency": "TRY",
+  "services": [
+   "tr.remitly"
+  ]
+ },
+ {
+  "country": "TR",
+  "currency": "USD",
+  "services": [
+   "tr.worldremit"
+  ]
  }
 ]

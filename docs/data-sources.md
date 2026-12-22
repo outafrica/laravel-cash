@@ -659,6 +659,17 @@ Rules the maintainer set on 2026-12-22:
 | `tn.worldremit` WorldRemit | TND | `first_name`, `last_name`, `city`, `phone` mobile (required); `email` (optional) | Swared, Banque de l'Habitat | [Cash pickup in Tunisia](https://www.worldremit.com/en/tunisia/cash-pickup) |
 | `tn.xoom` Xoom | TND | `name`, `address`, `phone` (required) | Banque De L'Habitat | [Send money to Tunisia](https://www.xoom.com/tunisia/send-money) |
 
+## Turkey
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `tr.remitly` Remitly | TRY | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Turkey](https://www.remitly.com/us/en/money-transfer/send-money-to-turkey) |
+| `tr.worldremit` WorldRemit | USD, EUR | `first_name`, `last_name`, `city`, `phone` mobile (required); `email` (optional) | Turkish Post office, More Post Office | [Cash pickup in Turkey](https://www.worldremit.com/en/turkey/cash-pickup) |
+
+- **Western Union** isn't listed: its calculator offers TRY, USD and the page doesn't say which is paid out in cash.
+
 ## Uganda
 
 **Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
