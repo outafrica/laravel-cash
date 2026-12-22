@@ -1,0 +1,40 @@
+{
+    "country": "GE",
+    "services": [
+        {
+            "service": "ge.remitly",
+            "network": "remitly",
+            "name": "Remitly",
+            "provider": "Remitly",
+            "currencies": [
+                "EUR"
+            ],
+            "partners": [],
+            "fields": [
+                {
+                    "name": "name",
+                    "kind": "full_name",
+                    "required": true,
+                    "label": "Full name as it appears on their ID"
+                },
+                {
+                    "name": "address",
+                    "kind": "address",
+                    "required": false,
+                    "label": "Address"
+                },
+                {
+                    "name": "phone",
+                    "kind": "phone",
+                    "required": false,
+                    "label": "Phone number"
+                }
+            ],
+            "source": {
+                "name": "Remitly: send money to Georgia. Cash pickup is one of its delivery methods from the United States, received in EUR; the required details \"may include\" the full name as on the recipient's ID, their address and contact details such as a phone number. The pickup location is chosen in Remitly's own flow. No lengths are published.",
+                "url": "https://www.remitly.com/us/en/money-transfer/send-money-to-georgia",
+                "date": "2026-12-22"
+            }
+        }
+    ]
+}

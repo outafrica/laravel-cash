@@ -1,0 +1,166 @@
+{
+    "country": "ET",
+    "services": [
+        {
+            "service": "et.western_union",
+            "network": "western_union",
+            "name": "Western Union",
+            "provider": "Western Union",
+            "currencies": [
+                "ETB"
+            ],
+            "partners": [],
+            "fields": [
+                {
+                    "name": "name",
+                    "kind": "full_name",
+                    "required": true,
+                    "label": "Receiver's name"
+                },
+                {
+                    "name": "email",
+                    "kind": "email",
+                    "required": true,
+                    "label": "Email address"
+                },
+                {
+                    "name": "phone",
+                    "kind": "phone",
+                    "required": true,
+                    "label": "Phone number"
+                }
+            ],
+            "source": {
+                "name": "Western Union: send money to Ethiopia. Cash pickup at a Western Union agent location; the calculator pays out ETB; for a cash pickup the receiver's details include \"their name, email address and contact number\". The name is required because the receiver collects with ID. No lengths are published.",
+                "url": "https://www.westernunion.com/us/en/send-money-to-ethiopia.html",
+                "date": "2026-12-22"
+            }
+        },
+        {
+            "service": "et.remitly",
+            "network": "remitly",
+            "name": "Remitly",
+            "provider": "Remitly",
+            "currencies": [
+                "ETB"
+            ],
+            "partners": [],
+            "fields": [
+                {
+                    "name": "name",
+                    "kind": "full_name",
+                    "required": true,
+                    "label": "Full name as it appears on their ID"
+                },
+                {
+                    "name": "address",
+                    "kind": "address",
+                    "required": false,
+                    "label": "Address"
+                },
+                {
+                    "name": "phone",
+                    "kind": "phone",
+                    "required": false,
+                    "label": "Phone number"
+                }
+            ],
+            "source": {
+                "name": "Remitly: send money to Ethiopia. Cash pickup is one of its delivery methods from the United States, received in ETB; the required details \"may include\" the full name as on the recipient's ID, their address and contact details such as a phone number. The pickup location is chosen in Remitly's own flow. No lengths are published.",
+                "url": "https://www.remitly.com/us/en/money-transfer/send-money-to-ethiopia",
+                "date": "2026-12-22"
+            }
+        },
+        {
+            "service": "et.worldremit",
+            "network": "worldremit",
+            "name": "WorldRemit",
+            "provider": "WorldRemit",
+            "currencies": [
+                "ETB"
+            ],
+            "partners": [
+                "Commercial Bank of Ethiopia",
+                "Dashen Bank",
+                "Awash Bank",
+                "Bank of Abyssinia"
+            ],
+            "fields": [
+                {
+                    "name": "first_name",
+                    "kind": "first_name",
+                    "required": true,
+                    "label": "First name"
+                },
+                {
+                    "name": "last_name",
+                    "kind": "last_name",
+                    "required": true,
+                    "label": "Last name"
+                },
+                {
+                    "name": "address",
+                    "kind": "address",
+                    "required": true,
+                    "label": "Full address"
+                },
+                {
+                    "name": "phone",
+                    "kind": "phone",
+                    "required": true,
+                    "label": "Mobile number",
+                    "mobile": true
+                },
+                {
+                    "name": "email",
+                    "kind": "email",
+                    "required": false,
+                    "label": "Email"
+                }
+            ],
+            "source": {
+                "name": "WorldRemit: cash pickup in Ethiopia, sent in USD and, as Ethiopian rules require, paid out in ETB when the recipient collects. The receiver's first and last name, matching their photo ID; their full address, matching their ID; a mobile number for the SMS with the reference number; email optional. The sending reason it also asks is left out, as a compliance detail. No lengths are published.",
+                "url": "https://www.worldremit.com/en/ethiopia/cash-pickup",
+                "date": "2026-12-22"
+            }
+        },
+        {
+            "service": "et.xoom",
+            "network": "xoom",
+            "name": "Xoom",
+            "provider": "PayPal",
+            "currencies": [
+                "ETB"
+            ],
+            "partners": [
+                "Atlantic International",
+                "Dashen Bank"
+            ],
+            "fields": [
+                {
+                    "name": "name",
+                    "kind": "full_name",
+                    "required": true,
+                    "label": "Recipient's name"
+                },
+                {
+                    "name": "address",
+                    "kind": "address",
+                    "required": true,
+                    "label": "Address"
+                },
+                {
+                    "name": "phone",
+                    "kind": "phone",
+                    "required": true,
+                    "label": "Phone number"
+                }
+            ],
+            "source": {
+                "name": "Xoom: send money to Ethiopia. Cash pickup, USD to ETB, the only currency its calculator offers from the US; the recipient's name, address and phone number are asked for. No lengths are published.",
+                "url": "https://www.xoom.com/ethiopia/send-money",
+                "date": "2026-12-22"
+            }
+        }
+    ]
+}

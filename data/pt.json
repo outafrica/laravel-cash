@@ -1,0 +1,100 @@
+{
+    "country": "PT",
+    "services": [
+        {
+            "service": "pt.western_union",
+            "network": "western_union",
+            "name": "Western Union",
+            "provider": "Western Union",
+            "currencies": [
+                "EUR"
+            ],
+            "partners": [],
+            "fields": [
+                {
+                    "name": "name",
+                    "kind": "full_name",
+                    "required": true,
+                    "label": "Receiver's name"
+                }
+            ],
+            "source": {
+                "name": "Western Union: send money to Portugal. The page says receivers can pick up cash at a Western Union agent location in Portugal, and Western Union's agent locator lists locations there; EUR is the only currency its calculator offers. The page names no receiver details for cash pickup: the name is required because the receiver collects with ID. No lengths are published.",
+                "url": "https://www.westernunion.com/us/en/send-money-to-portugal.html",
+                "date": "2026-12-22"
+            }
+        },
+        {
+            "service": "pt.remitly",
+            "network": "remitly",
+            "name": "Remitly",
+            "provider": "Remitly",
+            "currencies": [
+                "EUR"
+            ],
+            "partners": [],
+            "fields": [
+                {
+                    "name": "name",
+                    "kind": "full_name",
+                    "required": true,
+                    "label": "Full name as it appears on their ID"
+                },
+                {
+                    "name": "address",
+                    "kind": "address",
+                    "required": false,
+                    "label": "Address"
+                },
+                {
+                    "name": "phone",
+                    "kind": "phone",
+                    "required": false,
+                    "label": "Phone number"
+                }
+            ],
+            "source": {
+                "name": "Remitly: send money to Portugal. Cash pickup is one of its delivery methods from the United States, received in EUR; the required details \"may include\" the full name as on the recipient's ID, their address and contact details such as a phone number. The pickup location is chosen in Remitly's own flow. No lengths are published.",
+                "url": "https://www.remitly.com/us/en/money-transfer/send-money-to-portugal",
+                "date": "2026-12-22"
+            }
+        },
+        {
+            "service": "pt.xoom",
+            "network": "xoom",
+            "name": "Xoom",
+            "provider": "PayPal",
+            "currencies": [
+                "EUR"
+            ],
+            "partners": [
+                "Ria"
+            ],
+            "fields": [
+                {
+                    "name": "name",
+                    "kind": "full_name",
+                    "required": true,
+                    "label": "Recipient's name"
+                },
+                {
+                    "name": "address",
+                    "kind": "address",
+                    "required": true,
+                    "label": "Address"
+                },
+                {
+                    "name": "phone",
+                    "kind": "phone",
+                    "required": true,
+                    "label": "Phone number"
+                }
+            ],
+            "source": {
+                "name": "Xoom: send money to Portugal. Cash pickup, USD to EUR, the only currency its calculator offers from the US; the recipient's name, address and phone number are asked for. No lengths are published.",
+                "url": "https://www.xoom.com/portugal/send-money",
+                "date": "2026-12-22"
+            }
+        }
+    ]
+}

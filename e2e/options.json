@@ -50,10 +50,10 @@
   "why": "No service pays out US dollars in Kenya."
  },
  {
-  "country": "NG",
-  "currency": "NGN",
+  "country": "KP",
+  "currency": "KPW",
   "services": [],
-  "why": "No data for Nigeria yet."
+  "why": "No service pays out in North Korea."
  },
  {
   "country": "XX",
@@ -178,6 +178,1695 @@
      "date": "2026-12-22"
     }
    }
+  ]
+ },
+ {
+  "country": "TZ",
+  "currency": "TZS",
+  "services": [
+   "tz.western_union",
+   "tz.remitly",
+   "tz.worldremit",
+   "tz.xoom"
+  ]
+ },
+ {
+  "country": "UG",
+  "currency": "UGX",
+  "services": [
+   "ug.western_union",
+   "ug.remitly",
+   "ug.worldremit",
+   "ug.xoom"
+  ]
+ },
+ {
+  "country": "RW",
+  "currency": "RWF",
+  "services": [
+   "rw.remitly",
+   "rw.worldremit",
+   "rw.xoom"
+  ]
+ },
+ {
+  "country": "BI",
+  "currency": "BIF",
+  "services": [
+   "bi.remitly",
+   "bi.xoom"
+  ]
+ },
+ {
+  "country": "CD",
+  "currency": "USD",
+  "services": [
+   "cd.western_union",
+   "cd.remitly",
+   "cd.xoom"
+  ]
+ },
+ {
+  "country": "SO",
+  "currency": "SOS",
+  "services": [
+   "so.remitly"
+  ]
+ },
+ {
+  "country": "SO",
+  "currency": "USD",
+  "services": [
+   "so.worldremit"
+  ]
+ },
+ {
+  "country": "ET",
+  "currency": "ETB",
+  "services": [
+   "et.western_union",
+   "et.remitly",
+   "et.worldremit",
+   "et.xoom"
+  ]
+ },
+ {
+  "country": "ZM",
+  "currency": "ZMW",
+  "services": [
+   "zm.western_union",
+   "zm.remitly",
+   "zm.xoom"
+  ]
+ },
+ {
+  "country": "MZ",
+  "currency": "MZN",
+  "services": [
+   "mz.western_union",
+   "mz.remitly"
+  ]
+ },
+ {
+  "country": "ZW",
+  "currency": "USD",
+  "services": [
+   "zw.western_union",
+   "zw.remitly",
+   "zw.worldremit",
+   "zw.xoom"
+  ]
+ },
+ {
+  "country": "MG",
+  "currency": "MGA",
+  "services": [
+   "mg.western_union",
+   "mg.remitly",
+   "mg.xoom"
+  ]
+ },
+ {
+  "country": "LS",
+  "currency": "LSL",
+  "services": [
+   "ls.western_union",
+   "ls.remitly"
+  ]
+ },
+ {
+  "country": "CG",
+  "currency": "XAF",
+  "services": [
+   "cg.western_union",
+   "cg.remitly",
+   "cg.worldremit"
+  ]
+ },
+ {
+  "country": "BW",
+  "currency": "BWP",
+  "services": [
+   "bw.western_union",
+   "bw.remitly",
+   "bw.worldremit"
+  ]
+ },
+ {
+  "country": "GH",
+  "currency": "GHS",
+  "services": [
+   "gh.western_union",
+   "gh.remitly",
+   "gh.worldremit",
+   "gh.xoom"
+  ]
+ },
+ {
+  "country": "LR",
+  "currency": "USD",
+  "services": [
+   "lr.western_union",
+   "lr.remitly",
+   "lr.xoom"
+  ]
+ },
+ {
+  "country": "SL",
+  "currency": "SLE",
+  "services": [
+   "sl.western_union",
+   "sl.remitly",
+   "sl.worldremit"
+  ]
+ },
+ {
+  "country": "GM",
+  "currency": "GMD",
+  "services": [
+   "gm.western_union",
+   "gm.remitly",
+   "gm.worldremit",
+   "gm.xoom"
+  ]
+ },
+ {
+  "country": "SN",
+  "currency": "XOF",
+  "services": [
+   "sn.western_union",
+   "sn.remitly",
+   "sn.worldremit",
+   "sn.xoom"
+  ]
+ },
+ {
+  "country": "CI",
+  "currency": "XOF",
+  "services": [
+   "ci.western_union",
+   "ci.remitly",
+   "ci.worldremit",
+   "ci.xoom"
+  ]
+ },
+ {
+  "country": "ML",
+  "currency": "XOF",
+  "services": [
+   "ml.western_union",
+   "ml.remitly",
+   "ml.xoom"
+  ]
+ },
+ {
+  "country": "BF",
+  "currency": "XOF",
+  "services": [
+   "bf.western_union",
+   "bf.remitly",
+   "bf.worldremit",
+   "bf.xoom"
+  ]
+ },
+ {
+  "country": "GN",
+  "currency": "GNF",
+  "services": [
+   "gn.western_union",
+   "gn.remitly",
+   "gn.worldremit",
+   "gn.xoom"
+  ]
+ },
+ {
+  "country": "NE",
+  "currency": "XOF",
+  "services": [
+   "ne.western_union",
+   "ne.remitly",
+   "ne.xoom"
+  ]
+ },
+ {
+  "country": "BJ",
+  "currency": "XOF",
+  "services": [
+   "bj.western_union",
+   "bj.remitly",
+   "bj.worldremit",
+   "bj.xoom"
+  ]
+ },
+ {
+  "country": "CM",
+  "currency": "XAF",
+  "services": [
+   "cm.western_union",
+   "cm.remitly",
+   "cm.worldremit",
+   "cm.xoom"
+  ]
+ },
+ {
+  "country": "GA",
+  "currency": "XAF",
+  "services": [
+   "ga.western_union",
+   "ga.remitly",
+   "ga.xoom"
+  ]
+ },
+ {
+  "country": "TD",
+  "currency": "XAF",
+  "services": [
+   "td.western_union",
+   "td.xoom"
+  ]
+ },
+ {
+  "country": "CF",
+  "currency": "XAF",
+  "services": [
+   "cf.western_union"
+  ]
+ },
+ {
+  "country": "GQ",
+  "currency": "XAF",
+  "services": [
+   "gq.western_union",
+   "gq.remitly"
+  ]
+ },
+ {
+  "country": "KM",
+  "currency": "KMF",
+  "services": [
+   "km.western_union",
+   "km.remitly",
+   "km.xoom"
+  ]
+ },
+ {
+  "country": "DJ",
+  "currency": "DJF",
+  "services": [
+   "dj.western_union",
+   "dj.remitly"
+  ]
+ },
+ {
+  "country": "MR",
+  "currency": "MRU",
+  "services": [
+   "mr.remitly"
+  ]
+ },
+ {
+  "country": "EG",
+  "currency": "USD",
+  "services": [
+   "eg.remitly"
+  ]
+ },
+ {
+  "country": "MA",
+  "currency": "MAD",
+  "services": [
+   "ma.western_union",
+   "ma.remitly",
+   "ma.worldremit",
+   "ma.xoom"
+  ]
+ },
+ {
+  "country": "TN",
+  "currency": "TND",
+  "services": [
+   "tn.western_union",
+   "tn.remitly",
+   "tn.worldremit",
+   "tn.xoom"
+  ]
+ },
+ {
+  "country": "SD",
+  "currency": "SDG",
+  "services": [
+   "sd.western_union"
+  ]
+ },
+ {
+  "country": "AO",
+  "currency": "AOA",
+  "services": [
+   "ao.western_union",
+   "ao.remitly"
+  ]
+ },
+ {
+  "country": "NA",
+  "currency": "NAD",
+  "services": [
+   "na.western_union"
+  ]
+ },
+ {
+  "country": "GW",
+  "currency": "XOF",
+  "services": [
+   "gw.western_union",
+   "gw.remitly",
+   "gw.xoom"
+  ]
+ },
+ {
+  "country": "MU",
+  "currency": "MUR",
+  "services": [
+   "mu.western_union",
+   "mu.remitly",
+   "mu.xoom"
+  ]
+ },
+ {
+  "country": "SC",
+  "currency": "SCR",
+  "services": [
+   "sc.western_union",
+   "sc.remitly",
+   "sc.xoom"
+  ]
+ },
+ {
+  "country": "ER",
+  "currency": "ERN",
+  "services": [
+   "er.western_union",
+   "er.remitly",
+   "er.xoom"
+  ]
+ },
+ {
+  "country": "NG",
+  "currency": "NGN",
+  "services": [
+   "ng.western_union",
+   "ng.remitly",
+   "ng.xoom"
+  ]
+ },
+ {
+  "country": "ZA",
+  "currency": "ZAR",
+  "services": [
+   "za.western_union",
+   "za.remitly",
+   "za.worldremit"
+  ]
+ },
+ {
+  "country": "BD",
+  "currency": "BDT",
+  "services": [
+   "bd.western_union",
+   "bd.remitly",
+   "bd.worldremit",
+   "bd.xoom"
+  ]
+ },
+ {
+  "country": "PK",
+  "currency": "PKR",
+  "services": [
+   "pk.western_union",
+   "pk.remitly",
+   "pk.worldremit",
+   "pk.xoom"
+  ]
+ },
+ {
+  "country": "LK",
+  "currency": "LKR",
+  "services": [
+   "lk.western_union",
+   "lk.remitly",
+   "lk.worldremit"
+  ]
+ },
+ {
+  "country": "NP",
+  "currency": "NPR",
+  "services": [
+   "np.western_union",
+   "np.remitly",
+   "np.worldremit",
+   "np.xoom"
+  ]
+ },
+ {
+  "country": "BT",
+  "currency": "BTN",
+  "services": [
+   "bt.western_union",
+   "bt.remitly",
+   "bt.xoom"
+  ]
+ },
+ {
+  "country": "MV",
+  "currency": "MVR",
+  "services": [
+   "mv.western_union"
+  ]
+ },
+ {
+  "country": "AF",
+  "currency": "AFN",
+  "services": [
+   "af.western_union"
+  ]
+ },
+ {
+  "country": "IN",
+  "currency": "INR",
+  "services": [
+   "in.western_union",
+   "in.remitly",
+   "in.xoom"
+  ]
+ },
+ {
+  "country": "KH",
+  "currency": "KHR",
+  "services": [
+   "kh.remitly",
+   "kh.worldremit"
+  ]
+ },
+ {
+  "country": "KH",
+  "currency": "USD",
+  "services": [
+   "kh.western_union"
+  ]
+ },
+ {
+  "country": "ID",
+  "currency": "IDR",
+  "services": [
+   "id.western_union",
+   "id.remitly",
+   "id.worldremit",
+   "id.xoom"
+  ]
+ },
+ {
+  "country": "LA",
+  "currency": "LAK",
+  "services": [
+   "la.western_union",
+   "la.remitly"
+  ]
+ },
+ {
+  "country": "LA",
+  "currency": "USD",
+  "services": [
+   "la.xoom"
+  ]
+ },
+ {
+  "country": "MY",
+  "currency": "MYR",
+  "services": [
+   "my.western_union",
+   "my.remitly",
+   "my.xoom"
+  ]
+ },
+ {
+  "country": "MM",
+  "currency": "MMK",
+  "services": [
+   "mm.western_union",
+   "mm.remitly"
+  ]
+ },
+ {
+  "country": "PH",
+  "currency": "PHP",
+  "services": [
+   "ph.western_union",
+   "ph.remitly",
+   "ph.worldremit"
+  ]
+ },
+ {
+  "country": "PH",
+  "currency": "USD",
+  "services": [
+   "ph.worldremit"
+  ]
+ },
+ {
+  "country": "SG",
+  "currency": "SGD",
+  "services": [
+   "sg.western_union",
+   "sg.xoom"
+  ]
+ },
+ {
+  "country": "TH",
+  "currency": "THB",
+  "services": [
+   "th.western_union",
+   "th.remitly",
+   "th.xoom"
+  ]
+ },
+ {
+  "country": "VN",
+  "currency": "VND",
+  "services": [
+   "vn.western_union",
+   "vn.remitly"
+  ]
+ },
+ {
+  "country": "TL",
+  "currency": "USD",
+  "services": [
+   "tl.remitly"
+  ]
+ },
+ {
+  "country": "BN",
+  "currency": "BND",
+  "services": [
+   "bn.western_union",
+   "bn.remitly"
+  ]
+ },
+ {
+  "country": "IQ",
+  "currency": "IQD",
+  "services": [
+   "iq.western_union"
+  ]
+ },
+ {
+  "country": "JO",
+  "currency": "JOD",
+  "services": [
+   "jo.western_union",
+   "jo.remitly"
+  ]
+ },
+ {
+  "country": "QA",
+  "currency": "QAR",
+  "services": [
+   "qa.western_union",
+   "qa.remitly",
+   "qa.worldremit",
+   "qa.xoom"
+  ]
+ },
+ {
+  "country": "TR",
+  "currency": "EUR",
+  "services": [
+   "tr.worldremit"
+  ]
+ },
+ {
+  "country": "TR",
+  "currency": "TRY",
+  "services": [
+   "tr.remitly"
+  ]
+ },
+ {
+  "country": "TR",
+  "currency": "USD",
+  "services": [
+   "tr.worldremit"
+  ]
+ },
+ {
+  "country": "AE",
+  "currency": "AED",
+  "services": [
+   "ae.western_union",
+   "ae.remitly",
+   "ae.xoom"
+  ]
+ },
+ {
+  "country": "YE",
+  "currency": "USD",
+  "services": [
+   "ye.western_union"
+  ]
+ },
+ {
+  "country": "KG",
+  "currency": "EUR",
+  "services": [
+   "kg.remitly"
+  ]
+ },
+ {
+  "country": "KG",
+  "currency": "USD",
+  "services": [
+   "kg.western_union"
+  ]
+ },
+ {
+  "country": "TJ",
+  "currency": "USD",
+  "services": [
+   "tj.western_union"
+  ]
+ },
+ {
+  "country": "AM",
+  "currency": "EUR",
+  "services": [
+   "am.remitly"
+  ]
+ },
+ {
+  "country": "LB",
+  "currency": "USD",
+  "services": [
+   "lb.western_union",
+   "lb.remitly",
+   "lb.worldremit"
+  ]
+ },
+ {
+  "country": "BH",
+  "currency": "BHD",
+  "services": [
+   "bh.western_union",
+   "bh.remitly",
+   "bh.xoom"
+  ]
+ },
+ {
+  "country": "IL",
+  "currency": "ILS",
+  "services": [
+   "il.remitly"
+  ]
+ },
+ {
+  "country": "OM",
+  "currency": "OMR",
+  "services": [
+   "om.western_union",
+   "om.remitly",
+   "om.xoom"
+  ]
+ },
+ {
+  "country": "DO",
+  "currency": "DOP",
+  "services": [
+   "do.western_union",
+   "do.remitly",
+   "do.worldremit"
+  ]
+ },
+ {
+  "country": "DO",
+  "currency": "USD",
+  "services": [
+   "do.worldremit"
+  ]
+ },
+ {
+  "country": "HT",
+  "currency": "HTG",
+  "services": [
+   "ht.western_union"
+  ]
+ },
+ {
+  "country": "HT",
+  "currency": "USD",
+  "services": [
+   "ht.remitly",
+   "ht.worldremit"
+  ]
+ },
+ {
+  "country": "BZ",
+  "currency": "BZD",
+  "services": [
+   "bz.western_union"
+  ]
+ },
+ {
+  "country": "HN",
+  "currency": "HNL",
+  "services": [
+   "hn.western_union",
+   "hn.remitly",
+   "hn.worldremit"
+  ]
+ },
+ {
+  "country": "BO",
+  "currency": "BOB",
+  "services": [
+   "bo.western_union",
+   "bo.remitly",
+   "bo.xoom"
+  ]
+ },
+ {
+  "country": "GY",
+  "currency": "GYD",
+  "services": [
+   "gy.western_union",
+   "gy.remitly",
+   "gy.xoom"
+  ]
+ },
+ {
+  "country": "PY",
+  "currency": "PYG",
+  "services": [
+   "py.remitly"
+  ]
+ },
+ {
+  "country": "PY",
+  "currency": "USD",
+  "services": [
+   "py.worldremit"
+  ]
+ },
+ {
+  "country": "FJ",
+  "currency": "FJD",
+  "services": [
+   "fj.western_union",
+   "fj.remitly",
+   "fj.xoom"
+  ]
+ },
+ {
+  "country": "SB",
+  "currency": "SBD",
+  "services": [
+   "sb.western_union"
+  ]
+ },
+ {
+  "country": "VU",
+  "currency": "VUV",
+  "services": [
+   "vu.western_union",
+   "vu.remitly"
+  ]
+ },
+ {
+  "country": "CK",
+  "currency": "NZD",
+  "services": [
+   "ck.western_union"
+  ]
+ },
+ {
+  "country": "WS",
+  "currency": "WST",
+  "services": [
+   "ws.western_union",
+   "ws.remitly"
+  ]
+ },
+ {
+  "country": "TO",
+  "currency": "TOP",
+  "services": [
+   "to.western_union",
+   "to.remitly",
+   "to.xoom"
+  ]
+ },
+ {
+  "country": "MD",
+  "currency": "USD",
+  "services": [
+   "md.remitly"
+  ]
+ },
+ {
+  "country": "TG",
+  "currency": "XOF",
+  "services": [
+   "tg.western_union",
+   "tg.remitly",
+   "tg.xoom"
+  ]
+ },
+ {
+  "country": "MW",
+  "currency": "MWK",
+  "services": [
+   "mw.western_union",
+   "mw.remitly",
+   "mw.worldremit",
+   "mw.xoom"
+  ]
+ },
+ {
+  "country": "CN",
+  "currency": "CNY",
+  "services": [
+   "cn.western_union"
+  ]
+ },
+ {
+  "country": "JP",
+  "currency": "JPY",
+  "services": [
+   "jp.western_union",
+   "jp.remitly"
+  ]
+ },
+ {
+  "country": "BS",
+  "currency": "BSD",
+  "services": [
+   "bs.western_union",
+   "bs.remitly"
+  ]
+ },
+ {
+  "country": "PE",
+  "currency": "PEN",
+  "services": [
+   "pe.western_union"
+  ]
+ },
+ {
+  "country": "PE",
+  "currency": "USD",
+  "services": [
+   "pe.western_union",
+   "pe.remitly",
+   "pe.worldremit"
+  ]
+ },
+ {
+  "country": "HK",
+  "currency": "HKD",
+  "services": [
+   "hk.remitly",
+   "hk.xoom"
+  ]
+ },
+ {
+  "country": "BB",
+  "currency": "BBD",
+  "services": [
+   "bb.western_union"
+  ]
+ },
+ {
+  "country": "DM",
+  "currency": "XCD",
+  "services": [
+   "dm.western_union"
+  ]
+ },
+ {
+  "country": "JM",
+  "currency": "JMD",
+  "services": [
+   "jm.western_union",
+   "jm.remitly",
+   "jm.worldremit"
+  ]
+ },
+ {
+  "country": "SV",
+  "currency": "USD",
+  "services": [
+   "sv.western_union",
+   "sv.remitly",
+   "sv.worldremit",
+   "sv.xoom"
+  ]
+ },
+ {
+  "country": "GT",
+  "currency": "GTQ",
+  "services": [
+   "gt.western_union",
+   "gt.remitly",
+   "gt.worldremit"
+  ]
+ },
+ {
+  "country": "MX",
+  "currency": "MXN",
+  "services": [
+   "mx.western_union",
+   "mx.remitly",
+   "mx.worldremit",
+   "mx.xoom"
+  ]
+ },
+ {
+  "country": "NI",
+  "currency": "USD",
+  "services": [
+   "ni.western_union",
+   "ni.remitly",
+   "ni.worldremit",
+   "ni.xoom"
+  ]
+ },
+ {
+  "country": "AR",
+  "currency": "ARS",
+  "services": [
+   "ar.western_union",
+   "ar.remitly",
+   "ar.worldremit",
+   "ar.xoom"
+  ]
+ },
+ {
+  "country": "BR",
+  "currency": "BRL",
+  "services": [
+   "br.western_union"
+  ]
+ },
+ {
+  "country": "CO",
+  "currency": "COP",
+  "services": [
+   "co.western_union",
+   "co.remitly",
+   "co.worldremit",
+   "co.xoom"
+  ]
+ },
+ {
+  "country": "PG",
+  "currency": "PGK",
+  "services": [
+   "pg.western_union"
+  ]
+ },
+ {
+  "country": "AL",
+  "currency": "ALL",
+  "services": [
+   "al.remitly"
+  ]
+ },
+ {
+  "country": "SA",
+  "currency": "SAR",
+  "services": [
+   "sa.western_union"
+  ]
+ },
+ {
+  "country": "UZ",
+  "currency": "USD",
+  "services": [
+   "uz.western_union",
+   "uz.remitly"
+  ]
+ },
+ {
+  "country": "MO",
+  "currency": "MOP",
+  "services": [
+   "mo.western_union"
+  ]
+ },
+ {
+  "country": "MN",
+  "currency": "EUR",
+  "services": [
+   "mn.xoom"
+  ]
+ },
+ {
+  "country": "MN",
+  "currency": "MNT",
+  "services": [
+   "mn.remitly"
+  ]
+ },
+ {
+  "country": "KR",
+  "currency": "KRW",
+  "services": [
+   "kr.western_union"
+  ]
+ },
+ {
+  "country": "TW",
+  "currency": "USD",
+  "services": [
+   "tw.western_union"
+  ]
+ },
+ {
+  "country": "TT",
+  "currency": "TTD",
+  "services": [
+   "tt.western_union",
+   "tt.remitly",
+   "tt.xoom"
+  ]
+ },
+ {
+  "country": "PA",
+  "currency": "USD",
+  "services": [
+   "pa.western_union",
+   "pa.remitly",
+   "pa.worldremit"
+  ]
+ },
+ {
+  "country": "CL",
+  "currency": "CLP",
+  "services": [
+   "cl.western_union",
+   "cl.remitly",
+   "cl.worldremit"
+  ]
+ },
+ {
+  "country": "EC",
+  "currency": "USD",
+  "services": [
+   "ec.western_union",
+   "ec.remitly",
+   "ec.worldremit",
+   "ec.xoom"
+  ]
+ },
+ {
+  "country": "SR",
+  "currency": "EUR",
+  "services": [
+   "sr.remitly"
+  ]
+ },
+ {
+  "country": "SR",
+  "currency": "USD",
+  "services": [
+   "sr.western_union"
+  ]
+ },
+ {
+  "country": "UY",
+  "currency": "UYU",
+  "services": [
+   "uy.remitly"
+  ]
+ },
+ {
+  "country": "CV",
+  "currency": "CVE",
+  "services": [
+   "cv.western_union",
+   "cv.remitly"
+  ]
+ },
+ {
+  "country": "KW",
+  "currency": "KWD",
+  "services": [
+   "kw.western_union"
+  ]
+ },
+ {
+  "country": "CR",
+  "currency": "CRC",
+  "services": [
+   "cr.remitly",
+   "cr.worldremit"
+  ]
+ },
+ {
+  "country": "CR",
+  "currency": "USD",
+  "services": [
+   "cr.worldremit"
+  ]
+ },
+ {
+  "country": "CA",
+  "currency": "CAD",
+  "services": [
+   "ca.western_union",
+   "ca.remitly",
+   "ca.xoom"
+  ]
+ },
+ {
+  "country": "US",
+  "currency": "USD",
+  "services": [
+   "us.xoom"
+  ]
+ },
+ {
+  "country": "AU",
+  "currency": "AUD",
+  "services": [
+   "au.western_union",
+   "au.remitly",
+   "au.xoom"
+  ]
+ },
+ {
+  "country": "CZ",
+  "currency": "CZK",
+  "services": [
+   "cz.western_union",
+   "cz.remitly"
+  ]
+ },
+ {
+  "country": "HU",
+  "currency": "HUF",
+  "services": [
+   "hu.western_union"
+  ]
+ },
+ {
+  "country": "PL",
+  "currency": "PLN",
+  "services": [
+   "pl.western_union",
+   "pl.remitly",
+   "pl.xoom"
+  ]
+ },
+ {
+  "country": "RO",
+  "currency": "RON",
+  "services": [
+   "ro.remitly"
+  ]
+ },
+ {
+  "country": "SK",
+  "currency": "EUR",
+  "services": [
+   "sk.western_union"
+  ]
+ },
+ {
+  "country": "DK",
+  "currency": "DKK",
+  "services": [
+   "dk.western_union",
+   "dk.remitly",
+   "dk.xoom"
+  ]
+ },
+ {
+  "country": "FI",
+  "currency": "EUR",
+  "services": [
+   "fi.western_union",
+   "fi.remitly",
+   "fi.xoom"
+  ]
+ },
+ {
+  "country": "NO",
+  "currency": "NOK",
+  "services": [
+   "no.western_union",
+   "no.xoom"
+  ]
+ },
+ {
+  "country": "SE",
+  "currency": "SEK",
+  "services": [
+   "se.western_union",
+   "se.xoom"
+  ]
+ },
+ {
+  "country": "HR",
+  "currency": "EUR",
+  "services": [
+   "hr.western_union"
+  ]
+ },
+ {
+  "country": "GR",
+  "currency": "EUR",
+  "services": [
+   "gr.western_union",
+   "gr.remitly",
+   "gr.xoom"
+  ]
+ },
+ {
+  "country": "IT",
+  "currency": "EUR",
+  "services": [
+   "it.western_union",
+   "it.remitly",
+   "it.xoom"
+  ]
+ },
+ {
+  "country": "PT",
+  "currency": "EUR",
+  "services": [
+   "pt.western_union",
+   "pt.remitly",
+   "pt.xoom"
+  ]
+ },
+ {
+  "country": "RS",
+  "currency": "EUR",
+  "services": [
+   "rs.xoom"
+  ]
+ },
+ {
+  "country": "RS",
+  "currency": "RSD",
+  "services": [
+   "rs.remitly"
+  ]
+ },
+ {
+  "country": "SI",
+  "currency": "EUR",
+  "services": [
+   "si.western_union"
+  ]
+ },
+ {
+  "country": "ES",
+  "currency": "EUR",
+  "services": [
+   "es.western_union",
+   "es.remitly",
+   "es.xoom"
+  ]
+ },
+ {
+  "country": "AT",
+  "currency": "EUR",
+  "services": [
+   "at.western_union",
+   "at.xoom"
+  ]
+ },
+ {
+  "country": "BE",
+  "currency": "EUR",
+  "services": [
+   "be.western_union",
+   "be.xoom"
+  ]
+ },
+ {
+  "country": "FR",
+  "currency": "EUR",
+  "services": [
+   "fr.western_union",
+   "fr.remitly",
+   "fr.xoom"
+  ]
+ },
+ {
+  "country": "DE",
+  "currency": "EUR",
+  "services": [
+   "de.western_union",
+   "de.remitly",
+   "de.xoom"
+  ]
+ },
+ {
+  "country": "LU",
+  "currency": "EUR",
+  "services": [
+   "lu.western_union",
+   "lu.remitly",
+   "lu.xoom"
+  ]
+ },
+ {
+  "country": "NL",
+  "currency": "EUR",
+  "services": [
+   "nl.western_union",
+   "nl.remitly",
+   "nl.xoom"
+  ]
+ },
+ {
+  "country": "CH",
+  "currency": "CHF",
+  "services": [
+   "ch.western_union",
+   "ch.xoom"
+  ]
+ },
+ {
+  "country": "AG",
+  "currency": "XCD",
+  "services": [
+   "ag.western_union",
+   "ag.remitly",
+   "ag.xoom"
+  ]
+ },
+ {
+  "country": "AS",
+  "currency": "USD",
+  "services": [
+   "as.western_union"
+  ]
+ },
+ {
+  "country": "AW",
+  "currency": "AWG",
+  "services": [
+   "aw.western_union"
+  ]
+ },
+ {
+  "country": "BA",
+  "currency": "BAM",
+  "services": [
+   "ba.western_union",
+   "ba.remitly",
+   "ba.xoom"
+  ]
+ },
+ {
+  "country": "CY",
+  "currency": "EUR",
+  "services": [
+   "cy.western_union",
+   "cy.remitly"
+  ]
+ },
+ {
+  "country": "EE",
+  "currency": "EUR",
+  "services": [
+   "ee.western_union",
+   "ee.remitly"
+  ]
+ },
+ {
+  "country": "FM",
+  "currency": "USD",
+  "services": [
+   "fm.western_union"
+  ]
+ },
+ {
+  "country": "GB",
+  "currency": "GBP",
+  "services": [
+   "gb.remitly",
+   "gb.xoom"
+  ]
+ },
+ {
+  "country": "GD",
+  "currency": "XCD",
+  "services": [
+   "gd.western_union"
+  ]
+ },
+ {
+  "country": "GE",
+  "currency": "EUR",
+  "services": [
+   "ge.remitly"
+  ]
+ },
+ {
+  "country": "GF",
+  "currency": "EUR",
+  "services": [
+   "gf.western_union",
+   "gf.xoom"
+  ]
+ },
+ {
+  "country": "GI",
+  "currency": "GBP",
+  "services": [
+   "gi.western_union"
+  ]
+ },
+ {
+  "country": "GU",
+  "currency": "USD",
+  "services": [
+   "gu.western_union"
+  ]
+ },
+ {
+  "country": "IE",
+  "currency": "EUR",
+  "services": [
+   "ie.western_union",
+   "ie.remitly",
+   "ie.xoom"
+  ]
+ },
+ {
+  "country": "KN",
+  "currency": "XCD",
+  "services": [
+   "kn.remitly",
+   "kn.xoom"
+  ]
+ },
+ {
+  "country": "KY",
+  "currency": "KYD",
+  "services": [
+   "ky.western_union"
+  ]
+ },
+ {
+  "country": "LC",
+  "currency": "XCD",
+  "services": [
+   "lc.western_union"
+  ]
+ },
+ {
+  "country": "LI",
+  "currency": "CHF",
+  "services": [
+   "li.western_union"
+  ]
+ },
+ {
+  "country": "LT",
+  "currency": "EUR",
+  "services": [
+   "lt.western_union",
+   "lt.remitly"
+  ]
+ },
+ {
+  "country": "LV",
+  "currency": "EUR",
+  "services": [
+   "lv.western_union"
+  ]
+ },
+ {
+  "country": "ME",
+  "currency": "EUR",
+  "services": [
+   "me.western_union",
+   "me.remitly",
+   "me.xoom"
+  ]
+ },
+ {
+  "country": "MH",
+  "currency": "USD",
+  "services": [
+   "mh.western_union"
+  ]
+ },
+ {
+  "country": "MK",
+  "currency": "EUR",
+  "services": [
+   "mk.remitly"
+  ]
+ },
+ {
+  "country": "MP",
+  "currency": "USD",
+  "services": [
+   "mp.western_union"
+  ]
+ },
+ {
+  "country": "MQ",
+  "currency": "EUR",
+  "services": [
+   "mq.xoom"
+  ]
+ },
+ {
+  "country": "MS",
+  "currency": "XCD",
+  "services": [
+   "ms.western_union"
+  ]
+ },
+ {
+  "country": "MT",
+  "currency": "EUR",
+  "services": [
+   "mt.western_union"
+  ]
+ },
+ {
+  "country": "NR",
+  "currency": "AUD",
+  "services": [
+   "nr.western_union"
+  ]
+ },
+ {
+  "country": "NU",
+  "currency": "NZD",
+  "services": [
+   "nu.western_union"
+  ]
+ },
+ {
+  "country": "NZ",
+  "currency": "NZD",
+  "services": [
+   "nz.western_union",
+   "nz.xoom"
+  ]
+ },
+ {
+  "country": "PR",
+  "currency": "USD",
+  "services": [
+   "pr.western_union",
+   "pr.remitly",
+   "pr.xoom"
+  ]
+ },
+ {
+  "country": "PW",
+  "currency": "USD",
+  "services": [
+   "pw.western_union"
+  ]
+ },
+ {
+  "country": "RE",
+  "currency": "EUR",
+  "services": [
+   "re.xoom"
+  ]
+ },
+ {
+  "country": "TC",
+  "currency": "USD",
+  "services": [
+   "tc.western_union"
+  ]
+ },
+ {
+  "country": "TM",
+  "currency": "USD",
+  "services": [
+   "tm.western_union"
+  ]
+ },
+ {
+  "country": "UA",
+  "currency": "UAH",
+  "services": [
+   "ua.western_union"
+  ]
+ },
+ {
+  "country": "UA",
+  "currency": "USD",
+  "services": [
+   "ua.remitly"
+  ]
+ },
+ {
+  "country": "VC",
+  "currency": "XCD",
+  "services": [
+   "vc.western_union"
+  ]
+ },
+ {
+  "country": "VG",
+  "currency": "USD",
+  "services": [
+   "vg.western_union"
+  ]
+ },
+ {
+  "country": "VI",
+  "currency": "USD",
+  "services": [
+   "vi.xoom"
+  ]
+ },
+ {
+  "country": "XK",
+  "currency": "EUR",
+  "services": [
+   "xk.western_union",
+   "xk.remitly"
+  ]
+ },
+ {
+  "country": "YT",
+  "currency": "EUR",
+  "services": [
+   "yt.xoom"
   ]
  }
 ]

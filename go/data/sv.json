@@ -1,0 +1,162 @@
+{
+    "country": "SV",
+    "services": [
+        {
+            "service": "sv.western_union",
+            "network": "western_union",
+            "name": "Western Union",
+            "provider": "Western Union",
+            "currencies": [
+                "USD"
+            ],
+            "partners": [],
+            "fields": [
+                {
+                    "name": "name",
+                    "kind": "full_name",
+                    "required": true,
+                    "label": "Receiver's name"
+                },
+                {
+                    "name": "address",
+                    "kind": "address",
+                    "required": true,
+                    "label": "Address"
+                }
+            ],
+            "source": {
+                "name": "Western Union: send money to El Salvador. Cash pickup at a Western Union agent location; the calculator pays out USD; for a cash pickup \"you need their name and address as they appear on their official ID\". The name is required because the receiver collects with ID. No lengths are published.",
+                "url": "https://www.westernunion.com/us/en/send-money-to-el-salvador.html",
+                "date": "2026-12-22"
+            }
+        },
+        {
+            "service": "sv.remitly",
+            "network": "remitly",
+            "name": "Remitly",
+            "provider": "Remitly",
+            "currencies": [
+                "USD"
+            ],
+            "partners": [],
+            "fields": [
+                {
+                    "name": "name",
+                    "kind": "full_name",
+                    "required": true,
+                    "label": "Full name as it appears on their ID"
+                },
+                {
+                    "name": "address",
+                    "kind": "address",
+                    "required": false,
+                    "label": "Address"
+                },
+                {
+                    "name": "phone",
+                    "kind": "phone",
+                    "required": false,
+                    "label": "Phone number"
+                }
+            ],
+            "source": {
+                "name": "Remitly: send money to El Salvador. Cash pickup is one of its delivery methods from the United States, received in USD; the required details \"may include\" the full name as on the recipient's ID, their address and contact details such as a phone number. The pickup location is chosen in Remitly's own flow. No lengths are published.",
+                "url": "https://www.remitly.com/us/en/money-transfer/send-money-to-el-salvador",
+                "date": "2026-12-22"
+            }
+        },
+        {
+            "service": "sv.worldremit",
+            "network": "worldremit",
+            "name": "WorldRemit",
+            "provider": "WorldRemit",
+            "currencies": [
+                "USD"
+            ],
+            "partners": [
+                "Banco Agrícola",
+                "Credomatic El Salvador",
+                "Banco Azteca El Salvador",
+                "Fedecredito",
+                "Fedecaces",
+                "Davivienda El Salvador"
+            ],
+            "fields": [
+                {
+                    "name": "first_name",
+                    "kind": "first_name",
+                    "required": true,
+                    "label": "First name"
+                },
+                {
+                    "name": "last_name",
+                    "kind": "last_name",
+                    "required": true,
+                    "label": "Last name"
+                },
+                {
+                    "name": "city",
+                    "kind": "city",
+                    "required": true,
+                    "label": "City"
+                },
+                {
+                    "name": "phone",
+                    "kind": "phone",
+                    "required": true,
+                    "label": "Mobile number",
+                    "mobile": true
+                },
+                {
+                    "name": "email",
+                    "kind": "email",
+                    "required": false,
+                    "label": "Email"
+                }
+            ],
+            "source": {
+                "name": "WorldRemit: cash pickup in El Salvador, \"US Dollars (USD) only\". The receiver's first and last name, matching their photo ID; their city; a mobile number for the SMS with the reference number; email optional. The sending reason it also asks is left out, as a compliance detail. No lengths are published.",
+                "url": "https://www.worldremit.com/en/el-salvador/cash-pickup",
+                "date": "2026-12-22"
+            }
+        },
+        {
+            "service": "sv.xoom",
+            "network": "xoom",
+            "name": "Xoom",
+            "provider": "PayPal",
+            "currencies": [
+                "USD"
+            ],
+            "partners": [
+                "Super Selectos",
+                "Banco Agricola"
+            ],
+            "fields": [
+                {
+                    "name": "name",
+                    "kind": "full_name",
+                    "required": true,
+                    "label": "Recipient's name"
+                },
+                {
+                    "name": "address",
+                    "kind": "address",
+                    "required": true,
+                    "label": "Address"
+                },
+                {
+                    "name": "phone",
+                    "kind": "phone",
+                    "required": true,
+                    "label": "Phone number"
+                }
+            ],
+            "source": {
+                "name": "Xoom: send money to El Salvador. Cash pickup, USD to USD, the only currency its calculator offers from the US; the recipient's name, address and phone number are asked for. No lengths are published.",
+                "url": "https://www.xoom.com/el-salvador/send-money",
+                "date": "2026-12-22"
+            }
+        }
+    ]
+}

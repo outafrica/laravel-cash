@@ -6,4 +6,196 @@
 - `options(country, currency, from)` lists the cash pickup services that pay out in a country and currency, with the fields to ask about the recipient.
 - `check(service, field, value, from)` checks a recipient's name, address, city, phone number or email address as it is typed, with the same answers in PHP, Go and Rust, and the Laravel rule `cash:<service>,<field>` and `Rules\Field` fail only when it isn't valid.
 - `stale(today)` and `php artisan cash:report` list the entries not checked against their source for over a year.
+- Afghanistan: Western Union.
+- Albania: Remitly.
+- American Samoa: Western Union.
+- Angola: Western Union and Remitly.
+- Antigua and Barbuda: Western Union, Remitly and Xoom.
+- Argentina: Western Union, Remitly, WorldRemit and Xoom.
+- Armenia: Remitly.
+- Aruba: Western Union.
+- Australia: Western Union, Remitly and Xoom.
+- Austria: Western Union and Xoom.
+- Bahamas: Western Union and Remitly.
+- Bahrain: Western Union, Remitly and Xoom.
+- Bangladesh: Western Union, Remitly, WorldRemit and Xoom.
+- Barbados: Western Union.
+- Belgium: Western Union and Xoom.
+- Belize: Western Union.
+- Benin: Western Union, Remitly, WorldRemit and Xoom.
+- Bhutan: Western Union, Remitly and Xoom.
+- Bolivia: Western Union, Remitly and Xoom.
+- Bosnia and Herzegovina: Western Union, Remitly and Xoom.
+- Botswana: Western Union, Remitly and WorldRemit.
+- Brazil: Western Union.
+- British Virgin Islands: Western Union.
+- Brunei: Western Union and Remitly.
+- Burkina Faso: Western Union, Remitly, WorldRemit and Xoom.
+- Burundi: Remitly and Xoom.
+- Cabo Verde: Western Union and Remitly.
+- Cambodia: Western Union, Remitly and WorldRemit.
+- Cameroon: Western Union, Remitly, WorldRemit and Xoom.
+- Canada: Western Union, Remitly and Xoom.
+- Cayman Islands: Western Union.
+- Central African Republic: Western Union.
+- Chad: Western Union and Xoom.
+- Chile: Western Union, Remitly and WorldRemit.
+- China: Western Union.
+- Colombia: Western Union, Remitly, WorldRemit and Xoom.
+- Comoros: Western Union, Remitly and Xoom.
+- Cook Islands: Western Union.
+- Costa Rica: Remitly and WorldRemit.
+- Croatia: Western Union.
+- Cyprus: Western Union and Remitly.
+- Czechia: Western Union and Remitly.
+- Côte d'Ivoire: Western Union, Remitly, WorldRemit and Xoom.
+- Democratic Republic of the Congo: Western Union, Remitly and Xoom.
+- Denmark: Western Union, Remitly and Xoom.
+- Djibouti: Western Union and Remitly.
+- Dominica: Western Union.
+- Dominican Republic: Western Union, Remitly and WorldRemit.
+- Ecuador: Western Union, Remitly, WorldRemit and Xoom.
+- Egypt: Remitly.
+- El Salvador: Western Union, Remitly, WorldRemit and Xoom.
+- Equatorial Guinea: Western Union and Remitly.
+- Eritrea: Western Union, Remitly and Xoom.
+- Estonia: Western Union and Remitly.
+- Ethiopia: Western Union, Remitly, WorldRemit and Xoom.
+- Fiji: Western Union, Remitly and Xoom.
+- Finland: Western Union, Remitly and Xoom.
+- France: Western Union, Remitly and Xoom.
+- French Guiana: Western Union and Xoom.
+- Gabon: Western Union, Remitly and Xoom.
+- Gambia: Western Union, Remitly, WorldRemit and Xoom.
+- Georgia: Remitly.
+- Germany: Western Union, Remitly and Xoom.
+- Ghana: Western Union, Remitly, WorldRemit and Xoom.
+- Gibraltar: Western Union.
+- Greece: Western Union, Remitly and Xoom.
+- Grenada: Western Union.
+- Guam: Western Union.
+- Guatemala: Western Union, Remitly and WorldRemit.
+- Guinea-Bissau: Western Union, Remitly and Xoom.
+- Guinea: Western Union, Remitly, WorldRemit and Xoom.
+- Guyana: Western Union, Remitly and Xoom.
+- Haiti: Western Union, Remitly and WorldRemit.
+- Honduras: Western Union, Remitly and WorldRemit.
+- Hong Kong: Remitly and Xoom.
+- Hungary: Western Union.
+- India: Western Union, Remitly and Xoom.
+- Indonesia: Western Union, Remitly, WorldRemit and Xoom.
+- Iraq: Western Union.
+- Ireland: Western Union, Remitly and Xoom.
+- Israel: Remitly.
+- Italy: Western Union, Remitly and Xoom.
+- Jamaica: Western Union, Remitly and WorldRemit.
+- Japan: Western Union and Remitly.
+- Jordan: Western Union and Remitly.
 - Kenya: Western Union, Remitly, WorldRemit and Xoom.
+- Kosovo: Western Union and Remitly.
+- Kuwait: Western Union.
+- Kyrgyzstan: Western Union and Remitly.
+- Laos: Western Union, Remitly and Xoom.
+- Latvia: Western Union.
+- Lebanon: Western Union, Remitly and WorldRemit.
+- Lesotho: Western Union and Remitly.
+- Liberia: Western Union, Remitly and Xoom.
+- Liechtenstein: Western Union.
+- Lithuania: Western Union and Remitly.
+- Luxembourg: Western Union, Remitly and Xoom.
+- Macao: Western Union.
+- Madagascar: Western Union, Remitly and Xoom.
+- Malawi: Western Union, Remitly, WorldRemit and Xoom.
+- Malaysia: Western Union, Remitly and Xoom.
+- Maldives: Western Union.
+- Mali: Western Union, Remitly and Xoom.
+- Malta: Western Union.
+- Marshall Islands: Western Union.
+- Martinique: Xoom.
+- Mauritania: Remitly.
+- Mauritius: Western Union, Remitly and Xoom.
+- Mayotte: Xoom.
+- Mexico: Western Union, Remitly, WorldRemit and Xoom.
+- Micronesia: Western Union.
+- Moldova: Remitly.
+- Mongolia: Remitly and Xoom.
+- Montenegro: Western Union, Remitly and Xoom.
+- Montserrat: Western Union.
+- Morocco: Western Union, Remitly, WorldRemit and Xoom.
+- Mozambique: Western Union and Remitly.
+- Myanmar: Western Union and Remitly.
+- Namibia: Western Union.
+- Nauru: Western Union.
+- Nepal: Western Union, Remitly, WorldRemit and Xoom.
+- Netherlands: Western Union, Remitly and Xoom.
+- New Zealand: Western Union and Xoom.
+- Nicaragua: Western Union, Remitly, WorldRemit and Xoom.
+- Niger: Western Union, Remitly and Xoom.
+- Nigeria: Western Union, Remitly and Xoom.
+- Niue: Western Union.
+- North Macedonia: Remitly.
+- Northern Mariana Islands: Western Union.
+- Norway: Western Union and Xoom.
+- Oman: Western Union, Remitly and Xoom.
+- Pakistan: Western Union, Remitly, WorldRemit and Xoom.
+- Palau: Western Union.
+- Panama: Western Union, Remitly and WorldRemit.
+- Papua New Guinea: Western Union.
+- Paraguay: Remitly and WorldRemit.
+- Peru: Western Union, Remitly and WorldRemit.
+- Philippines: Western Union, Remitly and WorldRemit.
+- Poland: Western Union, Remitly and Xoom.
+- Portugal: Western Union, Remitly and Xoom.
+- Puerto Rico: Western Union, Remitly and Xoom.
+- Qatar: Western Union, Remitly, WorldRemit and Xoom.
+- Republic of the Congo: Western Union, Remitly and WorldRemit.
+- Romania: Remitly.
+- Rwanda: Remitly, WorldRemit and Xoom.
+- Réunion: Xoom.
+- Saint Kitts and Nevis: Remitly and Xoom.
+- Saint Lucia: Western Union.
+- Saint Vincent and the Grenadines: Western Union.
+- Samoa: Western Union and Remitly.
+- Saudi Arabia: Western Union.
+- Senegal: Western Union, Remitly, WorldRemit and Xoom.
+- Serbia: Remitly and Xoom.
+- Seychelles: Western Union, Remitly and Xoom.
+- Sierra Leone: Western Union, Remitly and WorldRemit.
+- Singapore: Western Union and Xoom.
+- Slovakia: Western Union.
+- Slovenia: Western Union.
+- Solomon Islands: Western Union.
+- Somalia: Remitly and WorldRemit.
+- South Africa: Western Union, Remitly and WorldRemit.
+- South Korea: Western Union.
+- Spain: Western Union, Remitly and Xoom.
+- Sri Lanka: Western Union, Remitly and WorldRemit.
+- Sudan: Western Union.
+- Suriname: Western Union and Remitly.
+- Sweden: Western Union and Xoom.
+- Switzerland: Western Union and Xoom.
+- Taiwan: Western Union.
+- Tajikistan: Western Union.
+- Tanzania: Western Union, Remitly, WorldRemit and Xoom.
+- Thailand: Western Union, Remitly and Xoom.
+- Timor-Leste: Remitly.
+- Togo: Western Union, Remitly and Xoom.
+- Tonga: Western Union, Remitly and Xoom.
+- Trinidad and Tobago: Western Union, Remitly and Xoom.
+- Tunisia: Western Union, Remitly, WorldRemit and Xoom.
+- Turkey: Remitly and WorldRemit.
+- Turkmenistan: Western Union.
+- Turks and Caicos Islands: Western Union.
+- US Virgin Islands: Xoom.
+- Uganda: Western Union, Remitly, WorldRemit and Xoom.
+- Ukraine: Western Union and Remitly.
+- United Arab Emirates: Western Union, Remitly and Xoom.
+- United Kingdom: Remitly and Xoom.
+- United States: Xoom.
+- Uruguay: Remitly.
+- Uzbekistan: Western Union and Remitly.
+- Vanuatu: Western Union and Remitly.
+- Vietnam: Western Union and Remitly.
+- Yemen: Western Union.
+- Zambia: Western Union, Remitly and Xoom.
+- Zimbabwe: Western Union, Remitly, WorldRemit and Xoom.

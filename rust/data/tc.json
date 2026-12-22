@@ -1,0 +1,28 @@
+{
+    "country": "TC",
+    "services": [
+        {
+            "service": "tc.western_union",
+            "network": "western_union",
+            "name": "Western Union",
+            "provider": "Western Union",
+            "currencies": [
+                "USD"
+            ],
+            "partners": [],
+            "fields": [
+                {
+                    "name": "name",
+                    "kind": "full_name",
+                    "required": true,
+                    "label": "Receiver's name"
+                }
+            ],
+            "source": {
+                "name": "Western Union: send money to Turks and Caicos Islands. The page says receivers can pick up cash at a Western Union agent location in Turks and Caicos Islands, and Western Union's agent locator lists locations there; USD is the only currency its calculator offers. The page names no receiver details for cash pickup: the name is required because the receiver collects with ID. No lengths are published.",
+                "url": "https://www.westernunion.com/us/en/send-money-to-turks-and-caicos-islands.html",
+                "date": "2026-12-22"
+            }
+        }
+    ]
+}

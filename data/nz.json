@@ -1,0 +1,67 @@
+{
+    "country": "NZ",
+    "services": [
+        {
+            "service": "nz.western_union",
+            "network": "western_union",
+            "name": "Western Union",
+            "provider": "Western Union",
+            "currencies": [
+                "NZD"
+            ],
+            "partners": [],
+            "fields": [
+                {
+                    "name": "name",
+                    "kind": "full_name",
+                    "required": true,
+                    "label": "Receiver's name"
+                }
+            ],
+            "source": {
+                "name": "Western Union: send money to New Zealand. The page says receivers can pick up cash at a Western Union agent location in New Zealand, and Western Union's agent locator lists locations there; NZD is the only currency its calculator offers. The page names no receiver details for cash pickup: the name is required because the receiver collects with ID. No lengths are published.",
+                "url": "https://www.westernunion.com/us/en/send-money-to-new-zealand.html",
+                "date": "2026-12-22"
+            }
+        },
+        {
+            "service": "nz.xoom",
+            "network": "xoom",
+            "name": "Xoom",
+            "provider": "PayPal",
+            "currencies": [
+                "NZD"
+            ],
+            "partners": [
+                "Caltex Queenstown",
+                "Ceylon Exchange",
+                "Imex Money Transfer"
+            ],
+            "fields": [
+                {
+                    "name": "name",
+                    "kind": "full_name",
+                    "required": true,
+                    "label": "Recipient's name"
+                },
+                {
+                    "name": "address",
+                    "kind": "address",
+                    "required": true,
+                    "label": "Address"
+                },
+                {
+                    "name": "phone",
+                    "kind": "phone",
+                    "required": true,
+                    "label": "Phone number"
+                }
+            ],
+            "source": {
+                "name": "Xoom: send money to New Zealand. Cash pickup, USD to NZD, the only currency its calculator offers from the US; the recipient's name, address and phone number are asked for. No lengths are published.",
+                "url": "https://www.xoom.com/new-zealand/send-money",
+                "date": "2026-12-22"
+            }
+        }
+    ]
+}
