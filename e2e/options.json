@@ -706,5 +706,13 @@
    "my.remitly",
    "my.xoom"
   ]
+ },
+ {
+  "country": "MM",
+  "currency": "MMK",
+  "services": [
+   "mm.western_union",
+   "mm.remitly"
+  ]
  }
 ]

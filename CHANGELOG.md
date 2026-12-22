@@ -45,6 +45,7 @@
 - Mauritius: Western Union, Remitly and Xoom.
 - Morocco: Western Union, Remitly, WorldRemit and Xoom.
 - Mozambique: Western Union and Remitly.
+- Myanmar: Western Union and Remitly.
 - Namibia: Western Union.
 - Nepal: Western Union, Remitly, WorldRemit and Xoom.
 - Niger: Western Union, Remitly and Xoom.
