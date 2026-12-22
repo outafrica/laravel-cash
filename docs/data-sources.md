@@ -34,3 +34,13 @@ Rules the maintainer set on 2026-12-22:
 | `tz.remitly` Remitly | TZS | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Tanzania](https://www.remitly.com/us/en/money-transfer/send-money-to-tanzania) |
 | `tz.worldremit` WorldRemit | TZS | `first_name`, `last_name`, `city`, `phone` mobile (required); `email` (optional) | The People's Bank of Zanzibar, CRDB Bank | [Cash pickup in Tanzania](https://www.worldremit.com/en/tanzania/cash-pickup) |
 | `tz.xoom` Xoom | TZS | `name`, `address`, `phone` (required) | Ecobank, CRDB Bank, ICB | [Send money to Tanzania](https://www.xoom.com/tanzania/send-money) |
+## Uganda
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `ug.western_union` Western Union | UGX | `name` (required) | none named for cash | [Send money to Uganda](https://www.westernunion.com/us/en/send-money-to-uganda.html) |
+| `ug.remitly` Remitly | UGX | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Uganda](https://www.remitly.com/us/en/money-transfer/send-money-to-uganda) |
+| `ug.worldremit` WorldRemit | UGX | `first_name`, `last_name`, `city`, `phone` mobile (required); `email` (optional) | Shumuk Forex Bureau, La-Cedri Bureau de Change, City Forex Bureau, Finca, Pride Microfinance, Diamond Trust Bank, Guild Frank Forex Bureau, DFCU Bank, Finance Trust Bank | [Cash pickup in Uganda](https://www.worldremit.com/en/uganda/cash-pickup) |
+| `ug.xoom` Xoom | UGX | `name`, `address`, `phone` (required) | Cairo International Bank, Pay Uganda | [Send money to Uganda](https://www.xoom.com/uganda/send-money) |

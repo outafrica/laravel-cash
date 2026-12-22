@@ -8,3 +8,4 @@
 - `stale(today)` and `php artisan cash:report` list the entries not checked against their source for over a year.
 - Kenya: Western Union, Remitly, WorldRemit and Xoom.
 - Tanzania: Western Union, Remitly, WorldRemit and Xoom.
+- Uganda: Western Union, Remitly, WorldRemit and Xoom.

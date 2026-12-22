@@ -189,5 +189,15 @@
    "tz.worldremit",
    "tz.xoom"
   ]
+ },
+ {
+  "country": "UG",
+  "currency": "UGX",
+  "services": [
+   "ug.western_union",
+   "ug.remitly",
+   "ug.worldremit",
+   "ug.xoom"
+  ]
  }
 ]

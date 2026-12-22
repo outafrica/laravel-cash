@@ -18,6 +18,7 @@ const MAX_PHONE_DIGITS: usize = 17;
 pub(crate) const FILES: &[&str] = &[
     include_str!("../data/ke.json"),
     include_str!("../data/tz.json"),
+    include_str!("../data/ug.json"),
 ];
 
 /// What a name may hold: letters, marks, digits, spaces and `'’-.,`.
