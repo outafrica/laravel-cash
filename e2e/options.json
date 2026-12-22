@@ -378,5 +378,15 @@
    "ml.remitly",
    "ml.xoom"
   ]
+ },
+ {
+  "country": "BF",
+  "currency": "XOF",
+  "services": [
+   "bf.western_union",
+   "bf.remitly",
+   "bf.worldremit",
+   "bf.xoom"
+  ]
  }
 ]

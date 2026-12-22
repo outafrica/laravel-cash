@@ -20,6 +20,17 @@ Rules the maintainer set on 2026-12-22:
 | `bw.remitly` Remitly | BWP | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Botswana](https://www.remitly.com/us/en/money-transfer/send-money-to-botswana) |
 | `bw.worldremit` WorldRemit | BWP | `first_name`, `last_name`, `city`, `phone` mobile (required); `email` (optional) | UAE Exchange | [Cash pickup in Botswana](https://www.worldremit.com/en/botswana/cash-pickup) |
 
+## Burkina Faso
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `bf.western_union` Western Union | XOF | `name` (required) | none named for cash | [Send money to Burkina Faso](https://www.westernunion.com/us/en/send-money-to-burkina-faso.html) |
+| `bf.remitly` Remitly | XOF | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Burkina Faso](https://www.remitly.com/us/en/money-transfer/send-money-to-burkina-faso) |
+| `bf.worldremit` WorldRemit | XOF | `first_name`, `last_name`, `city`, `phone` mobile (required); `email` (optional) | Coris Bank | [Cash pickup in Burkina Faso](https://www.worldremit.com/en/burkina-faso/cash-pickup) |
+| `bf.xoom` Xoom | XOF | `name`, `address`, `phone` (required) | Coris Bank, SONAPOST, Ecobank | [Send money to Burkina Faso](https://www.xoom.com/burkina-faso/send-money) |
+
 ## Burundi
 
 **Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
