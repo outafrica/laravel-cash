@@ -1028,5 +1028,14 @@
   "services": [
    "md.remitly"
   ]
+ },
+ {
+  "country": "TG",
+  "currency": "XOF",
+  "services": [
+   "tg.western_union",
+   "tg.remitly",
+   "tg.xoom"
+  ]
  }
 ]

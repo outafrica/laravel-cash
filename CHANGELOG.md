@@ -88,6 +88,7 @@
 - Tanzania: Western Union, Remitly, WorldRemit and Xoom.
 - Thailand: Western Union, Remitly and Xoom.
 - Timor-Leste: Remitly.
+- Togo: Western Union, Remitly and Xoom.
 - Tonga: Western Union, Remitly and Xoom.
 - Tunisia: Western Union, Remitly, WorldRemit and Xoom.
 - Turkey: Remitly and WorldRemit.
