@@ -52,6 +52,14 @@ answer, err := cash.Check("ke.worldremit", "phone", "0712 345 678", "")
 
 A check answers as the user types: `valid`, `complete`, `can_complete`, the value `formatted`, and a `reason` or `warnings`. A name is refused only for characters no name has, as names must match the recipient's ID in any script. A phone number may be a landline or any country's, written with `+`, unless the provider needs a mobile.
 
+## Coverage
+
+The services each country lists, read on the providers' own pages; [docs/data-sources.md](docs/data-sources.md) says where each comes from.
+
+| Country | Services |
+|---|---|
+| Kenya | Western Union, Remitly, WorldRemit, Xoom |
+
 ## More
 
 - [docs/answers.md](docs/answers.md): every answer, the same in each language
