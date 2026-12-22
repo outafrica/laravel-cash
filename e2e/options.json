@@ -697,5 +697,14 @@
   "services": [
    "la.xoom"
   ]
+ },
+ {
+  "country": "MY",
+  "currency": "MYR",
+  "services": [
+   "my.western_union",
+   "my.remitly",
+   "my.xoom"
+  ]
  }
 ]

@@ -90,6 +90,7 @@ The services each country lists, read on the providers' own pages; [docs/data-so
 | Lesotho | Western Union, Remitly |
 | Liberia | Western Union, Remitly, Xoom |
 | Madagascar | Western Union, Remitly, Xoom |
+| Malaysia | Western Union, Remitly, Xoom |
 | Maldives | Western Union |
 | Mali | Western Union, Remitly, Xoom |
 | Mauritania | Remitly |
