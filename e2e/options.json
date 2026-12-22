@@ -1054,5 +1054,13 @@
   "services": [
    "cn.western_union"
   ]
+ },
+ {
+  "country": "JP",
+  "currency": "JPY",
+  "services": [
+   "jp.western_union",
+   "jp.remitly"
+  ]
  }
 ]

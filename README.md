@@ -99,6 +99,7 @@ The services each country lists, read on the providers' own pages; [docs/data-so
 | Indonesia | Western Union, Remitly, WorldRemit, Xoom |
 | Iraq | Western Union |
 | Israel | Remitly |
+| Japan | Western Union, Remitly |
 | Jordan | Western Union, Remitly |
 | Kenya | Western Union, Remitly, WorldRemit, Xoom |
 | Kyrgyzstan | Western Union, Remitly |

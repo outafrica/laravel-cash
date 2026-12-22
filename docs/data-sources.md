@@ -426,6 +426,15 @@ Rules the maintainer set on 2026-12-22:
 - **Western Union** isn't listed: its calculator offers ILS, USD and the page doesn't say which is paid out in cash.
 - **Xoom** isn't listed: its calculator from the US offers ILS, EUR, USD and the page doesn't say which is paid out in cash.
 
+## Japan
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `jp.western_union` Western Union | JPY | `name` (required) | none named for cash | [Send money to Japan](https://www.westernunion.com/us/en/send-money-to-japan.html) |
+| `jp.remitly` Remitly | JPY | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Japan](https://www.remitly.com/us/en/money-transfer/send-money-to-japan) |
+
 ## Jordan
 
 **Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
