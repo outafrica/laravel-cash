@@ -1773,5 +1773,13 @@
   "services": [
    "nu.western_union"
   ]
+ },
+ {
+  "country": "NZ",
+  "currency": "NZD",
+  "services": [
+   "nz.western_union",
+   "nz.xoom"
+  ]
  }
 ]

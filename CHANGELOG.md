@@ -125,6 +125,7 @@
 - Nauru: Western Union.
 - Nepal: Western Union, Remitly, WorldRemit and Xoom.
 - Netherlands: Western Union, Remitly and Xoom.
+- New Zealand: Western Union and Xoom.
 - Nicaragua: Western Union, Remitly, WorldRemit and Xoom.
 - Niger: Western Union, Remitly and Xoom.
 - Nigeria: Western Union, Remitly and Xoom.

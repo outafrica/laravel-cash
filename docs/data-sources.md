@@ -1181,6 +1181,15 @@ Rules the maintainer set on 2026-12-22:
 | `nl.remitly` Remitly | EUR | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Netherlands](https://www.remitly.com/us/en/money-transfer/send-money-to-netherlands) |
 | `nl.xoom` Xoom | EUR | `name`, `address`, `phone` (required) | Ria | [Send money to Netherlands](https://www.xoom.com/netherlands/send-money) |
 
+## New Zealand
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `nz.western_union` Western Union | NZD | `name` (required) | none named for cash | [Send money to New Zealand](https://www.westernunion.com/us/en/send-money-to-new-zealand.html) |
+| `nz.xoom` Xoom | NZD | `name`, `address`, `phone` (required) | Caltex Queenstown, Ceylon Exchange, Imex Money Transfer | [Send money to New Zealand](https://www.xoom.com/new-zealand/send-money) |
+
 ## Nicaragua
 
 **Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
