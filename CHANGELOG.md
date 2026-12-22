@@ -55,6 +55,7 @@
 - Ethiopia: Western Union, Remitly, WorldRemit and Xoom.
 - Fiji: Western Union, Remitly and Xoom.
 - Finland: Western Union, Remitly and Xoom.
+- France: Western Union, Remitly and Xoom.
 - Gabon: Western Union, Remitly and Xoom.
 - Gambia: Western Union, Remitly, WorldRemit and Xoom.
 - Ghana: Western Union, Remitly, WorldRemit and Xoom.

@@ -1512,5 +1512,14 @@
    "be.western_union",
    "be.xoom"
   ]
+ },
+ {
+  "country": "FR",
+  "currency": "EUR",
+  "services": [
+   "fr.western_union",
+   "fr.remitly",
+   "fr.xoom"
+  ]
  }
 ]

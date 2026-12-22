@@ -496,6 +496,16 @@ Rules the maintainer set on 2026-12-22:
 | `fi.remitly` Remitly | EUR | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Finland](https://www.remitly.com/us/en/money-transfer/send-money-to-finland) |
 | `fi.xoom` Xoom | EUR | `name`, `address`, `phone` (required) | Ria | [Send money to Finland](https://www.xoom.com/finland/send-money) |
 
+## France
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `fr.western_union` Western Union | EUR | `name` (required) | none named for cash | [Send money to France](https://www.westernunion.com/us/en/send-money-to-france.html) |
+| `fr.remitly` Remitly | EUR | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to France](https://www.remitly.com/us/en/money-transfer/send-money-to-france) |
+| `fr.xoom` Xoom | EUR | `name`, `address`, `phone` (required) | Ria | [Send money to France](https://www.xoom.com/france/send-money) |
+
 ## Gabon
 
 **Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.

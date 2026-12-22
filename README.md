@@ -107,6 +107,7 @@ The services each country lists, read on the providers' own pages; [docs/data-so
 | Ethiopia | Western Union, Remitly, WorldRemit, Xoom |
 | Fiji | Western Union, Remitly, Xoom |
 | Finland | Western Union, Remitly, Xoom |
+| France | Western Union, Remitly, Xoom |
 | Gabon | Western Union, Remitly, Xoom |
 | Gambia | Western Union, Remitly, WorldRemit, Xoom |
 | Ghana | Western Union, Remitly, WorldRemit, Xoom |
