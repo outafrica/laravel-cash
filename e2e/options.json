@@ -1861,5 +1861,12 @@
    "xk.western_union",
    "xk.remitly"
   ]
+ },
+ {
+  "country": "YT",
+  "currency": "EUR",
+  "services": [
+   "yt.xoom"
+  ]
  }
 ]

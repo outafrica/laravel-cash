@@ -166,6 +166,7 @@ The services each country lists, read on the providers' own pages; [docs/data-so
 | Martinique | Xoom |
 | Mauritania | Remitly |
 | Mauritius | Western Union, Remitly, Xoom |
+| Mayotte | Xoom |
 | Mexico | Western Union, Remitly, WorldRemit, Xoom |
 | Micronesia | Western Union |
 | Moldova | Remitly |

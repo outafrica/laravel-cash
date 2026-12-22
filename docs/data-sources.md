@@ -1071,6 +1071,16 @@ Rules the maintainer set on 2026-12-22:
 | `mu.remitly` Remitly | MUR | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Mauritius](https://www.remitly.com/us/en/money-transfer/send-money-to-mauritius) |
 | `mu.xoom` Xoom | MUR | `name`, `address`, `phone` (required) | Mauritius Post Foreign Exchange Co Ltd | [Send money to Mauritius](https://www.xoom.com/mauritius/send-money) |
 
+## Mayotte
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `yt.xoom` Xoom | EUR | `name`, `address`, `phone` (required) | none named for cash | [Send money to Mayotte](https://www.xoom.com/mayotte/send-money) |
+
+- **Western Union** isn't listed: its agent locator lists no locations there.
+
 ## Mexico
 
 **Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.

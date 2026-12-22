@@ -114,6 +114,7 @@
 - Martinique: Xoom.
 - Mauritania: Remitly.
 - Mauritius: Western Union, Remitly and Xoom.
+- Mayotte: Xoom.
 - Mexico: Western Union, Remitly, WorldRemit and Xoom.
 - Micronesia: Western Union.
 - Moldova: Remitly.
