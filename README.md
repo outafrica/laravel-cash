@@ -116,6 +116,7 @@ The services each country lists, read on the providers' own pages; [docs/data-so
 | Sudan | Western Union |
 | Tanzania | Western Union, Remitly, WorldRemit, Xoom |
 | Thailand | Western Union, Remitly, Xoom |
+| Timor-Leste | Remitly |
 | Tunisia | Western Union, Remitly, WorldRemit, Xoom |
 | Uganda | Western Union, Remitly, WorldRemit, Xoom |
 | Vietnam | Western Union, Remitly |

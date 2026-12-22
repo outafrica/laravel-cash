@@ -755,5 +755,12 @@
    "vn.western_union",
    "vn.remitly"
   ]
+ },
+ {
+  "country": "TL",
+  "currency": "USD",
+  "services": [
+   "tl.remitly"
+  ]
  }
 ]

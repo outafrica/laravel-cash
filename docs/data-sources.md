@@ -601,6 +601,14 @@ Rules the maintainer set on 2026-12-22:
 | `th.remitly` Remitly | THB | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Thailand](https://www.remitly.com/us/en/money-transfer/send-money-to-thailand) |
 | `th.xoom` Xoom | THB | `name`, `address`, `phone` (required) | Government Savings Bank, Kiatnakin Bank | [Send money to Thailand](https://www.xoom.com/thailand/send-money) |
 
+## Timor-Leste
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `tl.remitly` Remitly | USD | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Timor-Leste](https://www.remitly.com/us/en/money-transfer/send-money-to-timor-leste) |
+
 ## Tunisia
 
 **Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
