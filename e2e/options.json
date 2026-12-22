@@ -1572,5 +1572,12 @@
   "services": [
    "as.western_union"
   ]
+ },
+ {
+  "country": "AW",
+  "currency": "AWG",
+  "services": [
+   "aw.western_union"
+  ]
  }
 ]

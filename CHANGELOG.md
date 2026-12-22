@@ -13,6 +13,7 @@
 - Antigua and Barbuda: Western Union, Remitly and Xoom.
 - Argentina: Western Union, Remitly, WorldRemit and Xoom.
 - Armenia: Remitly.
+- Aruba: Western Union.
 - Australia: Western Union, Remitly and Xoom.
 - Austria: Western Union and Xoom.
 - Bahamas: Western Union and Remitly.
