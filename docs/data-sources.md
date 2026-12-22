@@ -96,6 +96,16 @@ Rules the maintainer set on 2026-12-22:
 | `et.worldremit` WorldRemit | ETB | `first_name`, `last_name`, `address`, `phone` mobile (required); `email` (optional) | Commercial Bank of Ethiopia, Dashen Bank, Awash Bank, Bank of Abyssinia | [Cash pickup in Ethiopia](https://www.worldremit.com/en/ethiopia/cash-pickup) |
 | `et.xoom` Xoom | ETB | `name`, `address`, `phone` (required) | Atlantic International, Dashen Bank | [Send money to Ethiopia](https://www.xoom.com/ethiopia/send-money) |
 
+## Gabon
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `ga.western_union` Western Union | XAF | `name` (required) | none named for cash | [Send money to Gabon](https://www.westernunion.com/us/en/send-money-to-gabon.html) |
+| `ga.remitly` Remitly | XAF | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Gabon](https://www.remitly.com/us/en/money-transfer/send-money-to-gabon) |
+| `ga.xoom` Xoom | XAF | `name`, `address`, `phone` (required) | Orabank | [Send money to Gabon](https://www.xoom.com/gabon/send-money) |
+
 ## Gambia
 
 **Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.

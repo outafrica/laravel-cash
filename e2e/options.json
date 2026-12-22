@@ -427,5 +427,14 @@
    "cm.worldremit",
    "cm.xoom"
   ]
+ },
+ {
+  "country": "GA",
+  "currency": "XAF",
+  "services": [
+   "ga.western_union",
+   "ga.remitly",
+   "ga.xoom"
+  ]
  }
 ]
