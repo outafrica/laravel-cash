@@ -24,3 +24,13 @@ Rules the maintainer set on 2026-12-22:
 - **WorldRemit** also asks for a sending reason, left out as a compliance detail. Its limits change with the sending country, but its recipient fields don't, so it has no routes.
 - **Xoom** shows Ria's logo on the page, but doesn't say Ria pays its cash in Kenya, so Ria isn't a partner.
 - **Not listed yet:** MoneyGram, Ria, Mukuru and LemFi refused automated reading (HTTP 403); Sendwave's Kenya pages weren't found; Small World's domain no longer serves the provider; Sigue says it no longer operates. Taptap Send and Afriex list only wallets and banks for Kenya, and Intermex only Latin America.
+## Tanzania
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `tz.western_union` Western Union | TZS | `name` (required) | none named for cash | [Send money to Tanzania](https://www.westernunion.com/us/en/send-money-to-tanzania.html) |
+| `tz.remitly` Remitly | TZS | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Tanzania](https://www.remitly.com/us/en/money-transfer/send-money-to-tanzania) |
+| `tz.worldremit` WorldRemit | TZS | `first_name`, `last_name`, `city`, `phone` mobile (required); `email` (optional) | The People's Bank of Zanzibar, CRDB Bank | [Cash pickup in Tanzania](https://www.worldremit.com/en/tanzania/cash-pickup) |
+| `tz.xoom` Xoom | TZS | `name`, `address`, `phone` (required) | Ecobank, CRDB Bank, ICB | [Send money to Tanzania](https://www.xoom.com/tanzania/send-money) |

@@ -1,0 +1,153 @@
+{
+    "country": "TZ",
+    "services": [
+        {
+            "service": "tz.western_union",
+            "network": "western_union",
+            "name": "Western Union",
+            "provider": "Western Union",
+            "currencies": [
+                "TZS"
+            ],
+            "partners": [],
+            "fields": [
+                {
+                    "name": "name",
+                    "kind": "full_name",
+                    "required": true,
+                    "label": "Receiver's name"
+                }
+            ],
+            "source": {
+                "name": "Western Union: send money to Tanzania. The page says receivers can pick up cash at a Western Union agent location in Tanzania, and Western Union's agent locator lists locations there; TZS is the only currency its calculator offers. The page names no receiver details for cash pickup: the name is required because the receiver collects with ID. No lengths are published.",
+                "url": "https://www.westernunion.com/us/en/send-money-to-tanzania.html",
+                "date": "2026-12-22"
+            }
+        },
+        {
+            "service": "tz.remitly",
+            "network": "remitly",
+            "name": "Remitly",
+            "provider": "Remitly",
+            "currencies": [
+                "TZS"
+            ],
+            "partners": [],
+            "fields": [
+                {
+                    "name": "name",
+                    "kind": "full_name",
+                    "required": true,
+                    "label": "Full name as it appears on their ID"
+                },
+                {
+                    "name": "address",
+                    "kind": "address",
+                    "required": false,
+                    "label": "Address"
+                },
+                {
+                    "name": "phone",
+                    "kind": "phone",
+                    "required": false,
+                    "label": "Phone number"
+                }
+            ],
+            "source": {
+                "name": "Remitly: send money to Tanzania. Cash pickup is one of its delivery methods from the United States, received in TZS; the required details \"may include\" the full name as on the recipient's ID, their address and contact details such as a phone number. The pickup location is chosen in Remitly's own flow. No lengths are published.",
+                "url": "https://www.remitly.com/us/en/money-transfer/send-money-to-tanzania",
+                "date": "2026-12-22"
+            }
+        },
+        {
+            "service": "tz.worldremit",
+            "network": "worldremit",
+            "name": "WorldRemit",
+            "provider": "WorldRemit",
+            "currencies": [
+                "TZS"
+            ],
+            "partners": [
+                "The People's Bank of Zanzibar",
+                "CRDB Bank"
+            ],
+            "fields": [
+                {
+                    "name": "first_name",
+                    "kind": "first_name",
+                    "required": true,
+                    "label": "First name"
+                },
+                {
+                    "name": "last_name",
+                    "kind": "last_name",
+                    "required": true,
+                    "label": "Last name"
+                },
+                {
+                    "name": "city",
+                    "kind": "city",
+                    "required": true,
+                    "label": "City"
+                },
+                {
+                    "name": "phone",
+                    "kind": "phone",
+                    "required": true,
+                    "label": "Mobile number",
+                    "mobile": true
+                },
+                {
+                    "name": "email",
+                    "kind": "email",
+                    "required": false,
+                    "label": "Email"
+                }
+            ],
+            "source": {
+                "name": "WorldRemit: cash pickup in Tanzania, \"Tanzanian Shillings (TZS) only\". The receiver's first and last name, matching their photo ID; their city; a mobile number for the SMS with the reference number; email optional. The sending reason it also asks is left out, as a compliance detail. No lengths are published.",
+                "url": "https://www.worldremit.com/en/tanzania/cash-pickup",
+                "date": "2026-12-22"
+            }
+        },
+        {
+            "service": "tz.xoom",
+            "network": "xoom",
+            "name": "Xoom",
+            "provider": "PayPal",
+            "currencies": [
+                "TZS"
+            ],
+            "partners": [
+                "Ecobank",
+                "CRDB Bank",
+                "ICB"
+            ],
+            "fields": [
+                {
+                    "name": "name",
+                    "kind": "full_name",
+                    "required": true,
+                    "label": "Recipient's name"
+                },
+                {
+                    "name": "address",
+                    "kind": "address",
+                    "required": true,
+                    "label": "Address"
+                },
+                {
+                    "name": "phone",
+                    "kind": "phone",
+                    "required": true,
+                    "label": "Phone number"
+                }
+            ],
+            "source": {
+                "name": "Xoom: send money to Tanzania. Cash pickup, USD to TZS, the only currency its calculator offers from the US; the recipient's name, address and phone number are asked for. No lengths are published.",
+                "url": "https://www.xoom.com/tanzania/send-money",
+                "date": "2026-12-22"
+            }
+        }
+    ]
+}

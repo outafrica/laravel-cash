@@ -15,7 +15,10 @@ const MAX_PHONE_DIGITS: usize = 17;
 
 /// The country files, copies of the repository's data/. CI fails if the copies drift, and a test
 /// fails if a file is missing here.
-pub(crate) const FILES: &[&str] = &[include_str!("../data/ke.json")];
+pub(crate) const FILES: &[&str] = &[
+    include_str!("../data/ke.json"),
+    include_str!("../data/tz.json"),
+];
 
 /// What a name may hold: letters, marks, digits, spaces and `'’-.,`.
 static NAME_CHARACTERS: LazyLock<Regex> =
