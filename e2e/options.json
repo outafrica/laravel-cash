@@ -1686,5 +1686,12 @@
   "services": [
    "lc.western_union"
   ]
+ },
+ {
+  "country": "LI",
+  "currency": "CHF",
+  "services": [
+   "li.western_union"
+  ]
  }
 ]
