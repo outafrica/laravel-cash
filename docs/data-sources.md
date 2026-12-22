@@ -67,6 +67,14 @@ Rules the maintainer set on 2026-12-22:
 | `bd.worldremit` WorldRemit | BDT | `first_name`, `last_name`, `city`, `phone` mobile (required); `email` (optional) | Dutch-Bangla Bank | [Cash pickup in Bangladesh](https://www.worldremit.com/en/bangladesh/cash-pickup) |
 | `bd.xoom` Xoom | BDT | `name`, `address`, `phone` (required) | Prabhu, Dutch-Bangla Bank | [Send money to Bangladesh](https://www.xoom.com/bangladesh/send-money) |
 
+## Barbados
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `bb.western_union` Western Union | BBD | `name` (required) | none named for cash | [Send money to Barbados](https://www.westernunion.com/us/en/send-money-to-barbados.html) |
+
 ## Belize
 
 **Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.

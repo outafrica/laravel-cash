@@ -1094,5 +1094,12 @@
    "hk.remitly",
    "hk.xoom"
   ]
+ },
+ {
+  "country": "BB",
+  "currency": "BBD",
+  "services": [
+   "bb.western_union"
+  ]
  }
 ]

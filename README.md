@@ -64,6 +64,7 @@ The services each country lists, read on the providers' own pages; [docs/data-so
 | Bahamas | Western Union, Remitly |
 | Bahrain | Western Union, Remitly, Xoom |
 | Bangladesh | Western Union, Remitly, WorldRemit, Xoom |
+| Barbados | Western Union |
 | Belize | Western Union |
 | Benin | Western Union, Remitly, WorldRemit, Xoom |
 | Bhutan | Western Union, Remitly, Xoom |
