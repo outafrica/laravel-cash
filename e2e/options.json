@@ -510,5 +510,12 @@
    "tn.worldremit",
    "tn.xoom"
   ]
+ },
+ {
+  "country": "SD",
+  "currency": "SDG",
+  "services": [
+   "sd.western_union"
+  ]
  }
 ]

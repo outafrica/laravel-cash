@@ -342,6 +342,14 @@ Rules the maintainer set on 2026-12-22:
 | `so.remitly` Remitly | SOS | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Somalia](https://www.remitly.com/us/en/money-transfer/send-money-to-somalia) |
 | `so.worldremit` WorldRemit | USD | `first_name`, `last_name`, `city`, `phone` mobile (required); `email` (optional) | Juba Express | [Cash pickup in Somalia](https://www.worldremit.com/en/somalia/cash-pickup) |
 
+## Sudan
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `sd.western_union` Western Union | SDG | `name` (required) | none named for cash | [Send money to Sudan](https://www.westernunion.com/us/en/send-money-to-sudan.html) |
+
 ## Tanzania
 
 **Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
