@@ -216,5 +216,14 @@
    "bi.remitly",
    "bi.xoom"
   ]
+ },
+ {
+  "country": "CD",
+  "currency": "USD",
+  "services": [
+   "cd.western_union",
+   "cd.remitly",
+   "cd.xoom"
+  ]
  }
 ]

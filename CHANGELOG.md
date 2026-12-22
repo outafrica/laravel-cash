@@ -7,6 +7,7 @@
 - `check(service, field, value, from)` checks a recipient's name, address, city, phone number or email address as it is typed, with the same answers in PHP, Go and Rust, and the Laravel rule `cash:<service>,<field>` and `Rules\Field` fail only when it isn't valid.
 - `stale(today)` and `php artisan cash:report` list the entries not checked against their source for over a year.
 - Burundi: Remitly and Xoom.
+- Democratic Republic of the Congo: Western Union, Remitly and Xoom.
 - Kenya: Western Union, Remitly, WorldRemit and Xoom.
 - Rwanda: Remitly, WorldRemit and Xoom.
 - Tanzania: Western Union, Remitly, WorldRemit and Xoom.
