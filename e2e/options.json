@@ -785,5 +785,15 @@
    "jo.western_union",
    "jo.remitly"
   ]
+ },
+ {
+  "country": "QA",
+  "currency": "QAR",
+  "services": [
+   "qa.western_union",
+   "qa.remitly",
+   "qa.worldremit",
+   "qa.xoom"
+  ]
  }
 ]

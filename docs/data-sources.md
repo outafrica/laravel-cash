@@ -508,6 +508,17 @@ Rules the maintainer set on 2026-12-22:
 
 - **Xoom** isn't listed: its calculator from the US offers PHP, USD and the page doesn't say which is paid out in cash.
 
+## Qatar
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `qa.western_union` Western Union | QAR | `name` (required) | none named for cash | [Send money to Qatar](https://www.westernunion.com/us/en/send-money-to-qatar.html) |
+| `qa.remitly` Remitly | QAR | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Qatar](https://www.remitly.com/us/en/money-transfer/send-money-to-qatar) |
+| `qa.worldremit` WorldRemit | QAR | `first_name`, `last_name`, `city`, `phone` mobile (required); `email` (optional) | Xpress Money | [Cash pickup in Qatar](https://www.worldremit.com/en/qatar/cash-pickup) |
+| `qa.xoom` Xoom | QAR | `name`, `address`, `phone` (required) | IME - Ria | [Send money to Qatar](https://www.xoom.com/qatar/send-money) |
+
 ## Republic of the Congo
 
 **Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
