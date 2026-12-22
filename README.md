@@ -118,6 +118,7 @@ The services each country lists, read on the providers' own pages; [docs/data-so
 | Lebanon | Western Union, Remitly, WorldRemit |
 | Lesotho | Western Union, Remitly |
 | Liberia | Western Union, Remitly, Xoom |
+| Macao | Western Union |
 | Madagascar | Western Union, Remitly, Xoom |
 | Malawi | Western Union, Remitly, WorldRemit, Xoom |
 | Malaysia | Western Union, Remitly, Xoom |

@@ -1212,5 +1212,12 @@
    "uz.western_union",
    "uz.remitly"
   ]
+ },
+ {
+  "country": "MO",
+  "currency": "MOP",
+  "services": [
+   "mo.western_union"
+  ]
  }
 ]

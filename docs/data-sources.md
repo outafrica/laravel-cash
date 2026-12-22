@@ -621,6 +621,14 @@ Rules the maintainer set on 2026-12-22:
 | `lr.remitly` Remitly | USD | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Liberia](https://www.remitly.com/us/en/money-transfer/send-money-to-liberia) |
 | `lr.xoom` Xoom | USD | `name`, `address`, `phone` (required) | Ecobank, International Bank Liberia, Access Bank | [Send money to Liberia](https://www.xoom.com/liberia/send-money) |
 
+## Macao
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `mo.western_union` Western Union | MOP | `name` (required) | none named for cash | [Send money to Macao](https://www.westernunion.com/us/en/send-money-to-macau.html) |
+
 ## Madagascar
 
 **Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
