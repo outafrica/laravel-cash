@@ -510,6 +510,16 @@ Rules the maintainer set on 2026-12-22:
 | `gh.worldremit` WorldRemit | GHS | `first_name`, `last_name`, `city`, `phone` mobile (required); `email` (optional) | Access Bank (Gh) Ltd, ADB Bank Gh Ltd, Apex Bank Gh Ltd, Consolidated Bank Ghana Ltd, Ecobank (Gh) Ltd, FBNBank Ghana Ltd, Fidelity Bank Ghana Ltd, First Atlantic Bank Ltd, GCB Bank Ltd, Golden Link, Guaranty Trust (Gh) Ltd, Omnibank Ghana Ltd, Prudential Bank Ltd, Republic Bank (Gh) Ltd, Sinapi Aba, United Bank for Africa, Universal Merchant Bank, Zenith Bank Limited | [Cash pickup in Ghana](https://www.worldremit.com/en/ghana/cash-pickup) |
 | `gh.xoom` Xoom | GHS | `name`, `address`, `phone` (required) | Ecobank, Unibank, Access | [Send money to Ghana](https://www.xoom.com/ghana/send-money) |
 
+## Greece
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `gr.western_union` Western Union | EUR | `name` (required) | none named for cash | [Send money to Greece](https://www.westernunion.com/us/en/send-money-to-greece.html) |
+| `gr.remitly` Remitly | EUR | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Greece](https://www.remitly.com/us/en/money-transfer/send-money-to-greece) |
+| `gr.xoom` Xoom | EUR | `name`, `address`, `phone` (required) | Smart Pay Services S.A. Payment Institution, Easypay AD | [Send money to Greece](https://www.xoom.com/greece/send-money) |
+
 ## Guatemala
 
 **Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.

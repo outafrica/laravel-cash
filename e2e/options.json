@@ -1439,5 +1439,14 @@
   "services": [
    "hr.western_union"
   ]
+ },
+ {
+  "country": "GR",
+  "currency": "EUR",
+  "services": [
+   "gr.western_union",
+   "gr.remitly",
+   "gr.xoom"
+  ]
  }
 ]
