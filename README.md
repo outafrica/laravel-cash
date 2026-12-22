@@ -112,6 +112,7 @@ The services each country lists, read on the providers' own pages; [docs/data-so
 | Haiti | Western Union, Remitly, WorldRemit |
 | Honduras | Western Union, Remitly, WorldRemit |
 | Hong Kong | Remitly, Xoom |
+| Hungary | Western Union |
 | India | Western Union, Remitly, Xoom |
 | Indonesia | Western Union, Remitly, WorldRemit, Xoom |
 | Iraq | Western Union |

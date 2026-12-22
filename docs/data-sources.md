@@ -560,6 +560,14 @@ Rules the maintainer set on 2026-12-22:
 
 - **Western Union** isn't listed: its calculator offers HKD, USD and the page doesn't say which is paid out in cash.
 
+## Hungary
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `hu.western_union` Western Union | HUF | `name` (required) | none named for cash | [Send money to Hungary](https://www.westernunion.com/us/en/send-money-to-hungary.html) |
+
 ## India
 
 **Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.

@@ -60,6 +60,7 @@
 - Haiti: Western Union, Remitly and WorldRemit.
 - Honduras: Western Union, Remitly and WorldRemit.
 - Hong Kong: Remitly and Xoom.
+- Hungary: Western Union.
 - India: Western Union, Remitly and Xoom.
 - Indonesia: Western Union, Remitly, WorldRemit and Xoom.
 - Iraq: Western Union.

@@ -1368,5 +1368,12 @@
    "cz.western_union",
    "cz.remitly"
   ]
+ },
+ {
+  "country": "HU",
+  "currency": "HUF",
+  "services": [
+   "hu.western_union"
+  ]
  }
 ]
