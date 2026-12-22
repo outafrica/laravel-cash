@@ -86,6 +86,16 @@ Rules the maintainer set on 2026-12-22:
 | `ls.western_union` Western Union | LSL | `name` (required) | none named for cash | [Send money to Lesotho](https://www.westernunion.com/us/en/send-money-to-lesotho.html) |
 | `ls.remitly` Remitly | LSL | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Lesotho](https://www.remitly.com/us/en/money-transfer/send-money-to-lesotho) |
 
+## Liberia
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `lr.western_union` Western Union | USD | `name` (required) | none named for cash | [Send money to Liberia](https://www.westernunion.com/us/en/send-money-to-liberia.html) |
+| `lr.remitly` Remitly | USD | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Liberia](https://www.remitly.com/us/en/money-transfer/send-money-to-liberia) |
+| `lr.xoom` Xoom | USD | `name`, `address`, `phone` (required) | Ecobank, International Bank Liberia, Access Bank | [Send money to Liberia](https://www.xoom.com/liberia/send-money) |
+
 ## Madagascar
 
 **Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.

@@ -321,5 +321,14 @@
    "gh.worldremit",
    "gh.xoom"
   ]
+ },
+ {
+  "country": "LR",
+  "currency": "USD",
+  "services": [
+   "lr.western_union",
+   "lr.remitly",
+   "lr.xoom"
+  ]
  }
 ]
