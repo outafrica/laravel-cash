@@ -459,5 +459,14 @@
    "gq.western_union",
    "gq.remitly"
   ]
+ },
+ {
+  "country": "KM",
+  "currency": "KMF",
+  "services": [
+   "km.western_union",
+   "km.remitly",
+   "km.xoom"
+  ]
  }
 ]

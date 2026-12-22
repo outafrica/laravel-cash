@@ -81,6 +81,16 @@ Rules the maintainer set on 2026-12-22:
 | `td.western_union` Western Union | XAF | `name` (required) | none named for cash | [Send money to Chad](https://www.westernunion.com/us/en/send-money-to-chad.html) |
 | `td.xoom` Xoom | XAF | `name`, `address`, `phone` (required) | Orabank Chad, Express Union SA, United Bank For Africa Tchad | [Send money to Chad](https://www.xoom.com/chad/send-money) |
 
+## Comoros
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `km.western_union` Western Union | KMF | `name` (required) | none named for cash | [Send money to Comoros](https://www.westernunion.com/us/en/send-money-to-comoros.html) |
+| `km.remitly` Remitly | KMF | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Comoros](https://www.remitly.com/us/en/money-transfer/send-money-to-comoros) |
+| `km.xoom` Xoom | KMF | `name`, `address`, `phone` (required) | Union Regionale Des Sanduk, Umecto, Comores Assistance | [Send money to Comoros](https://www.xoom.com/comoros/send-money) |
+
 ## Côte d'Ivoire
 
 **Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
