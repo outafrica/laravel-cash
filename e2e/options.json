@@ -1641,5 +1641,12 @@
    "gf.western_union",
    "gf.xoom"
   ]
+ },
+ {
+  "country": "GI",
+  "currency": "GBP",
+  "services": [
+   "gi.western_union"
+  ]
  }
 ]

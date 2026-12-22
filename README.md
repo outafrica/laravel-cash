@@ -120,6 +120,7 @@ The services each country lists, read on the providers' own pages; [docs/data-so
 | Georgia | Remitly |
 | Germany | Western Union, Remitly, Xoom |
 | Ghana | Western Union, Remitly, WorldRemit, Xoom |
+| Gibraltar | Western Union |
 | Greece | Western Union, Remitly, Xoom |
 | Grenada | Western Union |
 | Guatemala | Western Union, Remitly, WorldRemit |

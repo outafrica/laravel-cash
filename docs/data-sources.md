@@ -624,6 +624,14 @@ Rules the maintainer set on 2026-12-22:
 | `gh.worldremit` WorldRemit | GHS | `first_name`, `last_name`, `city`, `phone` mobile (required); `email` (optional) | Access Bank (Gh) Ltd, ADB Bank Gh Ltd, Apex Bank Gh Ltd, Consolidated Bank Ghana Ltd, Ecobank (Gh) Ltd, FBNBank Ghana Ltd, Fidelity Bank Ghana Ltd, First Atlantic Bank Ltd, GCB Bank Ltd, Golden Link, Guaranty Trust (Gh) Ltd, Omnibank Ghana Ltd, Prudential Bank Ltd, Republic Bank (Gh) Ltd, Sinapi Aba, United Bank for Africa, Universal Merchant Bank, Zenith Bank Limited | [Cash pickup in Ghana](https://www.worldremit.com/en/ghana/cash-pickup) |
 | `gh.xoom` Xoom | GHS | `name`, `address`, `phone` (required) | Ecobank, Unibank, Access | [Send money to Ghana](https://www.xoom.com/ghana/send-money) |
 
+## Gibraltar
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `gi.western_union` Western Union | GBP | `name` (required) | none named for cash | [Send money to Gibraltar](https://www.westernunion.com/us/en/send-money-to-gibraltar.html) |
+
 ## Greece
 
 **Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
