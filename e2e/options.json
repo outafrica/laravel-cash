@@ -258,5 +258,13 @@
    "zm.remitly",
    "zm.xoom"
   ]
+ },
+ {
+  "country": "MZ",
+  "currency": "MZN",
+  "services": [
+   "mz.western_union",
+   "mz.remitly"
+  ]
  }
 ]

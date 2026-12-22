@@ -56,6 +56,17 @@ Rules the maintainer set on 2026-12-22:
 - **WorldRemit** also asks for a sending reason, left out as a compliance detail. Its limits change with the sending country, but its recipient fields don't, so it has no routes.
 - **Xoom** shows Ria's logo on the page, but doesn't say Ria pays its cash in Kenya, so Ria isn't a partner.
 - **Not listed yet:** MoneyGram, Ria, Mukuru and LemFi refused automated reading (HTTP 403); Sendwave's Kenya pages weren't found; Small World's domain no longer serves the provider; Sigue says it no longer operates. Taptap Send and Afriex list only wallets and banks for Kenya, and Intermex only Latin America.
+## Mozambique
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `mz.western_union` Western Union | MZN | `name` (required) | none named for cash | [Send money to Mozambique](https://www.westernunion.com/us/en/send-money-to-mozambique.html) |
+| `mz.remitly` Remitly | MZN | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Mozambique](https://www.remitly.com/us/en/money-transfer/send-money-to-mozambique) |
+
+- **Xoom** isn't listed: its calculator from the US offers MZN, USD and the page doesn't say which is paid out in cash.
+
 ## Rwanda
 
 **Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
