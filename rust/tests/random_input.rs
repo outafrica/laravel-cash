@@ -157,7 +157,8 @@ fn assert_promises(kind: Kind, answer: &Answer) {
     if answer.valid && kind == Kind::Phone && !f.is_empty() {
         let digits = f.strip_prefix('+').unwrap_or_default();
         assert!(
-            (7..=20).contains(&digits.len()) && !digits.starts_with('0') && digits.bytes().all(|b| b.is_ascii_digit()),
+            // E.164 sets no shortest length, and Google's data has valid numbers as short as +43 1 114.
+            (2..=20).contains(&digits.len()) && !digits.starts_with('0') && digits.bytes().all(|b| b.is_ascii_digit()),
             "E.164: {answer:?}"
         );
     }

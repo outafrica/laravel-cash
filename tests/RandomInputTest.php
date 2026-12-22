@@ -122,7 +122,7 @@ class RandomInputTest extends TestCase
             $this->assertTrue($answer->valid && str_ends_with($kind, 'name'), 'warnings only on valid names');
         }
         if ($answer->valid && $kind === 'phone' && $answer->formatted !== '') {
-            $this->assertMatchesRegularExpression('/^\+[1-9][0-9]{6,19}\z/', $answer->formatted, 'a valid number is in E.164');
+            $this->assertMatchesRegularExpression('/^\+[1-9][0-9]{1,19}\z/', $answer->formatted, 'a valid number is in E.164');
         }
     }
 
