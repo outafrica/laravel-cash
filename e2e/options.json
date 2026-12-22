@@ -1752,5 +1752,12 @@
   "services": [
    "ms.western_union"
   ]
+ },
+ {
+  "country": "MT",
+  "currency": "EUR",
+  "services": [
+   "mt.western_union"
+  ]
  }
 ]

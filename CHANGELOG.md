@@ -107,6 +107,7 @@
 - Malaysia: Western Union, Remitly and Xoom.
 - Maldives: Western Union.
 - Mali: Western Union, Remitly and Xoom.
+- Malta: Western Union.
 - Marshall Islands: Western Union.
 - Martinique: Xoom.
 - Mauritania: Remitly.
