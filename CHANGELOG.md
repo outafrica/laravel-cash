@@ -59,6 +59,7 @@
 - Mali: Western Union, Remitly and Xoom.
 - Mauritania: Remitly.
 - Mauritius: Western Union, Remitly and Xoom.
+- Moldova: Remitly.
 - Morocco: Western Union, Remitly, WorldRemit and Xoom.
 - Mozambique: Western Union and Remitly.
 - Myanmar: Western Union and Remitly.

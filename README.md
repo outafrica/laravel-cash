@@ -111,6 +111,7 @@ The services each country lists, read on the providers' own pages; [docs/data-so
 | Mali | Western Union, Remitly, Xoom |
 | Mauritania | Remitly |
 | Mauritius | Western Union, Remitly, Xoom |
+| Moldova | Remitly |
 | Morocco | Western Union, Remitly, WorldRemit, Xoom |
 | Mozambique | Western Union, Remitly |
 | Myanmar | Western Union, Remitly |
