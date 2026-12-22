@@ -339,5 +339,15 @@
    "sl.remitly",
    "sl.worldremit"
   ]
+ },
+ {
+  "country": "GM",
+  "currency": "GMD",
+  "services": [
+   "gm.western_union",
+   "gm.remitly",
+   "gm.worldremit",
+   "gm.xoom"
+  ]
  }
 ]
