@@ -577,5 +577,14 @@
    "ng.remitly",
    "ng.xoom"
   ]
+ },
+ {
+  "country": "ZA",
+  "currency": "ZAR",
+  "services": [
+   "za.western_union",
+   "za.remitly",
+   "za.worldremit"
+  ]
  }
 ]

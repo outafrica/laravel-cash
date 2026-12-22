@@ -409,6 +409,16 @@ Rules the maintainer set on 2026-12-22:
 | `so.remitly` Remitly | SOS | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Somalia](https://www.remitly.com/us/en/money-transfer/send-money-to-somalia) |
 | `so.worldremit` WorldRemit | USD | `first_name`, `last_name`, `city`, `phone` mobile (required); `email` (optional) | Juba Express | [Cash pickup in Somalia](https://www.worldremit.com/en/somalia/cash-pickup) |
 
+## South Africa
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `za.western_union` Western Union | ZAR | `name`, `address` (required) | none named for cash | [Send money to South Africa](https://www.westernunion.com/us/en/send-money-to-south-africa.html) |
+| `za.remitly` Remitly | ZAR | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to South Africa](https://www.remitly.com/us/en/money-transfer/send-money-to-south-africa) |
+| `za.worldremit` WorldRemit | ZAR | `first_name`, `last_name`, `city`, `phone` mobile (required); `email` (optional) | Sikhona, Mukuru | [Cash pickup in South Africa](https://www.worldremit.com/en/south-africa/cash-pickup) |
+
 ## Sudan
 
 **Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
