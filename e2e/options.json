@@ -1313,5 +1313,12 @@
    "cv.western_union",
    "cv.remitly"
   ]
+ },
+ {
+  "country": "KW",
+  "currency": "KWD",
+  "services": [
+   "kw.western_union"
+  ]
  }
 ]
