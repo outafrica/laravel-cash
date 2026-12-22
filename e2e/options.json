@@ -1219,5 +1219,19 @@
   "services": [
    "mo.western_union"
   ]
+ },
+ {
+  "country": "MN",
+  "currency": "EUR",
+  "services": [
+   "mn.xoom"
+  ]
+ },
+ {
+  "country": "MN",
+  "currency": "MNT",
+  "services": [
+   "mn.remitly"
+  ]
  }
 ]

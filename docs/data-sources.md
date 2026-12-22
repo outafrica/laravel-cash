@@ -718,6 +718,17 @@ Rules the maintainer set on 2026-12-22:
 - **Western Union** isn't listed: its calculator offers MDL, USD, EUR and the page doesn't say which is paid out in cash.
 - **Xoom** isn't listed: its calculator from the US offers EUR, USD and the page doesn't say which is paid out in cash.
 
+## Mongolia
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `mn.remitly` Remitly | MNT | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Mongolia](https://www.remitly.com/us/en/money-transfer/send-money-to-mongolia) |
+| `mn.xoom` Xoom | EUR | `name`, `address`, `phone` (required) | Blue Diamond | [Send money to Mongolia](https://www.xoom.com/mongolia/send-money) |
+
+- **Western Union** isn't listed: its calculator offers MNT, USD and the page doesn't say which is paid out in cash.
+
 ## Morocco
 
 **Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
