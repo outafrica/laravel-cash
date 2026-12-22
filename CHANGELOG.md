@@ -25,6 +25,7 @@
 - Côte d'Ivoire: Western Union, Remitly, WorldRemit and Xoom.
 - Democratic Republic of the Congo: Western Union, Remitly and Xoom.
 - Djibouti: Western Union and Remitly.
+- Dominican Republic: Western Union, Remitly and WorldRemit.
 - Egypt: Remitly.
 - Equatorial Guinea: Western Union and Remitly.
 - Eritrea: Western Union, Remitly and Xoom.

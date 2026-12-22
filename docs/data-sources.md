@@ -202,6 +202,18 @@ Rules the maintainer set on 2026-12-22:
 
 - **Xoom** isn't listed: its calculator from the US offers DJF, USD and the page doesn't say which is paid out in cash.
 
+## Dominican Republic
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `do.western_union` Western Union | DOP | `name` (required) | none named for cash | [Send money to Dominican Republic](https://www.westernunion.com/us/en/send-money-to-dominican-republic.html) |
+| `do.remitly` Remitly | DOP | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Dominican Republic](https://www.remitly.com/us/en/money-transfer/send-money-to-dominican-republic) |
+| `do.worldremit` WorldRemit | DOP, USD | `first_name`, `last_name`, `city`, `phone` mobile (required); `email` (optional) | Banco BHD León, Banco Adopem, Banfondesa, Banco Ademi, Banco Promerica, Banco De Reservas, Banco Unión, Banco Del Progreso, Caribe Express | [Cash pickup in Dominican Republic](https://www.worldremit.com/en/dominican-republic/cash-pickup) |
+
+- **Xoom** isn't listed: its calculator from the US offers DOP, USD and the page doesn't say which is paid out in cash.
+
 ## Egypt
 
 **Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.

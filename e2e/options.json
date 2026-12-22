@@ -894,5 +894,21 @@
    "om.remitly",
    "om.xoom"
   ]
+ },
+ {
+  "country": "DO",
+  "currency": "DOP",
+  "services": [
+   "do.western_union",
+   "do.remitly",
+   "do.worldremit"
+  ]
+ },
+ {
+  "country": "DO",
+  "currency": "USD",
+  "services": [
+   "do.worldremit"
+  ]
  }
 ]
