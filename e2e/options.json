@@ -1708,5 +1708,14 @@
   "services": [
    "lv.western_union"
   ]
+ },
+ {
+  "country": "ME",
+  "currency": "EUR",
+  "services": [
+   "me.western_union",
+   "me.remitly",
+   "me.xoom"
+  ]
  }
 ]
