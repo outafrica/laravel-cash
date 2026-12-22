@@ -24,6 +24,18 @@ Rules the maintainer set on 2026-12-22:
 - **WorldRemit** also asks for a sending reason, left out as a compliance detail. Its limits change with the sending country, but its recipient fields don't, so it has no routes.
 - **Xoom** shows Ria's logo on the page, but doesn't say Ria pays its cash in Kenya, so Ria isn't a partner.
 - **Not listed yet:** MoneyGram, Ria, Mukuru and LemFi refused automated reading (HTTP 403); Sendwave's Kenya pages weren't found; Small World's domain no longer serves the provider; Sigue says it no longer operates. Taptap Send and Afriex list only wallets and banks for Kenya, and Intermex only Latin America.
+## Rwanda
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `rw.remitly` Remitly | RWF | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Rwanda](https://www.remitly.com/us/en/money-transfer/send-money-to-rwanda) |
+| `rw.worldremit` WorldRemit | RWF | `first_name`, `last_name`, `city`, `phone` mobile (required); `email` (optional) | Unimoni, GTBank Rwanda, KCB, Amasezerano Community Banking | [Cash pickup in Rwanda](https://www.worldremit.com/en/rwanda/cash-pickup) |
+| `rw.xoom` Xoom | RWF | `name`, `address`, `phone` (required) | none named for cash | [Send money to Rwanda](https://www.xoom.com/rwanda/send-money) |
+
+- **Western Union** isn't listed: its calculator offers RWF, USD and the page doesn't say which is paid out in cash.
+
 ## Tanzania
 
 **Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.

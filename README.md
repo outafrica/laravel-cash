@@ -59,6 +59,7 @@ The services each country lists, read on the providers' own pages; [docs/data-so
 | Country | Services |
 |---|---|
 | Kenya | Western Union, Remitly, WorldRemit, Xoom |
+| Rwanda | Remitly, WorldRemit, Xoom |
 | Tanzania | Western Union, Remitly, WorldRemit, Xoom |
 | Uganda | Western Union, Remitly, WorldRemit, Xoom |
 

@@ -199,5 +199,14 @@
    "ug.worldremit",
    "ug.xoom"
   ]
+ },
+ {
+  "country": "RW",
+  "currency": "RWF",
+  "services": [
+   "rw.remitly",
+   "rw.worldremit",
+   "rw.xoom"
+  ]
  }
 ]
