@@ -126,6 +126,7 @@ The services each country lists, read on the providers' own pages; [docs/data-so
 | Oman | Western Union, Remitly, Xoom |
 | Pakistan | Western Union, Remitly, WorldRemit, Xoom |
 | Paraguay | Remitly, WorldRemit |
+| Peru | Western Union, Remitly, WorldRemit |
 | Philippines | Western Union, Remitly, WorldRemit |
 | Qatar | Western Union, Remitly, WorldRemit, Xoom |
 | Republic of the Congo | Western Union, Remitly, WorldRemit |

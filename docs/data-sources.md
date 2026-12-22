@@ -700,6 +700,18 @@ Rules the maintainer set on 2026-12-22:
 - **Western Union** isn't listed: its calculator offers PYG, USD and the page doesn't say which is paid out in cash.
 - **Xoom** isn't listed: its calculator from the US offers PYG, USD and the page doesn't say which is paid out in cash.
 
+## Peru
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `pe.western_union` Western Union | PEN, USD | `name`, `address` (required) | none named for cash | [Send money to Peru](https://www.westernunion.com/us/en/send-money-to-peru.html) |
+| `pe.remitly` Remitly | USD | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Peru](https://www.remitly.com/us/en/money-transfer/send-money-to-peru) |
+| `pe.worldremit` WorldRemit | USD | `first_name`, `last_name`, `city`, `phone` mobile (required); `email` (optional) | Banco Continental, Elektra Peru, Banco de Crédito | [Cash pickup in Peru](https://www.worldremit.com/en/peru/cash-pickup) |
+
+- **Xoom** isn't listed: its calculator from the US offers PEN, USD and the page doesn't say which is paid out in cash.
+
 ## Philippines
 
 **Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.

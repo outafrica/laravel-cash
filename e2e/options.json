@@ -1070,5 +1070,21 @@
    "bs.western_union",
    "bs.remitly"
   ]
+ },
+ {
+  "country": "PE",
+  "currency": "PEN",
+  "services": [
+   "pe.western_union"
+  ]
+ },
+ {
+  "country": "PE",
+  "currency": "USD",
+  "services": [
+   "pe.western_union",
+   "pe.remitly",
+   "pe.worldremit"
+  ]
  }
 ]
