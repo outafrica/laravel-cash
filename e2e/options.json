@@ -1565,5 +1565,12 @@
    "ag.remitly",
    "ag.xoom"
   ]
+ },
+ {
+  "country": "AS",
+  "currency": "USD",
+  "services": [
+   "as.western_union"
+  ]
  }
 ]
