@@ -989,5 +989,13 @@
   "services": [
    "sb.western_union"
   ]
+ },
+ {
+  "country": "VU",
+  "currency": "VUV",
+  "services": [
+   "vu.western_union",
+   "vu.remitly"
+  ]
  }
 ]
