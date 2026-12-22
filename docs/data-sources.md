@@ -10,6 +10,14 @@ Rules the maintainer set on 2026-12-22:
 - A pickup location the sender chooses in the provider's own flow is never a field. The locations the provider's pages name are listed in `partners`, for information.
 - A page that says the recipient's details are "such as" some fields makes none of them required.
 
+## Afghanistan
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `af.western_union` Western Union | AFN | `name` (required) | none named for cash | [Send money to Afghanistan](https://www.westernunion.com/us/en/send-money-to-afghanistan.html) |
+
 ## Angola
 
 **Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.

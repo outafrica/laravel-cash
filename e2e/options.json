@@ -641,5 +641,12 @@
   "services": [
    "mv.western_union"
   ]
+ },
+ {
+  "country": "AF",
+  "currency": "AFN",
+  "services": [
+   "af.western_union"
+  ]
  }
 ]
