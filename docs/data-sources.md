@@ -976,6 +976,16 @@ Rules the maintainer set on 2026-12-22:
 
 - **Xoom** isn't listed: its calculator from the US offers PHP, USD and the page doesn't say which is paid out in cash.
 
+## Poland
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `pl.western_union` Western Union | PLN | `name` (required) | none named for cash | [Send money to Poland](https://www.westernunion.com/us/en/send-money-to-poland.html) |
+| `pl.remitly` Remitly | PLN | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Poland](https://www.remitly.com/us/en/money-transfer/send-money-to-poland) |
+| `pl.xoom` Xoom | PLN | `name`, `address`, `phone` (required) | Poczta Polska | [Send money to Poland](https://www.xoom.com/poland/send-money) |
+
 ## Qatar
 
 **Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.

@@ -1375,5 +1375,14 @@
   "services": [
    "hu.western_union"
   ]
+ },
+ {
+  "country": "PL",
+  "currency": "PLN",
+  "services": [
+   "pl.western_union",
+   "pl.remitly",
+   "pl.xoom"
+  ]
  }
 ]

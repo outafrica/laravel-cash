@@ -153,6 +153,7 @@ The services each country lists, read on the providers' own pages; [docs/data-so
 | Paraguay | Remitly, WorldRemit |
 | Peru | Western Union, Remitly, WorldRemit |
 | Philippines | Western Union, Remitly, WorldRemit |
+| Poland | Western Union, Remitly, Xoom |
 | Qatar | Western Union, Remitly, WorldRemit, Xoom |
 | Republic of the Congo | Western Union, Remitly, WorldRemit |
 | Rwanda | Remitly, WorldRemit, Xoom |

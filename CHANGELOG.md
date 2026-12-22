@@ -101,6 +101,7 @@
 - Paraguay: Remitly and WorldRemit.
 - Peru: Western Union, Remitly and WorldRemit.
 - Philippines: Western Union, Remitly and WorldRemit.
+- Poland: Western Union, Remitly and Xoom.
 - Qatar: Western Union, Remitly, WorldRemit and Xoom.
 - Republic of the Congo: Western Union, Remitly and WorldRemit.
 - Rwanda: Remitly, WorldRemit and Xoom.
