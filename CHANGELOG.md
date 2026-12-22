@@ -13,6 +13,7 @@
 - Lesotho: Western Union and Remitly.
 - Madagascar: Western Union, Remitly and Xoom.
 - Mozambique: Western Union and Remitly.
+- Republic of the Congo: Western Union, Remitly and WorldRemit.
 - Rwanda: Remitly, WorldRemit and Xoom.
 - Somalia: Remitly and WorldRemit.
 - Tanzania: Western Union, Remitly, WorldRemit and Xoom.

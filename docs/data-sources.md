@@ -86,6 +86,16 @@ Rules the maintainer set on 2026-12-22:
 
 - **Xoom** isn't listed: its calculator from the US offers MZN, USD and the page doesn't say which is paid out in cash.
 
+## Republic of the Congo
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `cg.western_union` Western Union | XAF | `name` (required) | none named for cash | [Send money to the Republic of the Congo](https://www.westernunion.com/us/en/send-money-to-congo-brazzaville.html) |
+| `cg.remitly` Remitly | XAF | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to the Republic of the Congo](https://www.remitly.com/us/en/money-transfer/send-money-to-congo-brazzaville) |
+| `cg.worldremit` WorldRemit | XAF | `first_name`, `last_name`, `city` (required); `email` (optional) | CAPPED, Express Union | [Cash pickup in the Republic of the Congo](https://www.worldremit.com/en/congo-brazzaville/cash-pickup) |
+
 ## Rwanda
 
 **Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.

@@ -293,5 +293,14 @@
    "ls.western_union",
    "ls.remitly"
   ]
+ },
+ {
+  "country": "CG",
+  "currency": "XAF",
+  "services": [
+   "cg.western_union",
+   "cg.remitly",
+   "cg.worldremit"
+  ]
  }
 ]
