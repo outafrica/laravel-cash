@@ -468,5 +468,13 @@
    "km.remitly",
    "km.xoom"
   ]
+ },
+ {
+  "country": "DJ",
+  "currency": "DJF",
+  "services": [
+   "dj.western_union",
+   "dj.remitly"
+  ]
  }
 ]
