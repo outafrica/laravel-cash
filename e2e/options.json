@@ -1344,5 +1344,12 @@
    "ca.remitly",
    "ca.xoom"
   ]
+ },
+ {
+  "country": "US",
+  "currency": "USD",
+  "services": [
+   "us.xoom"
+  ]
  }
 ]
