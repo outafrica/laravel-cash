@@ -39,6 +39,7 @@
 - Sierra Leone: Western Union, Remitly and WorldRemit.
 - Somalia: Remitly and WorldRemit.
 - Tanzania: Western Union, Remitly, WorldRemit and Xoom.
+- Tunisia: Western Union, Remitly, WorldRemit and Xoom.
 - Uganda: Western Union, Remitly, WorldRemit and Xoom.
 - Zambia: Western Union, Remitly and Xoom.
 - Zimbabwe: Western Union, Remitly, WorldRemit and Xoom.

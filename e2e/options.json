@@ -500,5 +500,15 @@
    "ma.worldremit",
    "ma.xoom"
   ]
+ },
+ {
+  "country": "TN",
+  "currency": "TND",
+  "services": [
+   "tn.western_union",
+   "tn.remitly",
+   "tn.worldremit",
+   "tn.xoom"
+  ]
  }
 ]

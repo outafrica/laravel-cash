@@ -352,6 +352,17 @@ Rules the maintainer set on 2026-12-22:
 | `tz.remitly` Remitly | TZS | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Tanzania](https://www.remitly.com/us/en/money-transfer/send-money-to-tanzania) |
 | `tz.worldremit` WorldRemit | TZS | `first_name`, `last_name`, `city`, `phone` mobile (required); `email` (optional) | The People's Bank of Zanzibar, CRDB Bank | [Cash pickup in Tanzania](https://www.worldremit.com/en/tanzania/cash-pickup) |
 | `tz.xoom` Xoom | TZS | `name`, `address`, `phone` (required) | Ecobank, CRDB Bank, ICB | [Send money to Tanzania](https://www.xoom.com/tanzania/send-money) |
+## Tunisia
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `tn.western_union` Western Union | TND | `name` (required) | none named for cash | [Send money to Tunisia](https://www.westernunion.com/us/en/send-money-to-tunisia.html) |
+| `tn.remitly` Remitly | TND | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Tunisia](https://www.remitly.com/us/en/money-transfer/send-money-to-tunisia) |
+| `tn.worldremit` WorldRemit | TND | `first_name`, `last_name`, `city`, `phone` mobile (required); `email` (optional) | Swared, Banque de l'Habitat | [Cash pickup in Tunisia](https://www.worldremit.com/en/tunisia/cash-pickup) |
+| `tn.xoom` Xoom | TND | `name`, `address`, `phone` (required) | Banque De L'Habitat | [Send money to Tunisia](https://www.xoom.com/tunisia/send-money) |
+
 ## Uganda
 
 **Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
