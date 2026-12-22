@@ -1084,6 +1084,16 @@ Rules the maintainer set on 2026-12-22:
 | `to.remitly` Remitly | TOP | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Tonga](https://www.remitly.com/us/en/money-transfer/send-money-to-tonga) |
 | `to.xoom` Xoom | TOP | `name`, `address`, `phone` (required) | Rowena Financial Services | [Send money to Tonga](https://www.xoom.com/tonga/send-money) |
 
+## Trinidad and Tobago
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `tt.western_union` Western Union | TTD | `name` (required) | none named for cash | [Send money to Trinidad and Tobago](https://www.westernunion.com/us/en/send-money-to-trinidad-and-tobago.html) |
+| `tt.remitly` Remitly | TTD | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Trinidad and Tobago](https://www.remitly.com/us/en/money-transfer/send-money-to-trinidad-and-tobago) |
+| `tt.xoom` Xoom | TTD | `name`, `address`, `phone` (required) | Laparkan | [Send money to Trinidad and Tobago](https://www.xoom.com/trinidad-and-tobago/send-money) |
+
 ## Tunisia
 
 **Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.

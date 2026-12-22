@@ -165,6 +165,7 @@ The services each country lists, read on the providers' own pages; [docs/data-so
 | Timor-Leste | Remitly |
 | Togo | Western Union, Remitly, Xoom |
 | Tonga | Western Union, Remitly, Xoom |
+| Trinidad and Tobago | Western Union, Remitly, Xoom |
 | Tunisia | Western Union, Remitly, WorldRemit, Xoom |
 | Turkey | Remitly, WorldRemit |
 | Uganda | Western Union, Remitly, WorldRemit, Xoom |

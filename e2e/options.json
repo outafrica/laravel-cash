@@ -1247,5 +1247,14 @@
   "services": [
    "tw.western_union"
   ]
+ },
+ {
+  "country": "TT",
+  "currency": "TTD",
+  "services": [
+   "tt.western_union",
+   "tt.remitly",
+   "tt.xoom"
+  ]
  }
 ]
