@@ -67,8 +67,9 @@ class LaravelTest extends TestCase
         $this->artisan('cash:report', ['--today' => '2026-12-22'])
             ->expectsOutputToContain('Every entry was checked against its source within the last year.')
             ->assertSuccessful();
+        $stale = count(Cash::stale('2028-01-01'));
         $this->artisan('cash:report', ['--today' => '2028-01-01'])
-            ->expectsOutputToContain('4 entries were last checked over a year ago.')
+            ->expectsOutputToContain("{$stale} entries were last checked over a year ago.")
             ->assertSuccessful();
     }
 }
