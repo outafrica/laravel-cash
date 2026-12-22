@@ -451,5 +451,13 @@
   "services": [
    "cf.western_union"
   ]
+ },
+ {
+  "country": "GQ",
+  "currency": "XAF",
+  "services": [
+   "gq.western_union",
+   "gq.remitly"
+  ]
  }
 ]

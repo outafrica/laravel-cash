@@ -102,6 +102,15 @@ Rules the maintainer set on 2026-12-22:
 | `cd.remitly` Remitly | USD | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to the Democratic Republic of the Congo](https://www.remitly.com/us/en/money-transfer/send-money-to-dr-congo) |
 | `cd.xoom` Xoom | USD | `name`, `address`, `phone` (required) | Sofibanque, Malu Transfert | [Send money to the Democratic Republic of the Congo](https://www.xoom.com/democratic-republic-of-the-congo/send-money) |
 
+## Equatorial Guinea
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `gq.western_union` Western Union | XAF | `name` (required) | none named for cash | [Send money to Equatorial Guinea](https://www.westernunion.com/us/en/send-money-to-equatorial-guinea.html) |
+| `gq.remitly` Remitly | XAF | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Equatorial Guinea](https://www.remitly.com/us/en/money-transfer/send-money-to-equatorial-guinea) |
+
 ## Ethiopia
 
 **Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
