@@ -116,6 +116,7 @@
 - Samoa: Western Union and Remitly.
 - Saudi Arabia: Western Union.
 - Senegal: Western Union, Remitly, WorldRemit and Xoom.
+- Serbia: Remitly and Xoom.
 - Seychelles: Western Union, Remitly and Xoom.
 - Sierra Leone: Western Union, Remitly and WorldRemit.
 - Singapore: Western Union and Xoom.

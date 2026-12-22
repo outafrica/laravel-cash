@@ -168,6 +168,7 @@ The services each country lists, read on the providers' own pages; [docs/data-so
 | Samoa | Western Union, Remitly |
 | Saudi Arabia | Western Union |
 | Senegal | Western Union, Remitly, WorldRemit, Xoom |
+| Serbia | Remitly, Xoom |
 | Seychelles | Western Union, Remitly, Xoom |
 | Sierra Leone | Western Union, Remitly, WorldRemit |
 | Singapore | Western Union, Xoom |

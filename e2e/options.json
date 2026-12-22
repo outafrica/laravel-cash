@@ -1466,5 +1466,19 @@
    "pt.remitly",
    "pt.xoom"
   ]
+ },
+ {
+  "country": "RS",
+  "currency": "EUR",
+  "services": [
+   "rs.xoom"
+  ]
+ },
+ {
+  "country": "RS",
+  "currency": "RSD",
+  "services": [
+   "rs.remitly"
+  ]
  }
 ]
