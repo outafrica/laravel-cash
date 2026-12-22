@@ -1,0 +1,100 @@
+{
+    "country": "MU",
+    "services": [
+        {
+            "service": "mu.western_union",
+            "network": "western_union",
+            "name": "Western Union",
+            "provider": "Western Union",
+            "currencies": [
+                "MUR"
+            ],
+            "partners": [],
+            "fields": [
+                {
+                    "name": "name",
+                    "kind": "full_name",
+                    "required": true,
+                    "label": "Receiver's name"
+                }
+            ],
+            "source": {
+                "name": "Western Union: send money to Mauritius. The page says receivers can pick up cash at a Western Union agent location in Mauritius, and Western Union's agent locator lists locations there; MUR is the only currency its calculator offers. The page names no receiver details for cash pickup: the name is required because the receiver collects with ID. No lengths are published.",
+                "url": "https://www.westernunion.com/us/en/send-money-to-mauritius.html",
+                "date": "2026-12-22"
+            }
+        },
+        {
+            "service": "mu.remitly",
+            "network": "remitly",
+            "name": "Remitly",
+            "provider": "Remitly",
+            "currencies": [
+                "MUR"
+            ],
+            "partners": [],
+            "fields": [
+                {
+                    "name": "name",
+                    "kind": "full_name",
+                    "required": true,
+                    "label": "Full name as it appears on their ID"
+                },
+                {
+                    "name": "address",
+                    "kind": "address",
+                    "required": false,
+                    "label": "Address"
+                },
+                {
+                    "name": "phone",
+                    "kind": "phone",
+                    "required": false,
+                    "label": "Phone number"
+                }
+            ],
+            "source": {
+                "name": "Remitly: send money to Mauritius. Cash pickup is one of its delivery methods from the United States, received in MUR; the required details \"may include\" the full name as on the recipient's ID, their address and contact details such as a phone number. The pickup location is chosen in Remitly's own flow. No lengths are published.",
+                "url": "https://www.remitly.com/us/en/money-transfer/send-money-to-mauritius",
+                "date": "2026-12-22"
+            }
+        },
+        {
+            "service": "mu.xoom",
+            "network": "xoom",
+            "name": "Xoom",
+            "provider": "PayPal",
+            "currencies": [
+                "MUR"
+            ],
+            "partners": [
+                "Mauritius Post Foreign Exchange Co Ltd"
+            ],
+            "fields": [
+                {
+                    "name": "name",
+                    "kind": "full_name",
+                    "required": true,
+                    "label": "Recipient's name"
+                },
+                {
+                    "name": "address",
+                    "kind": "address",
+                    "required": true,
+                    "label": "Address"
+                },
+                {
+                    "name": "phone",
+                    "kind": "phone",
+                    "required": true,
+                    "label": "Phone number"
+                }
+            ],
+            "source": {
+                "name": "Xoom: send money to Mauritius. Cash pickup, USD to MUR, the only currency its calculator offers from the US; the recipient's name, address and phone number are asked for. No lengths are published.",
+                "url": "https://www.xoom.com/mauritius/send-money",
+                "date": "2026-12-22"
+            }
+        }
+    ]
+}

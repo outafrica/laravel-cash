@@ -541,5 +541,14 @@
    "gw.remitly",
    "gw.xoom"
   ]
+ },
+ {
+  "country": "MU",
+  "currency": "MUR",
+  "services": [
+   "mu.western_union",
+   "mu.remitly",
+   "mu.xoom"
+  ]
  }
 ]
