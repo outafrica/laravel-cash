@@ -77,6 +77,7 @@ The services each country lists, read on the providers' own pages; [docs/data-so
 | Benin | Western Union, Remitly, WorldRemit, Xoom |
 | Bhutan | Western Union, Remitly, Xoom |
 | Bolivia | Western Union, Remitly, Xoom |
+| Bosnia and Herzegovina | Western Union, Remitly, Xoom |
 | Botswana | Western Union, Remitly, WorldRemit |
 | Brazil | Western Union |
 | Brunei | Western Union, Remitly |

@@ -189,6 +189,16 @@ Rules the maintainer set on 2026-12-22:
 | `bo.remitly` Remitly | BOB | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Bolivia](https://www.remitly.com/us/en/money-transfer/send-money-to-bolivia) |
 | `bo.xoom` Xoom | BOB | `name`, `address`, `phone` (required) | ServiRed, Banco Fie | [Send money to Bolivia](https://www.xoom.com/bolivia/send-money) |
 
+## Bosnia and Herzegovina
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `ba.western_union` Western Union | BAM | `name` (required) | none named for cash | [Send money to Bosnia and Herzegovina](https://www.westernunion.com/us/en/send-money-to-bosnia-and-herzegovina.html) |
+| `ba.remitly` Remitly | BAM | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Bosnia and Herzegovina](https://www.remitly.com/us/en/money-transfer/send-money-to-bosnia-and-herzegovina) |
+| `ba.xoom` Xoom | BAM | `name`, `address`, `phone` (required) | Novabanka (Post Office), Nova Banka AD Banja Luka | [Send money to Bosnia and Herzegovina](https://www.xoom.com/bosnia-and-herzegovina/send-money) |
+
 ## Botswana
 
 **Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.

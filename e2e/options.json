@@ -1579,5 +1579,14 @@
   "services": [
    "aw.western_union"
   ]
+ },
+ {
+  "country": "BA",
+  "currency": "BAM",
+  "services": [
+   "ba.western_union",
+   "ba.remitly",
+   "ba.xoom"
+  ]
  }
 ]
