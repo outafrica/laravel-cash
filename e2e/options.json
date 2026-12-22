@@ -816,5 +816,14 @@
   "services": [
    "tr.worldremit"
   ]
+ },
+ {
+  "country": "AE",
+  "currency": "AED",
+  "services": [
+   "ae.western_union",
+   "ae.remitly",
+   "ae.xoom"
+  ]
  }
 ]

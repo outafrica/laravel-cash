@@ -124,6 +124,7 @@ The services each country lists, read on the providers' own pages; [docs/data-so
 | Tunisia | Western Union, Remitly, WorldRemit, Xoom |
 | Turkey | Remitly, WorldRemit |
 | Uganda | Western Union, Remitly, WorldRemit, Xoom |
+| United Arab Emirates | Western Union, Remitly, Xoom |
 | Vietnam | Western Union, Remitly |
 | Zambia | Western Union, Remitly, Xoom |
 | Zimbabwe | Western Union, Remitly, WorldRemit, Xoom |
