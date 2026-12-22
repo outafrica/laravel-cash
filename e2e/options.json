@@ -436,5 +436,13 @@
    "ga.remitly",
    "ga.xoom"
   ]
+ },
+ {
+  "country": "TD",
+  "currency": "XAF",
+  "services": [
+   "td.western_union",
+   "td.xoom"
+  ]
  }
 ]

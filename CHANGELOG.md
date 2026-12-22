@@ -11,6 +11,7 @@
 - Burkina Faso: Western Union, Remitly, WorldRemit and Xoom.
 - Burundi: Remitly and Xoom.
 - Cameroon: Western Union, Remitly, WorldRemit and Xoom.
+- Chad: Western Union and Xoom.
 - Côte d'Ivoire: Western Union, Remitly, WorldRemit and Xoom.
 - Democratic Republic of the Congo: Western Union, Remitly and Xoom.
 - Ethiopia: Western Union, Remitly, WorldRemit and Xoom.
