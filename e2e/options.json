@@ -1274,5 +1274,15 @@
    "cl.remitly",
    "cl.worldremit"
   ]
+ },
+ {
+  "country": "EC",
+  "currency": "USD",
+  "services": [
+   "ec.western_union",
+   "ec.remitly",
+   "ec.worldremit",
+   "ec.xoom"
+  ]
  }
 ]

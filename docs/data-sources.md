@@ -325,6 +325,17 @@ Rules the maintainer set on 2026-12-22:
 
 - **Xoom** isn't listed: its calculator from the US offers DOP, USD and the page doesn't say which is paid out in cash.
 
+## Ecuador
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `ec.western_union` Western Union | USD | `name`, `address`, `email`, `phone` (required) | none named for cash | [Send money to Ecuador](https://www.westernunion.com/us/en/send-money-to-ecuador.html) |
+| `ec.remitly` Remitly | USD | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Ecuador](https://www.remitly.com/us/en/money-transfer/send-money-to-ecuador) |
+| `ec.worldremit` WorldRemit | USD | `first_name`, `last_name`, `phone` mobile (required); `email` (optional) | Banco del Austro, Banco del Barrio, Banco Internacional, Servipagos, Banco Bolivariano | [Cash pickup in Ecuador](https://www.worldremit.com/en/ecuador/cash-pickup) |
+| `ec.xoom` Xoom | USD | `name`, `address`, `phone` (required) | Banco Pichincha, Banco Guayaquil | [Send money to Ecuador](https://www.xoom.com/ecuador/send-money) |
+
 ## Egypt
 
 **Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.

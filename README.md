@@ -90,6 +90,7 @@ The services each country lists, read on the providers' own pages; [docs/data-so
 | Djibouti | Western Union, Remitly |
 | Dominica | Western Union |
 | Dominican Republic | Western Union, Remitly, WorldRemit |
+| Ecuador | Western Union, Remitly, WorldRemit, Xoom |
 | Egypt | Remitly |
 | El Salvador | Western Union, Remitly, WorldRemit, Xoom |
 | Equatorial Guinea | Western Union, Remitly |
