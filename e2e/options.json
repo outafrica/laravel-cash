@@ -1407,5 +1407,14 @@
    "dk.remitly",
    "dk.xoom"
   ]
+ },
+ {
+  "country": "FI",
+  "currency": "EUR",
+  "services": [
+   "fi.western_union",
+   "fi.remitly",
+   "fi.xoom"
+  ]
  }
 ]
