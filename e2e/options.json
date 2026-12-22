@@ -1818,5 +1818,19 @@
   "services": [
    "tm.western_union"
   ]
+ },
+ {
+  "country": "UA",
+  "currency": "UAH",
+  "services": [
+   "ua.western_union"
+  ]
+ },
+ {
+  "country": "UA",
+  "currency": "USD",
+  "services": [
+   "ua.remitly"
+  ]
  }
 ]
