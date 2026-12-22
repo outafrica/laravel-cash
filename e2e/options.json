@@ -1108,5 +1108,14 @@
   "services": [
    "dm.western_union"
   ]
+ },
+ {
+  "country": "JM",
+  "currency": "JMD",
+  "services": [
+   "jm.western_union",
+   "jm.remitly",
+   "jm.worldremit"
+  ]
  }
 ]
