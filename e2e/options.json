@@ -672,5 +672,15 @@
   "services": [
    "kh.western_union"
   ]
+ },
+ {
+  "country": "ID",
+  "currency": "IDR",
+  "services": [
+   "id.western_union",
+   "id.remitly",
+   "id.worldremit",
+   "id.xoom"
+  ]
  }
 ]
