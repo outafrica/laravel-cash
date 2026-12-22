@@ -1619,5 +1619,12 @@
    "gb.remitly",
    "gb.xoom"
   ]
+ },
+ {
+  "country": "GD",
+  "currency": "XCD",
+  "services": [
+   "gd.western_union"
+  ]
  }
 ]
