@@ -1740,6 +1740,14 @@ Rules the maintainer set on 2026-12-22:
 |---|---|---|---|---|
 | `tc.western_union` Western Union | USD | `name` (required) | none named for cash | [Send money to Turks and Caicos Islands](https://www.westernunion.com/us/en/send-money-to-turks-and-caicos-islands.html) |
 
+## US Virgin Islands
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `vi.xoom` Xoom | USD | `name`, `address`, `phone` (required) | Ria | [Send money to the US Virgin Islands](https://www.xoom.com/us-virgin-islands/send-money) |
+
 ## Uganda
 
 **Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.

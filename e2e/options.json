@@ -1846,5 +1846,12 @@
   "services": [
    "vg.western_union"
   ]
+ },
+ {
+  "country": "VI",
+  "currency": "USD",
+  "services": [
+   "vi.xoom"
+  ]
  }
 ]

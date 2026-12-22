@@ -184,6 +184,7 @@
 - Turkey: Remitly and WorldRemit.
 - Turkmenistan: Western Union.
 - Turks and Caicos Islands: Western Union.
+- US Virgin Islands: Xoom.
 - Uganda: Western Union, Remitly, WorldRemit and Xoom.
 - Ukraine: Western Union and Remitly.
 - United Arab Emirates: Western Union, Remitly and Xoom.

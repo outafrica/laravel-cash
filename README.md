@@ -236,6 +236,7 @@ The services each country lists, read on the providers' own pages; [docs/data-so
 | Turkey | Remitly, WorldRemit |
 | Turkmenistan | Western Union |
 | Turks and Caicos Islands | Western Union |
+| US Virgin Islands | Xoom |
 | Uganda | Western Union, Remitly, WorldRemit, Xoom |
 | Ukraine | Western Union, Remitly |
 | United Arab Emirates | Western Union, Remitly, Xoom |

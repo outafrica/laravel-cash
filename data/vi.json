@@ -1,0 +1,42 @@
+{
+    "country": "VI",
+    "services": [
+        {
+            "service": "vi.xoom",
+            "network": "xoom",
+            "name": "Xoom",
+            "provider": "PayPal",
+            "currencies": [
+                "USD"
+            ],
+            "partners": [
+                "Ria"
+            ],
+            "fields": [
+                {
+                    "name": "name",
+                    "kind": "full_name",
+                    "required": true,
+                    "label": "Recipient's name"
+                },
+                {
+                    "name": "address",
+                    "kind": "address",
+                    "required": true,
+                    "label": "Address"
+                },
+                {
+                    "name": "phone",
+                    "kind": "phone",
+                    "required": true,
+                    "label": "Phone number"
+                }
+            ],
+            "source": {
+                "name": "Xoom: send money to the US Virgin Islands. Cash pickup, USD to USD, the only currency its calculator offers from the US; the recipient's name, address and phone number are asked for. No lengths are published.",
+                "url": "https://www.xoom.com/us-virgin-islands/send-money",
+                "date": "2026-12-22"
+            }
+        }
+    ]
+}
