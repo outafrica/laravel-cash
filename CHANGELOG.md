@@ -137,6 +137,7 @@
 - Sudan: Western Union.
 - Suriname: Western Union and Remitly.
 - Sweden: Western Union and Xoom.
+- Switzerland: Western Union and Xoom.
 - Taiwan: Western Union.
 - Tajikistan: Western Union.
 - Tanzania: Western Union, Remitly, WorldRemit and Xoom.

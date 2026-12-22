@@ -1319,6 +1319,15 @@ Rules the maintainer set on 2026-12-22:
 | `se.western_union` Western Union | SEK | `name` (required) | none named for cash | [Send money to Sweden](https://www.westernunion.com/us/en/send-money-to-sweden.html) |
 | `se.xoom` Xoom | SEK | `name`, `address`, `phone` (required) | Ria | [Send money to Sweden](https://www.xoom.com/sweden/send-money) |
 
+## Switzerland
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `ch.western_union` Western Union | CHF | `name` (required) | none named for cash | [Send money to Switzerland](https://www.westernunion.com/us/en/send-money-to-switzerland.html) |
+| `ch.xoom` Xoom | CHF | `name`, `address`, `phone` (required) | Ria | [Send money to Switzerland](https://www.xoom.com/switzerland/send-money) |
+
 ## Taiwan
 
 **Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.

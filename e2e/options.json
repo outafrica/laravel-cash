@@ -1548,5 +1548,13 @@
    "nl.remitly",
    "nl.xoom"
   ]
+ },
+ {
+  "country": "CH",
+  "currency": "CHF",
+  "services": [
+   "ch.western_union",
+   "ch.xoom"
+  ]
  }
 ]
