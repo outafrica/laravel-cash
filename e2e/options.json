@@ -407,5 +407,15 @@
    "ne.remitly",
    "ne.xoom"
   ]
+ },
+ {
+  "country": "BJ",
+  "currency": "XOF",
+  "services": [
+   "bj.western_union",
+   "bj.remitly",
+   "bj.worldremit",
+   "bj.xoom"
+  ]
  }
 ]

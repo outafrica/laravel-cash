@@ -18,6 +18,7 @@ const MAX_PHONE_DIGITS: usize = 17;
 pub(crate) const FILES: &[&str] = &[
     include_str!("../data/bf.json"),
     include_str!("../data/bi.json"),
+    include_str!("../data/bj.json"),
     include_str!("../data/bw.json"),
     include_str!("../data/cd.json"),
     include_str!("../data/cg.json"),
