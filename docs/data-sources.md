@@ -441,6 +441,18 @@ Rules the maintainer set on 2026-12-22:
 | `za.remitly` Remitly | ZAR | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to South Africa](https://www.remitly.com/us/en/money-transfer/send-money-to-south-africa) |
 | `za.worldremit` WorldRemit | ZAR | `first_name`, `last_name`, `city`, `phone` mobile (required); `email` (optional) | Sikhona, Mukuru | [Cash pickup in South Africa](https://www.worldremit.com/en/south-africa/cash-pickup) |
 
+## Sri Lanka
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `lk.western_union` Western Union | LKR | `name` (required) | none named for cash | [Send money to Sri Lanka](https://www.westernunion.com/us/en/send-money-to-sri-lanka.html) |
+| `lk.remitly` Remitly | LKR | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Sri Lanka](https://www.remitly.com/us/en/money-transfer/send-money-to-sri-lanka) |
+| `lk.worldremit` WorldRemit | LKR | `first_name`, `last_name`, `city`, `phone` mobile (required); `email` (optional) | Hatton National Bank, Cargills Bank | [Cash pickup in Sri Lanka](https://www.worldremit.com/en/sri-lanka/cash-pickup) |
+
+- **Xoom** isn't listed: its calculator from the US offers LKR, USD and the page doesn't say which is paid out in cash.
+
 ## Sudan
 
 **Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.

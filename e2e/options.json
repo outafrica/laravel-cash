@@ -606,5 +606,14 @@
    "pk.worldremit",
    "pk.xoom"
   ]
+ },
+ {
+  "country": "LK",
+  "currency": "LKR",
+  "services": [
+   "lk.western_union",
+   "lk.remitly",
+   "lk.worldremit"
+  ]
  }
 ]
