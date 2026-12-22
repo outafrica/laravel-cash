@@ -738,5 +738,14 @@
    "sg.western_union",
    "sg.xoom"
   ]
+ },
+ {
+  "country": "TH",
+  "currency": "THB",
+  "services": [
+   "th.western_union",
+   "th.remitly",
+   "th.xoom"
+  ]
  }
 ]

@@ -63,6 +63,7 @@
 - Sri Lanka: Western Union, Remitly and WorldRemit.
 - Sudan: Western Union.
 - Tanzania: Western Union, Remitly, WorldRemit and Xoom.
+- Thailand: Western Union, Remitly and Xoom.
 - Tunisia: Western Union, Remitly, WorldRemit and Xoom.
 - Uganda: Western Union, Remitly, WorldRemit and Xoom.
 - Zambia: Western Union, Remitly and Xoom.

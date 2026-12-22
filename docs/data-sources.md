@@ -591,6 +591,16 @@ Rules the maintainer set on 2026-12-22:
 | `tz.remitly` Remitly | TZS | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Tanzania](https://www.remitly.com/us/en/money-transfer/send-money-to-tanzania) |
 | `tz.worldremit` WorldRemit | TZS | `first_name`, `last_name`, `city`, `phone` mobile (required); `email` (optional) | The People's Bank of Zanzibar, CRDB Bank | [Cash pickup in Tanzania](https://www.worldremit.com/en/tanzania/cash-pickup) |
 | `tz.xoom` Xoom | TZS | `name`, `address`, `phone` (required) | Ecobank, CRDB Bank, ICB | [Send money to Tanzania](https://www.xoom.com/tanzania/send-money) |
+## Thailand
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `th.western_union` Western Union | THB | `name` (required) | none named for cash | [Send money to Thailand](https://www.westernunion.com/us/en/send-money-to-thailand.html) |
+| `th.remitly` Remitly | THB | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Thailand](https://www.remitly.com/us/en/money-transfer/send-money-to-thailand) |
+| `th.xoom` Xoom | THB | `name`, `address`, `phone` (required) | Government Savings Bank, Kiatnakin Bank | [Send money to Thailand](https://www.xoom.com/thailand/send-money) |
+
 ## Tunisia
 
 **Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
