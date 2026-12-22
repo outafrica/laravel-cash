@@ -27,6 +27,17 @@ Rules the maintainer set on 2026-12-22:
 | `ao.western_union` Western Union | AOA | `name` (required) | none named for cash | [Send money to Angola](https://www.westernunion.com/us/en/send-money-to-angola.html) |
 | `ao.remitly` Remitly | AOA | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Angola](https://www.remitly.com/us/en/money-transfer/send-money-to-angola) |
 
+## Argentina
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `ar.western_union` Western Union | ARS | `name` (required) | none named for cash | [Send money to Argentina](https://www.westernunion.com/us/en/send-money-to-argentina.html) |
+| `ar.remitly` Remitly | ARS | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Argentina](https://www.remitly.com/us/en/money-transfer/send-money-to-argentina) |
+| `ar.worldremit` WorldRemit | ARS | `first_name`, `last_name`, `city`, `phone` mobile (required); `email` (optional) | More Money (Garmey) | [Cash pickup in Argentina](https://www.worldremit.com/en/argentina/cash-pickup) |
+| `ar.xoom` Xoom | ARS | `name`, `address`, `phone` (required) | Giros Express | [Send money to Argentina](https://www.xoom.com/argentina/send-money) |
+
 ## Armenia
 
 **Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.

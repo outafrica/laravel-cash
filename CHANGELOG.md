@@ -8,6 +8,7 @@
 - `stale(today)` and `php artisan cash:report` list the entries not checked against their source for over a year.
 - Afghanistan: Western Union.
 - Angola: Western Union and Remitly.
+- Argentina: Western Union, Remitly, WorldRemit and Xoom.
 - Armenia: Remitly.
 - Bahamas: Western Union and Remitly.
 - Bahrain: Western Union, Remitly and Xoom.

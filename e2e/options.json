@@ -1156,5 +1156,15 @@
    "ni.worldremit",
    "ni.xoom"
   ]
+ },
+ {
+  "country": "AR",
+  "currency": "ARS",
+  "services": [
+   "ar.western_union",
+   "ar.remitly",
+   "ar.worldremit",
+   "ar.xoom"
+  ]
  }
 ]
