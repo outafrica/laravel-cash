@@ -311,5 +311,15 @@
    "bw.remitly",
    "bw.worldremit"
   ]
+ },
+ {
+  "country": "GH",
+  "currency": "GHS",
+  "services": [
+   "gh.western_union",
+   "gh.remitly",
+   "gh.worldremit",
+   "gh.xoom"
+  ]
  }
 ]

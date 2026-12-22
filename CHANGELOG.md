@@ -10,6 +10,7 @@
 - Burundi: Remitly and Xoom.
 - Democratic Republic of the Congo: Western Union, Remitly and Xoom.
 - Ethiopia: Western Union, Remitly, WorldRemit and Xoom.
+- Ghana: Western Union, Remitly, WorldRemit and Xoom.
 - Kenya: Western Union, Remitly, WorldRemit and Xoom.
 - Lesotho: Western Union and Remitly.
 - Madagascar: Western Union, Remitly and Xoom.

@@ -52,6 +52,17 @@ Rules the maintainer set on 2026-12-22:
 | `et.worldremit` WorldRemit | ETB | `first_name`, `last_name`, `address`, `phone` mobile (required); `email` (optional) | Commercial Bank of Ethiopia, Dashen Bank, Awash Bank, Bank of Abyssinia | [Cash pickup in Ethiopia](https://www.worldremit.com/en/ethiopia/cash-pickup) |
 | `et.xoom` Xoom | ETB | `name`, `address`, `phone` (required) | Atlantic International, Dashen Bank | [Send money to Ethiopia](https://www.xoom.com/ethiopia/send-money) |
 
+## Ghana
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `gh.western_union` Western Union | GHS | `name` (required) | none named for cash | [Send money to Ghana](https://www.westernunion.com/us/en/send-money-to-ghana.html) |
+| `gh.remitly` Remitly | GHS | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Ghana](https://www.remitly.com/us/en/money-transfer/send-money-to-ghana) |
+| `gh.worldremit` WorldRemit | GHS | `first_name`, `last_name`, `city`, `phone` mobile (required); `email` (optional) | Access Bank (Gh) Ltd, ADB Bank Gh Ltd, Apex Bank Gh Ltd, Consolidated Bank Ghana Ltd, Ecobank (Gh) Ltd, FBNBank Ghana Ltd, Fidelity Bank Ghana Ltd, First Atlantic Bank Ltd, GCB Bank Ltd, Golden Link, Guaranty Trust (Gh) Ltd, Omnibank Ghana Ltd, Prudential Bank Ltd, Republic Bank (Gh) Ltd, Sinapi Aba, United Bank for Africa, Universal Merchant Bank, Zenith Bank Limited | [Cash pickup in Ghana](https://www.worldremit.com/en/ghana/cash-pickup) |
+| `gh.xoom` Xoom | GHS | `name`, `address`, `phone` (required) | Ecobank, Unibank, Access | [Send money to Ghana](https://www.xoom.com/ghana/send-money) |
+
 ## Kenya
 
 **Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them.

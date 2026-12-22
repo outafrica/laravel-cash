@@ -62,6 +62,7 @@ The services each country lists, read on the providers' own pages; [docs/data-so
 | Burundi | Remitly, Xoom |
 | Democratic Republic of the Congo | Western Union, Remitly, Xoom |
 | Ethiopia | Western Union, Remitly, WorldRemit, Xoom |
+| Ghana | Western Union, Remitly, WorldRemit, Xoom |
 | Kenya | Western Union, Remitly, WorldRemit, Xoom |
 | Lesotho | Western Union, Remitly |
 | Madagascar | Western Union, Remitly, Xoom |
