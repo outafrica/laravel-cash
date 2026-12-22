@@ -203,6 +203,7 @@ The services each country lists, read on the providers' own pages; [docs/data-so
 | Réunion | Xoom |
 | Saint Kitts and Nevis | Remitly, Xoom |
 | Saint Lucia | Western Union |
+| Saint Vincent and the Grenadines | Western Union |
 | Samoa | Western Union, Remitly |
 | Saudi Arabia | Western Union |
 | Senegal | Western Union, Remitly, WorldRemit, Xoom |

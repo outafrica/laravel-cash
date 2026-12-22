@@ -1438,6 +1438,14 @@ Rules the maintainer set on 2026-12-22:
 |---|---|---|---|---|
 | `lc.western_union` Western Union | XCD | `name` (required) | none named for cash | [Send money to Saint Lucia](https://www.westernunion.com/us/en/send-money-to-saint-lucia.html) |
 
+## Saint Vincent and the Grenadines
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `vc.western_union` Western Union | XCD | `name` (required) | none named for cash | [Send money to Saint Vincent and the Grenadines](https://www.westernunion.com/us/en/send-money-to-saint-vincent-and-the-grenadines.html) |
+
 ## Samoa
 
 **Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.

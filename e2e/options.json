@@ -1832,5 +1832,12 @@
   "services": [
    "ua.remitly"
   ]
+ },
+ {
+  "country": "VC",
+  "currency": "XCD",
+  "services": [
+   "vc.western_union"
+  ]
  }
 ]

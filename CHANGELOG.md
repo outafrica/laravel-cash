@@ -151,6 +151,7 @@
 - Réunion: Xoom.
 - Saint Kitts and Nevis: Remitly and Xoom.
 - Saint Lucia: Western Union.
+- Saint Vincent and the Grenadines: Western Union.
 - Samoa: Western Union and Remitly.
 - Saudi Arabia: Western Union.
 - Senegal: Western Union, Remitly, WorldRemit and Xoom.
