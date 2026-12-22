@@ -395,6 +395,17 @@ Rules the maintainer set on 2026-12-22:
 
 - **Xoom** isn't listed: its calculator from the US offers HNL, USD and the page doesn't say which is paid out in cash.
 
+## Hong Kong
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `hk.remitly` Remitly | HKD | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Hong Kong](https://www.remitly.com/us/en/money-transfer/send-money-to-hong-kong) |
+| `hk.xoom` Xoom | HKD | `name`, `address`, `phone` (required) | Lulu Financial Services (Hong Kong) Limited | [Send money to Hong Kong](https://www.xoom.com/hong-kong/send-money) |
+
+- **Western Union** isn't listed: its calculator offers HKD, USD and the page doesn't say which is paid out in cash.
+
 ## India
 
 **Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.

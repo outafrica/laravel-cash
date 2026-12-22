@@ -44,6 +44,7 @@
 - Guyana: Western Union, Remitly and Xoom.
 - Haiti: Western Union, Remitly and WorldRemit.
 - Honduras: Western Union, Remitly and WorldRemit.
+- Hong Kong: Remitly and Xoom.
 - India: Western Union, Remitly and Xoom.
 - Indonesia: Western Union, Remitly, WorldRemit and Xoom.
 - Iraq: Western Union.

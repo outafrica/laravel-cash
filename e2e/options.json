@@ -1086,5 +1086,13 @@
    "pe.remitly",
    "pe.worldremit"
   ]
+ },
+ {
+  "country": "HK",
+  "currency": "HKD",
+  "services": [
+   "hk.remitly",
+   "hk.xoom"
+  ]
  }
 ]
