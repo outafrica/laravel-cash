@@ -503,6 +503,17 @@ Rules the maintainer set on 2026-12-22:
 | `mg.remitly` Remitly | MGA | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Madagascar](https://www.remitly.com/us/en/money-transfer/send-money-to-madagascar) |
 | `mg.xoom` Xoom | MGA | `name`, `address`, `phone` (required) | SIPEM, Banque Des Mascareignes | [Send money to Madagascar](https://www.xoom.com/madagascar/send-money) |
 
+## Malawi
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `mw.western_union` Western Union | MWK | `name` (required) | none named for cash | [Send money to Malawi](https://www.westernunion.com/us/en/send-money-to-malawi.html) |
+| `mw.remitly` Remitly | MWK | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Malawi](https://www.remitly.com/us/en/money-transfer/send-money-to-malawi) |
+| `mw.worldremit` WorldRemit | MWK | `first_name`, `last_name`, `city`, `phone` mobile (required); `email` (optional) | Victoria Forex, Malawi Post | [Cash pickup in Malawi](https://www.worldremit.com/en/malawi/cash-pickup) |
+| `mw.xoom` Xoom | MWK | `name`, `address`, `phone` (required) | First Merchant Bank | [Send money to Malawi](https://www.xoom.com/malawi/send-money) |
+
 ## Malaysia
 
 **Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.

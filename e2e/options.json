@@ -1037,5 +1037,15 @@
    "tg.remitly",
    "tg.xoom"
   ]
+ },
+ {
+  "country": "MW",
+  "currency": "MWK",
+  "services": [
+   "mw.western_union",
+   "mw.remitly",
+   "mw.worldremit",
+   "mw.xoom"
+  ]
  }
 ]
