@@ -1416,5 +1416,13 @@
    "fi.remitly",
    "fi.xoom"
   ]
+ },
+ {
+  "country": "NO",
+  "currency": "NOK",
+  "services": [
+   "no.western_union",
+   "no.xoom"
+  ]
  }
 ]
