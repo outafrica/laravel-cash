@@ -53,6 +53,17 @@ Rules the maintainer set on 2026-12-22:
 
 - **Western Union** isn't listed: its calculator offers BIF, USD and the page doesn't say which is paid out in cash.
 
+## Cameroon
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `cm.western_union` Western Union | XAF | `name` (required) | none named for cash | [Send money to Cameroon](https://www.westernunion.com/us/en/send-money-to-cameroon.html) |
+| `cm.remitly` Remitly | XAF | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Cameroon](https://www.remitly.com/us/en/money-transfer/send-money-to-cameroon) |
+| `cm.worldremit` WorldRemit | XAF | `first_name`, `last_name`, `city`, `phone` mobile (required); `email` (optional) | Wafacash, UBA | [Cash pickup in Cameroon](https://www.worldremit.com/en/cameroon/cash-pickup) |
+| `cm.xoom` Xoom | XAF | `name`, `address`, `phone` (required) | Banque Atlantique, First Trust, ECPC Credit Populaire | [Send money to Cameroon](https://www.xoom.com/cameroon/send-money) |
+
 ## Côte d'Ivoire
 
 **Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.

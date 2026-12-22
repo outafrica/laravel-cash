@@ -62,6 +62,7 @@ The services each country lists, read on the providers' own pages; [docs/data-so
 | Botswana | Western Union, Remitly, WorldRemit |
 | Burkina Faso | Western Union, Remitly, WorldRemit, Xoom |
 | Burundi | Remitly, Xoom |
+| Cameroon | Western Union, Remitly, WorldRemit, Xoom |
 | Côte d'Ivoire | Western Union, Remitly, WorldRemit, Xoom |
 | Democratic Republic of the Congo | Western Union, Remitly, Xoom |
 | Ethiopia | Western Union, Remitly, WorldRemit, Xoom |

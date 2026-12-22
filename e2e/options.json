@@ -417,5 +417,15 @@
    "bj.worldremit",
    "bj.xoom"
   ]
+ },
+ {
+  "country": "CM",
+  "currency": "XAF",
+  "services": [
+   "cm.western_union",
+   "cm.remitly",
+   "cm.worldremit",
+   "cm.xoom"
+  ]
  }
 ]
