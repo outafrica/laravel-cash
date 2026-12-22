@@ -87,6 +87,16 @@ Rules the maintainer set on 2026-12-22:
 | `bt.remitly` Remitly | BTN | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Bhutan](https://www.remitly.com/us/en/money-transfer/send-money-to-bhutan) |
 | `bt.xoom` Xoom | BTN | `name`, `address`, `phone` (required) | none named for cash | [Send money to Bhutan](https://www.xoom.com/bhutan/send-money) |
 
+## Bolivia
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `bo.western_union` Western Union | BOB | `name` (required) | none named for cash | [Send money to Bolivia](https://www.westernunion.com/us/en/send-money-to-bolivia.html) |
+| `bo.remitly` Remitly | BOB | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Bolivia](https://www.remitly.com/us/en/money-transfer/send-money-to-bolivia) |
+| `bo.xoom` Xoom | BOB | `name`, `address`, `phone` (required) | ServiRed, Banco Fie | [Send money to Bolivia](https://www.xoom.com/bolivia/send-money) |
+
 ## Botswana
 
 **Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.

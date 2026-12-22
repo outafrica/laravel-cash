@@ -1,0 +1,101 @@
+{
+    "country": "BO",
+    "services": [
+        {
+            "service": "bo.western_union",
+            "network": "western_union",
+            "name": "Western Union",
+            "provider": "Western Union",
+            "currencies": [
+                "BOB"
+            ],
+            "partners": [],
+            "fields": [
+                {
+                    "name": "name",
+                    "kind": "full_name",
+                    "required": true,
+                    "label": "Receiver's name"
+                }
+            ],
+            "source": {
+                "name": "Western Union: send money to Bolivia. The page says receivers can pick up cash at a Western Union agent location in Bolivia, and Western Union's agent locator lists locations there; BOB is the only currency its calculator offers. The page names no receiver details for cash pickup: the name is required because the receiver collects with ID. No lengths are published.",
+                "url": "https://www.westernunion.com/us/en/send-money-to-bolivia.html",
+                "date": "2026-12-22"
+            }
+        },
+        {
+            "service": "bo.remitly",
+            "network": "remitly",
+            "name": "Remitly",
+            "provider": "Remitly",
+            "currencies": [
+                "BOB"
+            ],
+            "partners": [],
+            "fields": [
+                {
+                    "name": "name",
+                    "kind": "full_name",
+                    "required": true,
+                    "label": "Full name as it appears on their ID"
+                },
+                {
+                    "name": "address",
+                    "kind": "address",
+                    "required": false,
+                    "label": "Address"
+                },
+                {
+                    "name": "phone",
+                    "kind": "phone",
+                    "required": false,
+                    "label": "Phone number"
+                }
+            ],
+            "source": {
+                "name": "Remitly: send money to Bolivia. Cash pickup is one of its delivery methods from the United States, received in BOB; the required details \"may include\" the full name as on the recipient's ID, their address and contact details such as a phone number. The pickup location is chosen in Remitly's own flow. No lengths are published.",
+                "url": "https://www.remitly.com/us/en/money-transfer/send-money-to-bolivia",
+                "date": "2026-12-22"
+            }
+        },
+        {
+            "service": "bo.xoom",
+            "network": "xoom",
+            "name": "Xoom",
+            "provider": "PayPal",
+            "currencies": [
+                "BOB"
+            ],
+            "partners": [
+                "ServiRed",
+                "Banco Fie"
+            ],
+            "fields": [
+                {
+                    "name": "name",
+                    "kind": "full_name",
+                    "required": true,
+                    "label": "Recipient's name"
+                },
+                {
+                    "name": "address",
+                    "kind": "address",
+                    "required": true,
+                    "label": "Address"
+                },
+                {
+                    "name": "phone",
+                    "kind": "phone",
+                    "required": true,
+                    "label": "Phone number"
+                }
+            ],
+            "source": {
+                "name": "Xoom: send money to Bolivia. Cash pickup, USD to BOB, the only currency its calculator offers from the US; the recipient's name, address and phone number are asked for. No lengths are published.",
+                "url": "https://www.xoom.com/bolivia/send-money",
+                "date": "2026-12-22"
+            }
+        }
+    ]
+}

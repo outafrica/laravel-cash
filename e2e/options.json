@@ -941,5 +941,14 @@
    "hn.remitly",
    "hn.worldremit"
   ]
+ },
+ {
+  "country": "BO",
+  "currency": "BOB",
+  "services": [
+   "bo.western_union",
+   "bo.remitly",
+   "bo.xoom"
+  ]
  }
 ]

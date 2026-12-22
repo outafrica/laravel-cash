@@ -14,6 +14,7 @@
 - Belize: Western Union.
 - Benin: Western Union, Remitly, WorldRemit and Xoom.
 - Bhutan: Western Union, Remitly and Xoom.
+- Bolivia: Western Union, Remitly and Xoom.
 - Botswana: Western Union, Remitly and WorldRemit.
 - Brunei: Western Union and Remitly.
 - Burkina Faso: Western Union, Remitly, WorldRemit and Xoom.
