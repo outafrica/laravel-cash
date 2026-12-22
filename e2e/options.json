@@ -1672,5 +1672,12 @@
    "kn.remitly",
    "kn.xoom"
   ]
+ },
+ {
+  "country": "KY",
+  "currency": "KYD",
+  "services": [
+   "ky.western_union"
+  ]
  }
 ]

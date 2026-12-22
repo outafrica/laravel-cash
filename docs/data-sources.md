@@ -290,6 +290,14 @@ Rules the maintainer set on 2026-12-22:
 | `ca.remitly` Remitly | CAD | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Canada](https://www.remitly.com/us/en/money-transfer/send-money-to-canada) |
 | `ca.xoom` Xoom | CAD | `name`, `address`, `phone` (required) | Ria | [Send money to Canada](https://www.xoom.com/canada/send-money) |
 
+## Cayman Islands
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `ky.western_union` Western Union | KYD | `name` (required) | none named for cash | [Send money to Cayman Islands](https://www.westernunion.com/us/en/send-money-to-cayman-islands.html) |
+
 ## Central African Republic
 
 **Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
