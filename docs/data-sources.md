@@ -1212,6 +1212,14 @@ Rules the maintainer set on 2026-12-22:
 | `ng.remitly` Remitly | NGN | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Nigeria](https://www.remitly.com/us/en/money-transfer/send-money-to-nigeria) |
 | `ng.xoom` Xoom | NGN | `name`, `address`, `phone` (required) | First Bank, Ecobank, Skye Bank | [Send money to Nigeria](https://www.xoom.com/nigeria/send-money) |
 
+## Niue
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `nu.western_union` Western Union | NZD | `name` (required) | none named for cash | [Send money to Niue](https://www.westernunion.com/us/en/send-money-to-niue.html) |
+
 ## North Macedonia
 
 **Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.

@@ -1766,5 +1766,12 @@
   "services": [
    "nr.western_union"
   ]
+ },
+ {
+  "country": "NU",
+  "currency": "NZD",
+  "services": [
+   "nu.western_union"
+  ]
  }
 ]
