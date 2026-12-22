@@ -1197,5 +1197,12 @@
   "services": [
    "al.remitly"
   ]
+ },
+ {
+  "country": "SA",
+  "currency": "SAR",
+  "services": [
+   "sa.western_union"
+  ]
  }
 ]

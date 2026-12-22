@@ -898,6 +898,14 @@ Rules the maintainer set on 2026-12-22:
 | `ws.western_union` Western Union | WST | `name` (required) | none named for cash | [Send money to Samoa](https://www.westernunion.com/us/en/send-money-to-samoa.html) |
 | `ws.remitly` Remitly | WST | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Samoa](https://www.remitly.com/us/en/money-transfer/send-money-to-samoa) |
 
+## Saudi Arabia
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `sa.western_union` Western Union | SAR | `name` (required) | none named for cash | [Send money to Saudi Arabia](https://www.westernunion.com/us/en/send-money-to-saudi-arabia.html) |
+
 ## Senegal
 
 **Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
