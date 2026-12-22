@@ -1360,5 +1360,13 @@
    "au.remitly",
    "au.xoom"
   ]
+ },
+ {
+  "country": "CZ",
+  "currency": "CZK",
+  "services": [
+   "cz.western_union",
+   "cz.remitly"
+  ]
  }
 ]

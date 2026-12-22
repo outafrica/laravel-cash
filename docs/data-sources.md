@@ -314,6 +314,17 @@ Rules the maintainer set on 2026-12-22:
 - **Western Union** isn't listed: its calculator offers CRC, USD and the page doesn't say which is paid out in cash.
 - **Xoom** isn't listed: its calculator from the US offers CRC, USD and the page doesn't say which is paid out in cash.
 
+## Czechia
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `cz.western_union` Western Union | CZK | `name` (required) | none named for cash | [Send money to Czechia](https://www.westernunion.com/us/en/send-money-to-czech-republic.html) |
+| `cz.remitly` Remitly | CZK | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Czechia](https://www.remitly.com/us/en/money-transfer/send-money-to-czech-republic) |
+
+- **Xoom** isn't listed: its calculator from the US offers CZK, EUR, USD and the page doesn't say which is paid out in cash.
+
 ## Côte d'Ivoire
 
 **Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
