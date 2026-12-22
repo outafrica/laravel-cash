@@ -802,6 +802,14 @@ Rules the maintainer set on 2026-12-22:
 | `pk.worldremit` WorldRemit | PKR | `first_name`, `last_name`, `city`, `phone` mobile (required); `email` (optional) | Allied Bank, Bank Al Habib, U Microfinance Bank, MCB, National Bank of Pakistan, The Bank of Punjab | [Cash pickup in Pakistan](https://www.worldremit.com/en/pakistan/cash-pickup) |
 | `pk.xoom` Xoom | PKR | `name`, `address`, `phone` (required) | Bank Alfalah, UBL, MCB, Allied Bank | [Send money to Pakistan](https://www.xoom.com/pakistan/send-money) |
 
+## Papua New Guinea
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `pg.western_union` Western Union | PGK | `name` (required) | none named for cash | [Send money to Papua New Guinea](https://www.westernunion.com/us/en/send-money-to-papua-new-guinea.html) |
+
 ## Paraguay
 
 **Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.

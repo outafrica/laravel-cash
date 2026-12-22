@@ -1183,5 +1183,12 @@
    "co.worldremit",
    "co.xoom"
   ]
+ },
+ {
+  "country": "PG",
+  "currency": "PGK",
+  "services": [
+   "pg.western_union"
+  ]
  }
 ]
