@@ -13,11 +13,19 @@ func TestCountriesMatchTheSharedCase(t *testing.T) {
 	if err != nil {
 		t.Fatal(err)
 	}
-	var want []string
-	if err := json.Unmarshal(data, &want); err != nil {
+	var cases []struct {
+		Currency  *string  `json:"currency"`
+		Countries []string `json:"countries"`
+	}
+	if err := json.Unmarshal(data, &cases); err != nil {
 		t.Fatal(err)
 	}
-	if got := Countries(); !slices.Equal(got, want) {
-		t.Fatalf("Countries() = %v, want %v", got, want)
+	for _, c := range cases {
+		if c.Currency != nil {
+			t.Fatal("currencies come with the data")
+		}
+		if got := Countries(); !slices.Equal(got, c.Countries) {
+			t.Fatalf("Countries() = %v, want %v", got, c.Countries)
+		}
 	}
 }

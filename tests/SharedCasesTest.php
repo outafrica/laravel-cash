@@ -12,8 +12,12 @@ class SharedCasesTest extends TestCase
     #[Test]
     public function countries_match_the_shared_case(): void
     {
-        $want = json_decode((string) file_get_contents(__DIR__.'/../e2e/countries.json'), true);
+        /** @var list<array{countries: list<string>, currency?: string}> $cases */
+        $cases = json_decode((string) file_get_contents(__DIR__.'/../e2e/countries.json'), true);
 
-        $this->assertSame($want, (new Cash)->countries());
+        foreach ($cases as $case) {
+            $this->assertArrayNotHasKey('currency', $case, 'currencies come with the data');
+            $this->assertSame($case['countries'], (new Cash)->countries());
+        }
     }
 }
