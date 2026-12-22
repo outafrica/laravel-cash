@@ -1508,6 +1508,15 @@ Rules the maintainer set on 2026-12-22:
 | `ae.remitly` Remitly | AED | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to United Arab Emirates](https://www.remitly.com/us/en/money-transfer/send-money-to-united-arab-emirates) |
 | `ae.xoom` Xoom | AED | `name`, `address`, `phone` (required) | IME - Ria | [Send money to United Arab Emirates](https://www.xoom.com/united-arab-emirates/send-money) |
 
+## United Kingdom
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `gb.remitly` Remitly | GBP | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to the United Kingdom](https://www.remitly.com/us/en/money-transfer/send-money-to-united-kingdom) |
+| `gb.xoom` Xoom | GBP | `name`, `address`, `phone` (required) | Ria | [Send money to the United Kingdom](https://www.xoom.com/united-kingdom/send-money) |
+
 ## United States
 
 **Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
