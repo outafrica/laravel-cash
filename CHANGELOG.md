@@ -62,6 +62,7 @@
 - Fiji: Western Union, Remitly and Xoom.
 - Finland: Western Union, Remitly and Xoom.
 - France: Western Union, Remitly and Xoom.
+- French Guiana: Western Union and Xoom.
 - Gabon: Western Union, Remitly and Xoom.
 - Gambia: Western Union, Remitly, WorldRemit and Xoom.
 - Georgia: Remitly.

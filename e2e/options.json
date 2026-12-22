@@ -1633,5 +1633,13 @@
   "services": [
    "ge.remitly"
   ]
+ },
+ {
+  "country": "GF",
+  "currency": "EUR",
+  "services": [
+   "gf.western_union",
+   "gf.xoom"
+  ]
  }
 ]

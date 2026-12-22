@@ -114,6 +114,7 @@ The services each country lists, read on the providers' own pages; [docs/data-so
 | Fiji | Western Union, Remitly, Xoom |
 | Finland | Western Union, Remitly, Xoom |
 | France | Western Union, Remitly, Xoom |
+| French Guiana | Western Union, Xoom |
 | Gabon | Western Union, Remitly, Xoom |
 | Gambia | Western Union, Remitly, WorldRemit, Xoom |
 | Georgia | Remitly |
