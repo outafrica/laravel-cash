@@ -360,6 +360,16 @@ Rules the maintainer set on 2026-12-22:
 | `sn.worldremit` WorldRemit | XOF | `first_name`, `last_name`, `city`, `phone` mobile (required); `email` (optional) | ATPS, Joni Joni, CPS, Wizall, Cofina, Wafacash, OraBank, Banque Regionale De Marches, FDEA, Coopec Microfinance | [Cash pickup in Senegal](https://www.worldremit.com/en/senegal/cash-pickup) |
 | `sn.xoom` Xoom | XOF | `name`, `address`, `phone` (required) | Ecobank, UBA, Credit Agricole | [Send money to Senegal](https://www.xoom.com/senegal/send-money) |
 
+## Seychelles
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `sc.western_union` Western Union | SCR | `name` (required) | none named for cash | [Send money to Seychelles](https://www.westernunion.com/us/en/send-money-to-seychelles.html) |
+| `sc.remitly` Remitly | SCR | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Seychelles](https://www.remitly.com/us/en/money-transfer/send-money-to-seychelles) |
+| `sc.xoom` Xoom | SCR | `name`, `address`, `phone` (required) | Cash Plus, Double Click Exchange | [Send money to Seychelles](https://www.xoom.com/seychelles/send-money) |
+
 ## Sierra Leone
 
 **Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.

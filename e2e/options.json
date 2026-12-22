@@ -550,5 +550,14 @@
    "mu.remitly",
    "mu.xoom"
   ]
+ },
+ {
+  "country": "SC",
+  "currency": "SCR",
+  "services": [
+   "sc.western_union",
+   "sc.remitly",
+   "sc.xoom"
+  ]
  }
 ]
