@@ -27,6 +27,7 @@
 - Cabo Verde: Western Union and Remitly.
 - Cambodia: Western Union, Remitly and WorldRemit.
 - Cameroon: Western Union, Remitly, WorldRemit and Xoom.
+- Canada: Western Union, Remitly and Xoom.
 - Central African Republic: Western Union.
 - Chad: Western Union and Xoom.
 - Chile: Western Union, Remitly and WorldRemit.

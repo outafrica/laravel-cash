@@ -1335,5 +1335,14 @@
   "services": [
    "cr.worldremit"
   ]
+ },
+ {
+  "country": "CA",
+  "currency": "CAD",
+  "services": [
+   "ca.western_union",
+   "ca.remitly",
+   "ca.xoom"
+  ]
  }
 ]

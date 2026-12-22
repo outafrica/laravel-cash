@@ -79,6 +79,7 @@ The services each country lists, read on the providers' own pages; [docs/data-so
 | Cabo Verde | Western Union, Remitly |
 | Cambodia | Western Union, Remitly, WorldRemit |
 | Cameroon | Western Union, Remitly, WorldRemit, Xoom |
+| Canada | Western Union, Remitly, Xoom |
 | Central African Republic | Western Union |
 | Chad | Western Union, Xoom |
 | Chile | Western Union, Remitly, WorldRemit |
