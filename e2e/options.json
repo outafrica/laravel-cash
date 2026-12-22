@@ -1146,5 +1146,15 @@
    "mx.worldremit",
    "mx.xoom"
   ]
+ },
+ {
+  "country": "NI",
+  "currency": "USD",
+  "services": [
+   "ni.western_union",
+   "ni.remitly",
+   "ni.worldremit",
+   "ni.xoom"
+  ]
  }
 ]

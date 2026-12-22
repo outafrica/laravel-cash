@@ -720,6 +720,17 @@ Rules the maintainer set on 2026-12-22:
 | `np.worldremit` WorldRemit | NPR | `first_name`, `last_name`, `city`, `phone` mobile (required); `email` (optional) | Citizen's Bank, NIC Asia Bank, Samsara | [Cash pickup in Nepal](https://www.worldremit.com/en/nepal/cash-pickup) |
 | `np.xoom` Xoom | NPR | `name`, `address`, `phone` (required) | Prabhu, Ria | [Send money to Nepal](https://www.xoom.com/nepal/send-money) |
 
+## Nicaragua
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `ni.western_union` Western Union | USD | `name` (required) | none named for cash | [Send money to Nicaragua](https://www.westernunion.com/us/en/send-money-to-nicaragua.html) |
+| `ni.remitly` Remitly | USD | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Nicaragua](https://www.remitly.com/us/en/money-transfer/send-money-to-nicaragua) |
+| `ni.worldremit` WorldRemit | USD | `first_name`, `last_name`, `city`, `phone` mobile (required); `email` (optional) | Banpro, Banco Credomatic Nicaragua, Bancentro | [Cash pickup in Nicaragua](https://www.worldremit.com/en/nicaragua/cash-pickup) |
+| `ni.xoom` Xoom | USD | `name`, `address`, `phone` (required) | BAC Credomatic | [Send money to Nicaragua](https://www.xoom.com/nicaragua/send-money) |
+
 ## Niger
 
 **Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
