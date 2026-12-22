@@ -959,5 +959,19 @@
    "gy.remitly",
    "gy.xoom"
   ]
+ },
+ {
+  "country": "PY",
+  "currency": "PYG",
+  "services": [
+   "py.remitly"
+  ]
+ },
+ {
+  "country": "PY",
+  "currency": "USD",
+  "services": [
+   "py.worldremit"
+  ]
  }
 ]

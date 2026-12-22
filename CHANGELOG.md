@@ -66,6 +66,7 @@
 - Nigeria: Western Union, Remitly and Xoom.
 - Oman: Western Union, Remitly and Xoom.
 - Pakistan: Western Union, Remitly, WorldRemit and Xoom.
+- Paraguay: Remitly and WorldRemit.
 - Philippines: Western Union, Remitly and WorldRemit.
 - Qatar: Western Union, Remitly, WorldRemit and Xoom.
 - Republic of the Congo: Western Union, Remitly and WorldRemit.
