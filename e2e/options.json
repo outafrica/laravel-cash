@@ -1664,5 +1664,13 @@
    "ie.remitly",
    "ie.xoom"
   ]
+ },
+ {
+  "country": "KN",
+  "currency": "XCD",
+  "services": [
+   "kn.remitly",
+   "kn.xoom"
+  ]
  }
 ]
