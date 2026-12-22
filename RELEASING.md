@@ -13,11 +13,12 @@ Go needs no account.
 
 ## Each release
 
-1. Set the version in `rust/Cargo.toml`, and run `cargo check` there to update `Cargo.lock`.
-2. Rename "Unreleased" in `CHANGELOG.md` to the version, such as `## 0.1.0`.
-3. Merge to `main`.
-4. In the Actions tab, run **Release** with that version. Approve it twice when asked: once for crates.io, then once for the tags.
-5. Merge nothing into `main` until the release has finished. If `main` changes a workflow file meanwhile, GitHub refuses the tags. Then push `v<version>` and `go/v<version>` to the released commit yourself, and re-run the failed job.
+1. Check the data: `php artisan cash:report` (or `vendor/bin/testbench cash:report` here) lists every entry not checked against its source for over a year. Check those against [docs/data-sources.md](docs/data-sources.md) first.
+2. Set the version in `rust/Cargo.toml`, and run `cargo check` there to update `Cargo.lock`.
+3. Rename "Unreleased" in `CHANGELOG.md` to the version, such as `## 0.1.0`.
+4. Merge to `main`.
+5. In the Actions tab, run **Release** with that version. Approve it twice when asked: once for crates.io, then once for the tags.
+6. Merge nothing into `main` until the release has finished. If `main` changes a workflow file meanwhile, GitHub refuses the tags. Then push `v<version>` and `go/v<version>` to the released commit yourself, and re-run the failed job.
 
 The workflow first runs every test, with each fuzz target for an hour. It then publishes to crates.io, creates the tags that Packagist and Go read and signs them with gitsign, signs the crate and a source archive with Sigstore, and waits until Packagist lists the version.
 

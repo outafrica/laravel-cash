@@ -1,5 +1,26 @@
 # Data sources
 
-Where each entry of the data comes from. Every service is listed in a country only when its provider's own public pages say it pays out cash there, in that currency, and its fields come from those pages or from the provider's public developer documentation. Comparison sites, payment gateways and a provider's signed-in send flow are never used.
+Where each entry of the data comes from. Every service is listed in a country only when its provider's own public pages say it pays out cash there, in that currency, and its fields come from those pages or from the provider's public developer documentation. Comparison sites, payment gateways and a provider's signed-in send flow are never used. Phone numbers, countries and currencies aren't sourced here: they come from [laravel-country-utils](https://github.com/outafrica/laravel-country-utils), which takes phone data from Google's libphonenumber.
 
-No country has data yet.
+Rules the maintainer set on 2026-12-22:
+
+- Where a provider's pages publish no lengths or character rules for a field, the field gets none, and the source's `name` says so.
+- Every option has a required name, as the recipient collects with ID, even where the provider's page doesn't list it. A page that splits the name into first and last gives two fields; otherwise one `full_name`.
+- The recipient's address, city and email are recipient fields where the provider asks for them. Compliance details, such as the reason for sending, are left to each corridor's integration rules.
+- A pickup location the sender chooses in the provider's own flow is never a field. The locations the provider's pages name are listed in `partners`, for information.
+- A page that says the recipient's details are "such as" some fields makes none of them required.
+
+## Kenya
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `ke.western_union` Western Union | KES, the only currency its calculator offers for Kenya | `name` full name (required); `address`, `phone`, `city` "City or state" (optional: "such as address, phone number, city or state") | none named for cash; the page's partners are wallets | [Send money to Kenya](https://www.westernunion.com/us/en/send-money-to-kenya.html): cash "at more than 6,900 agent locations in Kenya" |
+| `ke.remitly` Remitly | KES | `name` "as it appears on their ID" (required); `address`, `phone` (optional: details "may include") | none named for cash | [Send money to Kenya](https://www.remitly.com/us/en/money-transfer/send-money-to-kenya): a pickup location is chosen in Remitly's flow |
+| `ke.worldremit` WorldRemit | "Kenyan Shillings (KES) only" | `first_name`, `last_name` ("first and last name", matching a photo ID), `city`, `phone` mobile (for the SMS with the reference number), all required; `email` "(optional)" | none named ("many cash pickup partners") | [Cash pickup in Kenya](https://www.worldremit.com/en/kenya/cash-pickup) |
+| `ke.xoom` Xoom, by PayPal | KES, from USD, CAD, GBP, EUR and AUD | `name`, `address`, `phone`, all required: "Provide your recipient's name, address, and phone number." | Kenya Commercial Bank, Kenya Post Office Savings Bank | [Send money to Kenya](https://www.xoom.com/kenya/send-money) |
+
+- **WorldRemit** also asks for a sending reason, left out as a compliance detail. Its limits change with the sending country, but its recipient fields don't, so it has no routes.
+- **Xoom** shows Ria's logo on the page, but doesn't say Ria pays its cash in Kenya, so Ria isn't a partner.
+- **Not listed yet:** MoneyGram, Ria, Mukuru and LemFi refused automated reading (HTTP 403); Sendwave's Kenya pages weren't found; Small World's domain no longer serves the provider; Sigue says it no longer operates. Taptap Send and Afriex list only wallets and banks for Kenya, and Intermex only Latin America.

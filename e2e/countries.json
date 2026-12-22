@@ -1,3 +1,30 @@
 [
-    {"countries": [], "why": "With no currency: every country with a service. No country has data yet."}
+ {
+  "countries": [
+   "KE"
+  ],
+  "why": "With no currency: every country with a service."
+ },
+ {
+  "currency": "KES",
+  "countries": [
+   "KE"
+  ]
+ },
+ {
+  "currency": "kes",
+  "countries": [
+   "KE"
+  ],
+  "why": "Any case."
+ },
+ {
+  "currency": "USD",
+  "countries": [],
+  "why": "No service pays out US dollars yet."
+ },
+ {
+  "currency": "ZZZ",
+  "error": true
+ }
 ]

@@ -1,0 +1,183 @@
+[
+ {
+  "country": "KE",
+  "currency": "KES",
+  "services": [
+   "ke.western_union",
+   "ke.remitly",
+   "ke.worldremit",
+   "ke.xoom"
+  ]
+ },
+ {
+  "country": "ke",
+  "currency": "kes",
+  "services": [
+   "ke.western_union",
+   "ke.remitly",
+   "ke.worldremit",
+   "ke.xoom"
+  ],
+  "why": "Codes in any case."
+ },
+ {
+  "country": "KEN",
+  "currency": "KES",
+  "services": [
+   "ke.western_union",
+   "ke.remitly",
+   "ke.worldremit",
+   "ke.xoom"
+  ],
+  "why": "An alpha-3 code."
+ },
+ {
+  "country": "KE",
+  "currency": "KES",
+  "from": "US",
+  "services": [
+   "ke.western_union",
+   "ke.remitly",
+   "ke.worldremit",
+   "ke.xoom"
+  ],
+  "why": "No Kenyan service has route rules, so the sending country changes nothing."
+ },
+ {
+  "country": "KE",
+  "currency": "USD",
+  "services": [],
+  "why": "No service pays out US dollars in Kenya."
+ },
+ {
+  "country": "NG",
+  "currency": "NGN",
+  "services": [],
+  "why": "No data for Nigeria yet."
+ },
+ {
+  "country": "XX",
+  "currency": "KES",
+  "error": true
+ },
+ {
+  "country": "KE",
+  "currency": "ZZZ",
+  "error": true
+ },
+ {
+  "country": "KE",
+  "currency": "KES",
+  "from": "XX",
+  "error": true
+ },
+ {
+  "country": "KE",
+  "currency": "KES",
+  "why": "The whole option, to check its shape.",
+  "options": [
+   {
+    "service": "ke.western_union",
+    "network": "western_union",
+    "service_name": "Western Union",
+    "provider": "Western Union",
+    "country": "KE",
+    "currency": "KES",
+    "fields": [
+     {
+      "name": "name",
+      "kind": "full_name",
+      "required": true,
+      "label": "Receiver's name",
+      "min_length": null,
+      "max_length": null,
+      "mobile": false
+     },
+     {
+      "name": "address",
+      "kind": "address",
+      "required": false,
+      "label": "Address",
+      "min_length": null,
+      "max_length": null,
+      "mobile": false
+     },
+     {
+      "name": "phone",
+      "kind": "phone",
+      "required": false,
+      "label": "Phone number",
+      "min_length": null,
+      "max_length": null,
+      "mobile": false
+     },
+     {
+      "name": "city",
+      "kind": "city",
+      "required": false,
+      "label": "City or state",
+      "min_length": null,
+      "max_length": null,
+      "mobile": false
+     }
+    ],
+    "partners": [],
+    "has_route_rules": false,
+    "source": {
+     "name": "Western Union: send money to Kenya. Cash pickup at more than 6,900 agent locations, USD to KES; the receiver's details are \"such as address, phone number, city or state\", so none of those is required here. The page names no name field: it is required because the receiver collects with ID. No lengths are published.",
+     "url": "https://www.westernunion.com/us/en/send-money-to-kenya.html",
+     "date": "2026-12-22"
+    }
+   },
+   null,
+   null,
+   {
+    "service": "ke.xoom",
+    "network": "xoom",
+    "service_name": "Xoom",
+    "provider": "PayPal",
+    "country": "KE",
+    "currency": "KES",
+    "fields": [
+     {
+      "name": "name",
+      "kind": "full_name",
+      "required": true,
+      "label": "Recipient's name",
+      "min_length": null,
+      "max_length": null,
+      "mobile": false
+     },
+     {
+      "name": "address",
+      "kind": "address",
+      "required": true,
+      "label": "Address",
+      "min_length": null,
+      "max_length": null,
+      "mobile": false
+     },
+     {
+      "name": "phone",
+      "kind": "phone",
+      "required": true,
+      "label": "Phone number",
+      "min_length": null,
+      "max_length": null,
+      "mobile": false
+     }
+    ],
+    "partners": [
+     "Kenya Commercial Bank",
+     "Kenya Post Office Savings Bank"
+    ],
+    "has_route_rules": false,
+    "source": {
+     "name": "Xoom: send money to Kenya. Cash pickup at locations including Kenya Commercial Bank and Kenya Post Office Savings Bank, in KES from USD, CAD, GBP, EUR and AUD; \"Provide your recipient's name, address, and phone number.\" No lengths are published.",
+     "url": "https://www.xoom.com/kenya/send-money",
+     "date": "2026-12-22"
+    }
+   }
+  ]
+ }
+]

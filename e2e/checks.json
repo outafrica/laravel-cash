@@ -1,0 +1,715 @@
+[
+ {
+  "service": "ke.xoom",
+  "field": "name",
+  "value": "Wanjiru Kamau",
+  "valid": true,
+  "complete": true,
+  "can_complete": true,
+  "formatted": "Wanjiru Kamau",
+  "source": {
+   "name": "Xoom: send money to Kenya. Cash pickup at locations including Kenya Commercial Bank and Kenya Post Office Savings Bank, in KES from USD, CAD, GBP, EUR and AUD; \"Provide your recipient's name, address, and phone number.\" No lengths are published.",
+   "url": "https://www.xoom.com/kenya/send-money",
+   "date": "2026-12-22"
+  },
+  "why": "the whole answer, with the source and no sending country",
+  "from": null
+ },
+ {
+  "service": "ke.xoom",
+  "field": "name",
+  "value": "  Wanjiru  Kamau\t",
+  "valid": true,
+  "complete": true,
+  "can_complete": true,
+  "formatted": "Wanjiru Kamau",
+  "why": "no-break spaces and a tab become one space, and the ends lose theirs"
+ },
+ {
+  "service": "ke.xoom",
+  "field": "name",
+  "value": "Wanjiru\nKamau",
+  "valid": true,
+  "complete": true,
+  "can_complete": true,
+  "formatted": "Wanjiru Kamau",
+  "why": "a line break is a space"
+ },
+ {
+  "service": "ke.xoom",
+  "field": "name",
+  "value": "Siobhán O'Brien-Mwangi",
+  "valid": true,
+  "complete": true,
+  "can_complete": true,
+  "formatted": "Siobhán O'Brien-Mwangi"
+ },
+ {
+  "service": "ke.xoom",
+  "field": "name",
+  "value": "Wanjiru’s Kamau, Jr.",
+  "valid": true,
+  "complete": true,
+  "can_complete": true,
+  "formatted": "Wanjiru’s Kamau, Jr.",
+  "why": "curly apostrophe, comma and dot"
+ },
+ {
+  "service": "ke.xoom",
+  "field": "name",
+  "value": "José́",
+  "valid": true,
+  "complete": true,
+  "can_complete": true,
+  "formatted": "José́",
+  "why": "a combining mark"
+ },
+ {
+  "service": "ke.xoom",
+  "field": "name",
+  "value": "محمد علي",
+  "valid": true,
+  "complete": true,
+  "can_complete": true,
+  "formatted": "محمد علي",
+  "why": "Arabic letters"
+ },
+ {
+  "service": "ke.xoom",
+  "field": "name",
+  "value": "王伟",
+  "valid": true,
+  "complete": true,
+  "can_complete": true,
+  "formatted": "王伟"
+ },
+ {
+  "service": "ke.xoom",
+  "field": "name",
+  "value": "Kamau 2",
+  "valid": true,
+  "complete": true,
+  "can_complete": true,
+  "formatted": "Kamau 2",
+  "warnings": [
+   "unusual_name"
+  ],
+  "why": "a digit is allowed, with a warning"
+ },
+ {
+  "service": "ke.xoom",
+  "field": "name",
+  "value": "...",
+  "valid": true,
+  "complete": true,
+  "can_complete": true,
+  "formatted": "...",
+  "warnings": [
+   "unusual_name"
+  ],
+  "why": "no letter at all"
+ },
+ {
+  "service": "ke.xoom",
+  "field": "name",
+  "value": "",
+  "valid": false,
+  "complete": false,
+  "can_complete": true,
+  "formatted": "",
+  "reason": "empty"
+ },
+ {
+  "service": "ke.xoom",
+  "field": "name",
+  "value": "   ",
+  "valid": false,
+  "complete": false,
+  "can_complete": true,
+  "formatted": "",
+  "reason": "empty",
+  "why": "only spaces"
+ },
+ {
+  "service": "ke.xoom",
+  "field": "name",
+  "value": "Wanjiru@Kamau",
+  "valid": false,
+  "complete": false,
+  "can_complete": false,
+  "formatted": "Wanjiru@Kamau",
+  "reason": "bad_characters"
+ },
+ {
+  "service": "ke.xoom",
+  "field": "name",
+  "value": "Wanjiru 😀",
+  "valid": false,
+  "complete": false,
+  "can_complete": false,
+  "formatted": "Wanjiru 😀",
+  "reason": "bad_characters",
+  "why": "an emoji is neither a letter nor a mark"
+ },
+ {
+  "service": "ke.xoom",
+  "field": "name",
+  "value": "Wanjiru\u0007",
+  "valid": false,
+  "complete": false,
+  "can_complete": false,
+  "formatted": "Wanjiru\u0007",
+  "reason": "bad_characters",
+  "why": "a control character"
+ },
+ {
+  "service": "ke.xoom",
+  "field": "name",
+  "value": "Wan​jiru",
+  "valid": false,
+  "complete": false,
+  "can_complete": false,
+  "formatted": "Wan​jiru",
+  "reason": "bad_characters",
+  "why": "a zero-width space is a format character, not White_Space"
+ },
+ {
+  "service": "ke.worldremit",
+  "field": "first_name",
+  "value": "Wanjiru",
+  "valid": true,
+  "complete": true,
+  "can_complete": true,
+  "formatted": "Wanjiru"
+ },
+ {
+  "service": "ke.worldremit",
+  "field": "last_name",
+  "value": "",
+  "valid": false,
+  "complete": false,
+  "can_complete": true,
+  "formatted": "",
+  "reason": "empty"
+ },
+ {
+  "service": "ke.xoom",
+  "field": "address",
+  "value": "Moi Avenue 12, Nairobi",
+  "valid": true,
+  "complete": true,
+  "can_complete": true,
+  "formatted": "Moi Avenue 12, Nairobi"
+ },
+ {
+  "service": "ke.xoom",
+  "field": "address",
+  "value": "P.O. Box 123-00100 #4 @ Kencom",
+  "valid": true,
+  "complete": true,
+  "can_complete": true,
+  "formatted": "P.O. Box 123-00100 #4 @ Kencom",
+  "why": "any character but a control one"
+ },
+ {
+  "service": "ke.xoom",
+  "field": "address",
+  "value": "  Moi   Avenue ",
+  "valid": true,
+  "complete": true,
+  "can_complete": true,
+  "formatted": "Moi Avenue"
+ },
+ {
+  "service": "ke.xoom",
+  "field": "address",
+  "value": "Moi\u0000Avenue",
+  "valid": false,
+  "complete": false,
+  "can_complete": false,
+  "formatted": "Moi\u0000Avenue",
+  "reason": "bad_characters",
+  "why": "a null byte"
+ },
+ {
+  "service": "ke.xoom",
+  "field": "address",
+  "value": "",
+  "valid": false,
+  "complete": false,
+  "can_complete": true,
+  "formatted": "",
+  "reason": "empty"
+ },
+ {
+  "service": "ke.western_union",
+  "field": "address",
+  "value": "",
+  "valid": true,
+  "complete": true,
+  "can_complete": true,
+  "formatted": "",
+  "why": "an optional field left empty"
+ },
+ {
+  "service": "ke.worldremit",
+  "field": "city",
+  "value": "Nairobi",
+  "valid": true,
+  "complete": true,
+  "can_complete": true,
+  "formatted": "Nairobi"
+ },
+ {
+  "service": "ke.worldremit",
+  "field": "city",
+  "value": " ",
+  "valid": false,
+  "complete": false,
+  "can_complete": true,
+  "formatted": "",
+  "reason": "empty"
+ },
+ {
+  "service": "ke.western_union",
+  "field": "city",
+  "value": "",
+  "valid": true,
+  "complete": true,
+  "can_complete": true,
+  "formatted": ""
+ },
+ {
+  "service": "ke.xoom",
+  "field": "phone",
+  "value": "0712 345 678",
+  "valid": true,
+  "complete": true,
+  "can_complete": true,
+  "formatted": "+254712345678"
+ },
+ {
+  "service": "ke.xoom",
+  "field": "phone",
+  "value": "0712-345-678",
+  "valid": true,
+  "complete": true,
+  "can_complete": true,
+  "formatted": "+254712345678"
+ },
+ {
+  "service": "ke.xoom",
+  "field": "phone",
+  "value": "+254 712 345678",
+  "valid": true,
+  "complete": true,
+  "can_complete": true,
+  "formatted": "+254712345678"
+ },
+ {
+  "service": "ke.xoom",
+  "field": "phone",
+  "value": "254712345678",
+  "valid": true,
+  "complete": true,
+  "can_complete": true,
+  "formatted": "+254712345678",
+  "why": "the calling code without +"
+ },
+ {
+  "service": "ke.xoom",
+  "field": "phone",
+  "value": "712345678",
+  "valid": true,
+  "complete": true,
+  "can_complete": true,
+  "formatted": "+254712345678",
+  "why": "without the trunk 0"
+ },
+ {
+  "service": "ke.xoom",
+  "field": "phone",
+  "value": "0110 123456",
+  "valid": true,
+  "complete": true,
+  "can_complete": true,
+  "formatted": "+254110123456"
+ },
+ {
+  "service": "ke.xoom",
+  "field": "phone",
+  "value": "(020) 2222222",
+  "valid": true,
+  "complete": true,
+  "can_complete": true,
+  "formatted": "+254202222222",
+  "why": "a landline is a contact number too"
+ },
+ {
+  "service": "ke.xoom",
+  "field": "phone",
+  "value": "+1 202-555-0123",
+  "valid": true,
+  "complete": true,
+  "can_complete": true,
+  "formatted": "+12025550123",
+  "why": "a number of another country, with +"
+ },
+ {
+  "service": "ke.xoom",
+  "field": "phone",
+  "value": "+44 7911 123456",
+  "valid": true,
+  "complete": true,
+  "can_complete": true,
+  "formatted": "+447911123456"
+ },
+ {
+  "service": "ke.xoom",
+  "field": "phone",
+  "value": "0712",
+  "valid": false,
+  "complete": false,
+  "can_complete": true,
+  "formatted": "0712"
+ },
+ {
+  "service": "ke.xoom",
+  "field": "phone",
+  "value": "+",
+  "valid": false,
+  "complete": false,
+  "can_complete": true,
+  "formatted": "+",
+  "why": "any calling code can follow"
+ },
+ {
+  "service": "ke.xoom",
+  "field": "phone",
+  "value": "+2547",
+  "valid": false,
+  "complete": false,
+  "can_complete": true,
+  "formatted": "+2547"
+ },
+ {
+  "service": "ke.xoom",
+  "field": "phone",
+  "value": "07123456789",
+  "valid": false,
+  "complete": false,
+  "can_complete": true,
+  "formatted": "07123456789",
+  "why": "too long for Kenya, but nothing says how long a number can be until 17 digits"
+ },
+ {
+  "service": "ke.xoom",
+  "field": "phone",
+  "value": "",
+  "valid": false,
+  "complete": false,
+  "can_complete": true,
+  "formatted": "",
+  "reason": "empty"
+ },
+ {
+  "service": "ke.xoom",
+  "field": "phone",
+  "value": "+0",
+  "valid": false,
+  "complete": false,
+  "can_complete": false,
+  "formatted": "+0",
+  "reason": "invalid_number",
+  "why": "no calling code starts with 0"
+ },
+ {
+  "service": "ke.xoom",
+  "field": "phone",
+  "value": "+999 123",
+  "valid": false,
+  "complete": false,
+  "can_complete": false,
+  "formatted": "+999123",
+  "reason": "invalid_number",
+  "why": "no calling code starts 999"
+ },
+ {
+  "service": "ke.xoom",
+  "field": "phone",
+  "value": "0712abc",
+  "valid": false,
+  "complete": false,
+  "can_complete": false,
+  "formatted": "0712abc",
+  "reason": "bad_characters"
+ },
+ {
+  "service": "ke.xoom",
+  "field": "phone",
+  "value": "07+12",
+  "valid": false,
+  "complete": false,
+  "can_complete": false,
+  "formatted": "07+12",
+  "reason": "bad_characters",
+  "why": "+ only first"
+ },
+ {
+  "service": "ke.xoom",
+  "field": "phone",
+  "value": "071234567890123456",
+  "valid": false,
+  "complete": false,
+  "can_complete": false,
+  "formatted": "071234567890123456",
+  "reason": "invalid_number",
+  "why": "18 digits"
+ },
+ {
+  "service": "ke.western_union",
+  "field": "phone",
+  "value": "",
+  "valid": true,
+  "complete": true,
+  "can_complete": true,
+  "formatted": "",
+  "why": "optional"
+ },
+ {
+  "service": "ke.worldremit",
+  "field": "phone",
+  "value": "0712345678",
+  "valid": true,
+  "complete": true,
+  "can_complete": true,
+  "formatted": "+254712345678"
+ },
+ {
+  "service": "ke.worldremit",
+  "field": "phone",
+  "value": "+447911123456",
+  "valid": true,
+  "complete": true,
+  "can_complete": true,
+  "formatted": "+447911123456"
+ },
+ {
+  "service": "ke.worldremit",
+  "field": "phone",
+  "value": "020 2222222",
+  "valid": false,
+  "complete": false,
+  "can_complete": false,
+  "formatted": "0202222222",
+  "reason": "invalid_number",
+  "why": "a landline where WorldRemit texts a mobile"
+ },
+ {
+  "service": "ke.worldremit",
+  "field": "phone",
+  "value": "",
+  "valid": false,
+  "complete": false,
+  "can_complete": true,
+  "formatted": "",
+  "reason": "empty"
+ },
+ {
+  "service": "ke.western_union",
+  "field": "name",
+  "value": "Wanjiru Kamau",
+  "valid": true,
+  "complete": true,
+  "can_complete": true,
+  "formatted": "Wanjiru Kamau",
+  "why": "the sending country given comes back",
+  "from": "US"
+ },
+ {
+  "service": "ke.western_union",
+  "field": "name",
+  "value": "Wanjiru Kamau",
+  "valid": true,
+  "complete": true,
+  "can_complete": true,
+  "formatted": "Wanjiru Kamau",
+  "why": "any case, alpha-3 too; the answer gives alpha-2",
+  "from": "usa",
+  "answer_from": "US"
+ },
+ {
+  "service": "ke.worldremit",
+  "field": "email",
+  "value": "",
+  "valid": true,
+  "complete": true,
+  "can_complete": true,
+  "formatted": ""
+ },
+ {
+  "service": "ke.worldremit",
+  "field": "email",
+  "value": "wanjiru@example.com",
+  "valid": true,
+  "complete": true,
+  "can_complete": true,
+  "formatted": "wanjiru@example.com"
+ },
+ {
+  "service": "ke.worldremit",
+  "field": "email",
+  "value": " wanjiru@exa mple.co.ke ",
+  "valid": true,
+  "complete": true,
+  "can_complete": true,
+  "formatted": "wanjiru@example.co.ke",
+  "why": "every space goes"
+ },
+ {
+  "service": "ke.worldremit",
+  "field": "email",
+  "value": "wanjiru",
+  "valid": false,
+  "complete": false,
+  "can_complete": true,
+  "formatted": "wanjiru"
+ },
+ {
+  "service": "ke.worldremit",
+  "field": "email",
+  "value": "wanjiru@example",
+  "valid": false,
+  "complete": false,
+  "can_complete": true,
+  "formatted": "wanjiru@example"
+ },
+ {
+  "service": "ke.worldremit",
+  "field": "email",
+  "value": "wanjiru@example.c",
+  "valid": false,
+  "complete": false,
+  "can_complete": true,
+  "formatted": "wanjiru@example.c"
+ },
+ {
+  "service": "ke.worldremit",
+  "field": "email",
+  "value": "wanjiru@example.123",
+  "valid": false,
+  "complete": false,
+  "can_complete": true,
+  "formatted": "wanjiru@example.123",
+  "why": "a last part of digits only"
+ },
+ {
+  "service": "ke.worldremit",
+  "field": "email",
+  "value": "wanjiru@@example.com",
+  "valid": false,
+  "complete": false,
+  "can_complete": false,
+  "formatted": "wanjiru@@example.com",
+  "reason": "bad_characters"
+ },
+ {
+  "service": "ke.worldremit",
+  "field": "email",
+  "value": "wánjiru@example.com",
+  "valid": false,
+  "complete": false,
+  "can_complete": false,
+  "formatted": "wánjiru@example.com",
+  "reason": "bad_characters"
+ },
+ {
+  "service": "ke.worldremit",
+  "field": "email",
+  "value": ".wanjiru@example.com",
+  "valid": false,
+  "complete": false,
+  "can_complete": false,
+  "formatted": ".wanjiru@example.com",
+  "reason": "bad_format"
+ },
+ {
+  "service": "ke.worldremit",
+  "field": "email",
+  "value": "wanjiru..k@example.com",
+  "valid": false,
+  "complete": false,
+  "can_complete": false,
+  "formatted": "wanjiru..k@example.com",
+  "reason": "bad_format"
+ },
+ {
+  "service": "ke.worldremit",
+  "field": "email",
+  "value": "@example.com",
+  "valid": false,
+  "complete": false,
+  "can_complete": false,
+  "formatted": "@example.com",
+  "reason": "bad_format"
+ },
+ {
+  "service": "ke.worldremit",
+  "field": "email",
+  "value": "wanjiru@-example.com",
+  "valid": false,
+  "complete": false,
+  "can_complete": false,
+  "formatted": "wanjiru@-example.com",
+  "reason": "bad_format"
+ },
+ {
+  "service": "ke.worldremit",
+  "field": "email",
+  "value": "wanjiru@example-.com",
+  "valid": false,
+  "complete": false,
+  "can_complete": false,
+  "formatted": "wanjiru@example-.com",
+  "reason": "bad_format"
+ },
+ {
+  "service": "ke.worldremit",
+  "field": "email",
+  "value": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa@example.com",
+  "valid": false,
+  "complete": false,
+  "can_complete": false,
+  "formatted": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa@example.com",
+  "reason": "bad_length"
+ },
+ {
+  "service": "ke.nope",
+  "field": "name",
+  "value": "x",
+  "error": true,
+  "why": "an unknown service"
+ },
+ {
+  "service": "ke.xoom",
+  "field": "iban",
+  "value": "x",
+  "error": true,
+  "why": "a field the service hasn't"
+ },
+ {
+  "service": "ke.western_union",
+  "field": "name",
+  "value": "x",
+  "error": true,
+  "why": "an unknown sending country",
+  "from": "XX"
+ },
+ {
+  "service": "ke.worldremit",
+  "field": "name",
+  "value": "x",
+  "error": true,
+  "why": "WorldRemit splits the name"
+ }
+]

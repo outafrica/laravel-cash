@@ -16,7 +16,7 @@ It works offline and never sends what users type anywhere. Every entry comes fro
 
 It never handles amounts, compliance fields such as the sender's identity or the purpose of a payment, the pickup code a provider issues, or agent locations, and it never calls a provider or routes a payment. Compliance fields come with the integration rules of each payout corridor an app enables.
 
-**Status:** in development. Only `countries()` exists so far, and no country has data yet. Options, checks and the data come before the first release; [docs/answers.md](docs/answers.md) is the contract.
+**Status:** in development. Kenya has data; the rest of the world comes before the first release. [docs/answers.md](docs/answers.md) is the contract.
 
 ## What you need
 
@@ -28,22 +28,34 @@ It never handles amounts, compliance fields such as the sender's identity or the
 
 ```php
 use Outafrica\Cash\Facades\Cash;
+use Outafrica\Cash\Rules\Field;
 
-Cash::countries();   // the countries with a cash pickup service, such as ['KE', 'NG']
+Cash::countries('KES');                 // ['KE']
+Cash::options('KE', 'KES', from: 'GB');  // Western Union, Remitly, WorldRemit and Xoom, with their fields
+Cash::check('ke.worldremit', 'phone', '0712 345 678')->formatted;   // '+254712345678'
+
+$request->validate([
+    'first_name' => ['required', 'cash:ke.worldremit,first_name'],
+    'phone' => ['required', new Field('ke.worldremit', 'phone', 'GB')],
+]);
 ```
 
 ```rust
-let countries = laravel_cash::countries();
+let options = laravel_cash::options("KE", "KES", Some("GB"))?;
+let answer = laravel_cash::check("ke.worldremit", "phone", "0712 345 678", None)?;
 ```
 
 ```go
-countries := cash.Countries()
+options, err := cash.Options("KE", "KES", "GB")
+answer, err := cash.Check("ke.worldremit", "phone", "0712 345 678", "")
 ```
+
+A check answers as the user types: `valid`, `complete`, `can_complete`, the value `formatted`, and a `reason` or `warnings`. A name is refused only for characters no name has, as names must match the recipient's ID in any script. A phone number may be a landline or any country's, written with `+`, unless the provider needs a mobile.
 
 ## More
 
 - [docs/answers.md](docs/answers.md): every answer, the same in each language
-- [docs/data-file.md](docs/data-file.md): the data files
+- [docs/data-file.md](docs/data-file.md): the data files, and [docs/data-sources.md](docs/data-sources.md): where each entry comes from
 - [CONTRIBUTING.md](CONTRIBUTING.md), [GOVERNANCE.md](GOVERNANCE.md), [SECURITY.md](SECURITY.md) and the [assurance case](docs/assurance-case.md)
 
 ## License
