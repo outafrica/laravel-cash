@@ -925,5 +925,12 @@
    "ht.remitly",
    "ht.worldremit"
   ]
+ },
+ {
+  "country": "BZ",
+  "currency": "BZD",
+  "services": [
+   "bz.western_union"
+  ]
  }
 ]
