@@ -490,5 +490,15 @@
   "services": [
    "eg.remitly"
   ]
+ },
+ {
+  "country": "MA",
+  "currency": "MAD",
+  "services": [
+   "ma.western_union",
+   "ma.remitly",
+   "ma.worldremit",
+   "ma.xoom"
+  ]
  }
 ]

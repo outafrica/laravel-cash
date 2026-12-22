@@ -258,6 +258,17 @@ Rules the maintainer set on 2026-12-22:
 |---|---|---|---|---|
 | `mr.remitly` Remitly | MRU | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Mauritania](https://www.remitly.com/us/en/money-transfer/send-money-to-mauritania) |
 
+## Morocco
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `ma.western_union` Western Union | MAD | `name`, `address` (required) | none named for cash | [Send money to Morocco](https://www.westernunion.com/us/en/send-money-to-morocco.html) |
+| `ma.remitly` Remitly | MAD | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Morocco](https://www.remitly.com/us/en/money-transfer/send-money-to-morocco) |
+| `ma.worldremit` WorldRemit | MAD | `first_name`, `last_name`, `city`, `phone` mobile (required); `email` (optional) | Al Barid Bank, Cash Plus, Damane Cash | [Cash pickup in Morocco](https://www.worldremit.com/en/morocco/cash-pickup) |
+| `ma.xoom` Xoom | MAD | `name`, `address`, `phone` (required) | WafaCash, Banque Populaire, CashPlus | [Send money to Morocco](https://www.xoom.com/morocco/send-money) |
+
 ## Mozambique
 
 **Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
