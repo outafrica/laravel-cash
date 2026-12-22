@@ -91,6 +91,18 @@ Rules the maintainer set on 2026-12-22:
 
 - **Western Union** isn't listed: its calculator offers BIF, USD and the page doesn't say which is paid out in cash.
 
+## Cambodia
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `kh.western_union` Western Union | USD | `name` (required) | none named for cash | [Send money to Cambodia](https://www.westernunion.com/us/en/send-money-to-cambodia.html) |
+| `kh.remitly` Remitly | KHR | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Cambodia](https://www.remitly.com/us/en/money-transfer/send-money-to-cambodia) |
+| `kh.worldremit` WorldRemit | KHR | `first_name`, `last_name`, `city`, `phone` mobile (required); `email` (optional) | Wing Xpress | [Cash pickup in Cambodia](https://www.worldremit.com/en/cambodia/cash-pickup) |
+
+- **Xoom** isn't listed: its calculator from the US offers KHR, USD and the page doesn't say which is paid out in cash.
+
 ## Cameroon
 
 **Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.

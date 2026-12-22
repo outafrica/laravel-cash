@@ -657,5 +657,20 @@
    "in.remitly",
    "in.xoom"
   ]
+ },
+ {
+  "country": "KH",
+  "currency": "KHR",
+  "services": [
+   "kh.remitly",
+   "kh.worldremit"
+  ]
+ },
+ {
+  "country": "KH",
+  "currency": "USD",
+  "services": [
+   "kh.western_union"
+  ]
  }
 ]

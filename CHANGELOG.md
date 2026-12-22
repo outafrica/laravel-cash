@@ -14,6 +14,7 @@
 - Botswana: Western Union, Remitly and WorldRemit.
 - Burkina Faso: Western Union, Remitly, WorldRemit and Xoom.
 - Burundi: Remitly and Xoom.
+- Cambodia: Western Union, Remitly and WorldRemit.
 - Cameroon: Western Union, Remitly, WorldRemit and Xoom.
 - Central African Republic: Western Union.
 - Chad: Western Union and Xoom.
