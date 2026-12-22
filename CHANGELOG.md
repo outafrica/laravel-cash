@@ -116,6 +116,7 @@
 - Moldova: Remitly.
 - Mongolia: Remitly and Xoom.
 - Montenegro: Western Union, Remitly and Xoom.
+- Montserrat: Western Union.
 - Morocco: Western Union, Remitly, WorldRemit and Xoom.
 - Mozambique: Western Union and Remitly.
 - Myanmar: Western Union and Remitly.

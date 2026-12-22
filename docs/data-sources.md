@@ -1097,6 +1097,14 @@ Rules the maintainer set on 2026-12-22:
 | `me.remitly` Remitly | EUR | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Montenegro](https://www.remitly.com/us/en/money-transfer/send-money-to-montenegro) |
 | `me.xoom` Xoom | EUR | `name`, `address`, `phone` (required) | Capital Transfer | [Send money to Montenegro](https://www.xoom.com/montenegro/send-money) |
 
+## Montserrat
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `ms.western_union` Western Union | XCD | `name` (required) | none named for cash | [Send money to Montserrat](https://www.westernunion.com/us/en/send-money-to-montserrat.html) |
+
 ## Morocco
 
 **Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.

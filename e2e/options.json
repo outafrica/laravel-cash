@@ -1745,5 +1745,12 @@
   "services": [
    "mq.xoom"
   ]
+ },
+ {
+  "country": "MS",
+  "currency": "XCD",
+  "services": [
+   "ms.western_union"
+  ]
  }
 ]
