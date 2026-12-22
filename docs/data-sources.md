@@ -328,6 +328,18 @@ Rules the maintainer set on 2026-12-22:
 
 - **Xoom** isn't listed: its calculator from the US offers HTG, USD and the page doesn't say which is paid out in cash.
 
+## Honduras
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `hn.western_union` Western Union | HNL | `name` (required) | none named for cash | [Send money to Honduras](https://www.westernunion.com/us/en/send-money-to-honduras.html) |
+| `hn.remitly` Remitly | HNL | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Honduras](https://www.remitly.com/us/en/money-transfer/send-money-to-honduras) |
+| `hn.worldremit` WorldRemit | HNL | `first_name`, `last_name`, `phone` mobile (required); `email` (optional) | Elektra-B Azteca, Banco Ficohsa, Banco Atlántida, Davivienda Honduras | [Cash pickup in Honduras](https://www.worldremit.com/en/honduras/cash-pickup) |
+
+- **Xoom** isn't listed: its calculator from the US offers HNL, USD and the page doesn't say which is paid out in cash.
+
 ## India
 
 **Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.

@@ -932,5 +932,14 @@
   "services": [
    "bz.western_union"
   ]
+ },
+ {
+  "country": "HN",
+  "currency": "HNL",
+  "services": [
+   "hn.western_union",
+   "hn.remitly",
+   "hn.worldremit"
+  ]
  }
 ]

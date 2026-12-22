@@ -89,6 +89,7 @@ The services each country lists, read on the providers' own pages; [docs/data-so
 | Guinea | Western Union, Remitly, WorldRemit, Xoom |
 | Guinea-Bissau | Western Union, Remitly, Xoom |
 | Haiti | Western Union, Remitly, WorldRemit |
+| Honduras | Western Union, Remitly, WorldRemit |
 | India | Western Union, Remitly, Xoom |
 | Indonesia | Western Union, Remitly, WorldRemit, Xoom |
 | Iraq | Western Union |
