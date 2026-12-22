@@ -101,6 +101,7 @@
 - Myanmar: Western Union and Remitly.
 - Namibia: Western Union.
 - Nepal: Western Union, Remitly, WorldRemit and Xoom.
+- Netherlands: Western Union, Remitly and Xoom.
 - Nicaragua: Western Union, Remitly, WorldRemit and Xoom.
 - Niger: Western Union, Remitly and Xoom.
 - Nigeria: Western Union, Remitly and Xoom.

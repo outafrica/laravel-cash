@@ -153,6 +153,7 @@ The services each country lists, read on the providers' own pages; [docs/data-so
 | Myanmar | Western Union, Remitly |
 | Namibia | Western Union |
 | Nepal | Western Union, Remitly, WorldRemit, Xoom |
+| Netherlands | Western Union, Remitly, Xoom |
 | Nicaragua | Western Union, Remitly, WorldRemit, Xoom |
 | Niger | Western Union, Remitly, Xoom |
 | Nigeria | Western Union, Remitly, Xoom |

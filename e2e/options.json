@@ -1539,5 +1539,14 @@
    "lu.remitly",
    "lu.xoom"
   ]
+ },
+ {
+  "country": "NL",
+  "currency": "EUR",
+  "services": [
+   "nl.western_union",
+   "nl.remitly",
+   "nl.xoom"
+  ]
  }
 ]
