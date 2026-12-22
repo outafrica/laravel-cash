@@ -119,6 +119,7 @@ The services each country lists, read on the providers' own pages; [docs/data-so
 | South Africa | Western Union, Remitly, WorldRemit |
 | Sri Lanka | Western Union, Remitly, WorldRemit |
 | Sudan | Western Union |
+| Tajikistan | Western Union |
 | Tanzania | Western Union, Remitly, WorldRemit, Xoom |
 | Thailand | Western Union, Remitly, Xoom |
 | Timor-Leste | Remitly |

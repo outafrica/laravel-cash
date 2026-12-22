@@ -846,5 +846,12 @@
   "services": [
    "kg.western_union"
   ]
+ },
+ {
+  "country": "TJ",
+  "currency": "USD",
+  "services": [
+   "tj.western_union"
+  ]
  }
 ]
