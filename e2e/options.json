@@ -1284,5 +1284,19 @@
    "ec.worldremit",
    "ec.xoom"
   ]
+ },
+ {
+  "country": "SR",
+  "currency": "EUR",
+  "services": [
+   "sr.remitly"
+  ]
+ },
+ {
+  "country": "SR",
+  "currency": "USD",
+  "services": [
+   "sr.western_union"
+  ]
  }
 ]

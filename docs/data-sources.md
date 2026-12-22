@@ -1053,6 +1053,15 @@ Rules the maintainer set on 2026-12-22:
 |---|---|---|---|---|
 | `sd.western_union` Western Union | SDG | `name` (required) | none named for cash | [Send money to Sudan](https://www.westernunion.com/us/en/send-money-to-sudan.html) |
 
+## Suriname
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `sr.western_union` Western Union | USD | `name` (required) | none named for cash | [Send money to Suriname](https://www.westernunion.com/us/en/send-money-to-suriname.html) |
+| `sr.remitly` Remitly | EUR | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Suriname](https://www.remitly.com/us/en/money-transfer/send-money-to-suriname) |
+
 ## Taiwan
 
 **Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
