@@ -40,6 +40,7 @@
 - Kenya: Western Union, Remitly, WorldRemit and Xoom.
 - Kyrgyzstan: Western Union and Remitly.
 - Laos: Western Union, Remitly and Xoom.
+- Lebanon: Western Union, Remitly and WorldRemit.
 - Lesotho: Western Union and Remitly.
 - Liberia: Western Union, Remitly and Xoom.
 - Madagascar: Western Union, Remitly and Xoom.

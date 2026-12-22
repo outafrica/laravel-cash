@@ -361,6 +361,16 @@ Rules the maintainer set on 2026-12-22:
 | `la.remitly` Remitly | LAK | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Laos](https://www.remitly.com/us/en/money-transfer/send-money-to-laos) |
 | `la.xoom` Xoom | USD | `name`, `address`, `phone` (required) | Saigon Thuong Tin Bank Lao Co., Ltd. | [Send money to Laos](https://www.xoom.com/laos/send-money) |
 
+## Lebanon
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `lb.western_union` Western Union | USD | `name` (required) | none named for cash | [Send money to Lebanon](https://www.westernunion.com/us/en/send-money-to-lebanon.html) |
+| `lb.remitly` Remitly | USD | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Lebanon](https://www.remitly.com/us/en/money-transfer/send-money-to-lebanon) |
+| `lb.worldremit` WorldRemit | USD | `first_name`, `last_name`, `phone` mobile (required); `email` (optional) | Cash Plus | [Cash pickup in Lebanon](https://www.worldremit.com/en/lebanon/cash-pickup) |
+
 ## Lesotho
 
 **Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.

@@ -92,6 +92,7 @@ The services each country lists, read on the providers' own pages; [docs/data-so
 | Kenya | Western Union, Remitly, WorldRemit, Xoom |
 | Kyrgyzstan | Western Union, Remitly |
 | Laos | Western Union, Remitly, Xoom |
+| Lebanon | Western Union, Remitly, WorldRemit |
 | Lesotho | Western Union, Remitly |
 | Liberia | Western Union, Remitly, Xoom |
 | Madagascar | Western Union, Remitly, Xoom |

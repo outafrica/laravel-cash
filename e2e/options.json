@@ -860,5 +860,14 @@
   "services": [
    "am.remitly"
   ]
+ },
+ {
+  "country": "LB",
+  "currency": "USD",
+  "services": [
+   "lb.western_union",
+   "lb.remitly",
+   "lb.worldremit"
+  ]
  }
 ]
