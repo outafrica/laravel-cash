@@ -135,6 +135,14 @@ Rules the maintainer set on 2026-12-22:
 | `bw.remitly` Remitly | BWP | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Botswana](https://www.remitly.com/us/en/money-transfer/send-money-to-botswana) |
 | `bw.worldremit` WorldRemit | BWP | `first_name`, `last_name`, `city`, `phone` mobile (required); `email` (optional) | UAE Exchange | [Cash pickup in Botswana](https://www.worldremit.com/en/botswana/cash-pickup) |
 
+## Brazil
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `br.western_union` Western Union | BRL | `name` (required) | none named for cash | [Send money to Brazil](https://www.westernunion.com/us/en/send-money-to-brazil.html) |
+
 ## Brunei
 
 **Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.

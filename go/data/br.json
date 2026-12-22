@@ -1,0 +1,28 @@
+{
+    "country": "BR",
+    "services": [
+        {
+            "service": "br.western_union",
+            "network": "western_union",
+            "name": "Western Union",
+            "provider": "Western Union",
+            "currencies": [
+                "BRL"
+            ],
+            "partners": [],
+            "fields": [
+                {
+                    "name": "name",
+                    "kind": "full_name",
+                    "required": true,
+                    "label": "Receiver's name"
+                }
+            ],
+            "source": {
+                "name": "Western Union: send money to Brazil. Cash pickup at a Western Union agent location; the calculator pays out BRL. The page names no receiver details for cash pickup: the name is required because the receiver collects with ID. No lengths are published.",
+                "url": "https://www.westernunion.com/us/en/send-money-to-brazil.html",
+                "date": "2026-12-22"
+            }
+        }
+    ]
+}

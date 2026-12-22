@@ -1166,5 +1166,12 @@
    "ar.worldremit",
    "ar.xoom"
   ]
+ },
+ {
+  "country": "BR",
+  "currency": "BRL",
+  "services": [
+   "br.western_union"
+  ]
  }
 ]
