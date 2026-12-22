@@ -222,6 +222,17 @@ Rules the maintainer set on 2026-12-22:
 |---|---|---|---|---|
 | `cn.western_union` Western Union | CNY | `name` (required) | none named for cash | [Send money to China](https://www.westernunion.com/us/en/send-money-to-china.html) |
 
+## Colombia
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `co.western_union` Western Union | COP | `name` (required) | none named for cash | [Send money to Colombia](https://www.westernunion.com/us/en/send-money-to-colombia.html) |
+| `co.remitly` Remitly | COP | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Colombia](https://www.remitly.com/us/en/money-transfer/send-money-to-colombia) |
+| `co.worldremit` WorldRemit | COP | `first_name`, `last_name`, `city`, `phone` mobile (required); `email` (optional) | Davivienda, Bancolombia, Banco W, Super Giros, Banco BBVA Colombia | [Cash pickup in Colombia](https://www.worldremit.com/en/colombia/cash-pickup) |
+| `co.xoom` Xoom | COP | `name`, `address`, `phone` (required) | Éxito, Bancolombia | [Send money to Colombia](https://www.xoom.com/colombia/send-money) |
+
 ## Comoros
 
 **Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.

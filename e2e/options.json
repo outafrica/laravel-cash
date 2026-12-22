@@ -1173,5 +1173,15 @@
   "services": [
    "br.western_union"
   ]
+ },
+ {
+  "country": "CO",
+  "currency": "COP",
+  "services": [
+   "co.western_union",
+   "co.remitly",
+   "co.worldremit",
+   "co.xoom"
+  ]
  }
 ]
