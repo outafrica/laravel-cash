@@ -34,6 +34,7 @@
 - India: Western Union, Remitly and Xoom.
 - Indonesia: Western Union, Remitly, WorldRemit and Xoom.
 - Kenya: Western Union, Remitly, WorldRemit and Xoom.
+- Laos: Western Union, Remitly and Xoom.
 - Lesotho: Western Union and Remitly.
 - Liberia: Western Union, Remitly and Xoom.
 - Madagascar: Western Union, Remitly and Xoom.

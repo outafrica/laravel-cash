@@ -682,5 +682,20 @@
    "id.worldremit",
    "id.xoom"
   ]
+ },
+ {
+  "country": "LA",
+  "currency": "LAK",
+  "services": [
+   "la.western_union",
+   "la.remitly"
+  ]
+ },
+ {
+  "country": "LA",
+  "currency": "USD",
+  "services": [
+   "la.xoom"
+  ]
  }
 ]
