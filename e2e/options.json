@@ -770,5 +770,12 @@
    "bn.western_union",
    "bn.remitly"
   ]
+ },
+ {
+  "country": "IQ",
+  "currency": "IQD",
+  "services": [
+   "iq.western_union"
+  ]
  }
 ]

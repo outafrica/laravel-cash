@@ -297,6 +297,14 @@ Rules the maintainer set on 2026-12-22:
 | `id.worldremit` WorldRemit | IDR | `first_name`, `last_name`, `city`, `phone` mobile (required); `email` (optional) | PT POS, Pegadaian, Alfamart, Bank Negara Indonesia (BNI) | [Cash pickup in Indonesia](https://www.worldremit.com/en/indonesia/cash-pickup) |
 | `id.xoom` Xoom | IDR | `name`, `address`, `phone` (required) | PT Bank | [Send money to Indonesia](https://www.xoom.com/indonesia/send-money) |
 
+## Iraq
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `iq.western_union` Western Union | IQD | `name` (required) | none named for cash | [Send money to Iraq](https://www.westernunion.com/us/en/send-money-to-iraq.html) |
+
 ## Kenya
 
 **Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them.
