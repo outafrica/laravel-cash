@@ -982,5 +982,12 @@
    "fj.remitly",
    "fj.xoom"
   ]
+ },
+ {
+  "country": "SB",
+  "currency": "SBD",
+  "services": [
+   "sb.western_union"
+  ]
  }
 ]
