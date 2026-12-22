@@ -338,6 +338,17 @@ Rules the maintainer set on 2026-12-22:
 |---|---|---|---|---|
 | `na.western_union` Western Union | NAD | `name` (required) | none named for cash | [Send money to Namibia](https://www.westernunion.com/us/en/send-money-to-namibia.html) |
 
+## Nepal
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `np.western_union` Western Union | NPR | `name`, `phone` (required) | none named for cash | [Send money to Nepal](https://www.westernunion.com/us/en/send-money-to-nepal.html) |
+| `np.remitly` Remitly | NPR | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Nepal](https://www.remitly.com/us/en/money-transfer/send-money-to-nepal) |
+| `np.worldremit` WorldRemit | NPR | `first_name`, `last_name`, `city`, `phone` mobile (required); `email` (optional) | Citizen's Bank, NIC Asia Bank, Samsara | [Cash pickup in Nepal](https://www.worldremit.com/en/nepal/cash-pickup) |
+| `np.xoom` Xoom | NPR | `name`, `address`, `phone` (required) | Prabhu, Ria | [Send money to Nepal](https://www.xoom.com/nepal/send-money) |
+
 ## Niger
 
 **Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.

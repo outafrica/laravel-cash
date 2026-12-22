@@ -615,5 +615,15 @@
    "lk.remitly",
    "lk.worldremit"
   ]
+ },
+ {
+  "country": "NP",
+  "currency": "NPR",
+  "services": [
+   "np.western_union",
+   "np.remitly",
+   "np.worldremit",
+   "np.xoom"
+  ]
  }
 ]

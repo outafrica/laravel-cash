@@ -1,0 +1,159 @@
+{
+    "country": "NP",
+    "services": [
+        {
+            "service": "np.western_union",
+            "network": "western_union",
+            "name": "Western Union",
+            "provider": "Western Union",
+            "currencies": [
+                "NPR"
+            ],
+            "partners": [],
+            "fields": [
+                {
+                    "name": "name",
+                    "kind": "full_name",
+                    "required": true,
+                    "label": "Receiver's name"
+                },
+                {
+                    "name": "phone",
+                    "kind": "phone",
+                    "required": true,
+                    "label": "Phone number"
+                }
+            ],
+            "source": {
+                "name": "Western Union: send money to Nepal. Cash pickup at a Western Union agent location; cash at more than 12,000 agent locations; the calculator pays out NPR; for cash pick up you \"enter the receiver's name and contact number\". The name is required because the receiver collects with ID. No lengths are published.",
+                "url": "https://www.westernunion.com/us/en/send-money-to-nepal.html",
+                "date": "2026-12-22"
+            }
+        },
+        {
+            "service": "np.remitly",
+            "network": "remitly",
+            "name": "Remitly",
+            "provider": "Remitly",
+            "currencies": [
+                "NPR"
+            ],
+            "partners": [],
+            "fields": [
+                {
+                    "name": "name",
+                    "kind": "full_name",
+                    "required": true,
+                    "label": "Full name as it appears on their ID"
+                },
+                {
+                    "name": "address",
+                    "kind": "address",
+                    "required": false,
+                    "label": "Address"
+                },
+                {
+                    "name": "phone",
+                    "kind": "phone",
+                    "required": false,
+                    "label": "Phone number"
+                }
+            ],
+            "source": {
+                "name": "Remitly: send money to Nepal. Cash pickup is one of its delivery methods from the United States, received in NPR; the required details \"may include\" the full name as on the recipient's ID, their address and contact details such as a phone number. The pickup location is chosen in Remitly's own flow. No lengths are published.",
+                "url": "https://www.remitly.com/us/en/money-transfer/send-money-to-nepal",
+                "date": "2026-12-22"
+            }
+        },
+        {
+            "service": "np.worldremit",
+            "network": "worldremit",
+            "name": "WorldRemit",
+            "provider": "WorldRemit",
+            "currencies": [
+                "NPR"
+            ],
+            "partners": [
+                "Citizen's Bank",
+                "NIC Asia Bank",
+                "Samsara"
+            ],
+            "fields": [
+                {
+                    "name": "first_name",
+                    "kind": "first_name",
+                    "required": true,
+                    "label": "First name"
+                },
+                {
+                    "name": "last_name",
+                    "kind": "last_name",
+                    "required": true,
+                    "label": "Last name"
+                },
+                {
+                    "name": "city",
+                    "kind": "city",
+                    "required": true,
+                    "label": "City"
+                },
+                {
+                    "name": "phone",
+                    "kind": "phone",
+                    "required": true,
+                    "label": "Mobile number",
+                    "mobile": true
+                },
+                {
+                    "name": "email",
+                    "kind": "email",
+                    "required": false,
+                    "label": "Email"
+                }
+            ],
+            "source": {
+                "name": "WorldRemit: cash pickup in Nepal, \"Nepalese Rupee (NPR) only\". The receiver's first and last name, matching their photo ID; their city; a mobile number for the SMS with the reference number; email optional. The sending reason it also asks is left out, as a compliance detail. No lengths are published.",
+                "url": "https://www.worldremit.com/en/nepal/cash-pickup",
+                "date": "2026-12-22"
+            }
+        },
+        {
+            "service": "np.xoom",
+            "network": "xoom",
+            "name": "Xoom",
+            "provider": "PayPal",
+            "currencies": [
+                "NPR"
+            ],
+            "partners": [
+                "Prabhu",
+                "Ria"
+            ],
+            "fields": [
+                {
+                    "name": "name",
+                    "kind": "full_name",
+                    "required": true,
+                    "label": "Recipient's name"
+                },
+                {
+                    "name": "address",
+                    "kind": "address",
+                    "required": true,
+                    "label": "Address"
+                },
+                {
+                    "name": "phone",
+                    "kind": "phone",
+                    "required": true,
+                    "label": "Phone number"
+                }
+            ],
+            "source": {
+                "name": "Xoom: send money to Nepal. Cash pickup, USD to NPR, the only currency its calculator offers from the US; the recipient's name, address and phone number are asked for. No lengths are published.",
+                "url": "https://www.xoom.com/nepal/send-money",
+                "date": "2026-12-22"
+            }
+        }
+    ]
+}
