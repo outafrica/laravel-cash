@@ -878,5 +878,12 @@
    "bh.remitly",
    "bh.xoom"
   ]
+ },
+ {
+  "country": "IL",
+  "currency": "ILS",
+  "services": [
+   "il.remitly"
+  ]
  }
 ]

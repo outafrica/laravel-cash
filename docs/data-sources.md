@@ -325,6 +325,17 @@ Rules the maintainer set on 2026-12-22:
 |---|---|---|---|---|
 | `iq.western_union` Western Union | IQD | `name` (required) | none named for cash | [Send money to Iraq](https://www.westernunion.com/us/en/send-money-to-iraq.html) |
 
+## Israel
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `il.remitly` Remitly | ILS | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Israel](https://www.remitly.com/us/en/money-transfer/send-money-to-israel) |
+
+- **Western Union** isn't listed: its calculator offers ILS, USD and the page doesn't say which is paid out in cash.
+- **Xoom** isn't listed: its calculator from the US offers ILS, EUR, USD and the page doesn't say which is paid out in cash.
+
 ## Jordan
 
 **Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
