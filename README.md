@@ -89,6 +89,7 @@ The services each country lists, read on the providers' own pages; [docs/data-so
 | Iraq | Western Union |
 | Jordan | Western Union, Remitly |
 | Kenya | Western Union, Remitly, WorldRemit, Xoom |
+| Kyrgyzstan | Western Union, Remitly |
 | Laos | Western Union, Remitly, Xoom |
 | Lesotho | Western Union, Remitly |
 | Liberia | Western Union, Remitly, Xoom |

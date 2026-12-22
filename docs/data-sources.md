@@ -330,6 +330,17 @@ Rules the maintainer set on 2026-12-22:
 - **WorldRemit** also asks for a sending reason, left out as a compliance detail. Its limits change with the sending country, but its recipient fields don't, so it has no routes.
 - **Xoom** shows Ria's logo on the page, but doesn't say Ria pays its cash in Kenya, so Ria isn't a partner.
 - **Not listed yet:** MoneyGram, Ria, Mukuru and LemFi refused automated reading (HTTP 403); Sendwave's Kenya pages weren't found; Small World's domain no longer serves the provider; Sigue says it no longer operates. Taptap Send and Afriex list only wallets and banks for Kenya, and Intermex only Latin America.
+## Kyrgyzstan
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `kg.western_union` Western Union | USD | `name` (required) | none named for cash | [Send money to Kyrgyzstan](https://www.westernunion.com/us/en/send-money-to-kyrghyz-republic.html) |
+| `kg.remitly` Remitly | EUR | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Kyrgyzstan](https://www.remitly.com/us/en/money-transfer/send-money-to-kyrgyzstan) |
+
+- **Xoom** isn't listed: its calculator from the US offers EUR, USD and the page doesn't say which is paid out in cash.
+
 ## Laos
 
 **Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.

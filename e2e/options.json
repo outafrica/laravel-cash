@@ -832,5 +832,19 @@
   "services": [
    "ye.western_union"
   ]
+ },
+ {
+  "country": "KG",
+  "currency": "EUR",
+  "services": [
+   "kg.remitly"
+  ]
+ },
+ {
+  "country": "KG",
+  "currency": "USD",
+  "services": [
+   "kg.western_union"
+  ]
  }
 ]
