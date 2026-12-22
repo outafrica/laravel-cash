@@ -134,6 +134,7 @@
 - Romania: Remitly.
 - Rwanda: Remitly, WorldRemit and Xoom.
 - Saint Kitts and Nevis: Remitly and Xoom.
+- Saint Lucia: Western Union.
 - Samoa: Western Union and Remitly.
 - Saudi Arabia: Western Union.
 - Senegal: Western Union, Remitly, WorldRemit and Xoom.

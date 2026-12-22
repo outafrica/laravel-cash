@@ -1289,6 +1289,14 @@ Rules the maintainer set on 2026-12-22:
 | `kn.remitly` Remitly | XCD | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Saint Kitts and Nevis](https://www.remitly.com/us/en/money-transfer/send-money-to-saint-kitts-and-nevis) |
 | `kn.xoom` Xoom | XCD | `name`, `address`, `phone` (required) | Easy Money Transfer Limited | [Send money to Saint Kitts and Nevis](https://www.xoom.com/saint-kitts-and-nevis/send-money) |
 
+## Saint Lucia
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `lc.western_union` Western Union | XCD | `name` (required) | none named for cash | [Send money to Saint Lucia](https://www.westernunion.com/us/en/send-money-to-saint-lucia.html) |
+
 ## Samoa
 
 **Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.

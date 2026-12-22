@@ -1679,5 +1679,12 @@
   "services": [
    "ky.western_union"
   ]
+ },
+ {
+  "country": "LC",
+  "currency": "XCD",
+  "services": [
+   "lc.western_union"
+  ]
  }
 ]
