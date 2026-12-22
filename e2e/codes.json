@@ -1,0 +1,32 @@
+{
+    "option": [
+        "service",
+        "network",
+        "service_name",
+        "provider",
+        "country",
+        "currency",
+        "fields",
+        "partners",
+        "has_route_rules",
+        "source"
+    ],
+    "field": ["name", "kind", "required", "label", "min_length", "max_length"],
+    "answer": [
+        "service",
+        "field",
+        "from",
+        "valid",
+        "complete",
+        "can_complete",
+        "formatted",
+        "source",
+        "reason",
+        "warnings"
+    ],
+    "source": ["name", "url", "date"],
+    "stale": ["service", "from", "date"],
+    "kinds": ["full_name", "first_name", "middle_name", "last_name", "phone"],
+    "reasons": ["empty", "bad_characters", "bad_length", "invalid_number"],
+    "warnings": ["unusual_name"]
+}
