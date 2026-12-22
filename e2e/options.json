@@ -1811,5 +1811,12 @@
   "services": [
    "tc.western_union"
   ]
+ },
+ {
+  "country": "TM",
+  "currency": "USD",
+  "services": [
+   "tm.western_union"
+  ]
  }
 ]
