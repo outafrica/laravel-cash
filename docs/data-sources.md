@@ -1352,6 +1352,16 @@ Rules the maintainer set on 2026-12-22:
 | `pt.remitly` Remitly | EUR | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Portugal](https://www.remitly.com/us/en/money-transfer/send-money-to-portugal) |
 | `pt.xoom` Xoom | EUR | `name`, `address`, `phone` (required) | Ria | [Send money to Portugal](https://www.xoom.com/portugal/send-money) |
 
+## Puerto Rico
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `pr.western_union` Western Union | USD | `name` (required) | none named for cash | [Send money to Puerto Rico](https://www.westernunion.com/us/en/send-money-to-puerto-rico.html) |
+| `pr.remitly` Remitly | USD | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Puerto Rico](https://www.remitly.com/us/en/money-transfer/send-money-to-puerto-rico) |
+| `pr.xoom` Xoom | USD | `name`, `address`, `phone` (required) | Ria | [Send money to Puerto Rico](https://www.xoom.com/puerto-rico/send-money) |
+
 ## Qatar
 
 **Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.

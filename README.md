@@ -194,6 +194,7 @@ The services each country lists, read on the providers' own pages; [docs/data-so
 | Philippines | Western Union, Remitly, WorldRemit |
 | Poland | Western Union, Remitly, Xoom |
 | Portugal | Western Union, Remitly, Xoom |
+| Puerto Rico | Western Union, Remitly, Xoom |
 | Qatar | Western Union, Remitly, WorldRemit, Xoom |
 | Republic of the Congo | Western Union, Remitly, WorldRemit |
 | Romania | Remitly |

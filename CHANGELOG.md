@@ -142,6 +142,7 @@
 - Philippines: Western Union, Remitly and WorldRemit.
 - Poland: Western Union, Remitly and Xoom.
 - Portugal: Western Union, Remitly and Xoom.
+- Puerto Rico: Western Union, Remitly and Xoom.
 - Qatar: Western Union, Remitly, WorldRemit and Xoom.
 - Republic of the Congo: Western Union, Remitly and WorldRemit.
 - Romania: Remitly.

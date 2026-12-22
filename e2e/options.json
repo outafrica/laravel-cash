@@ -1781,5 +1781,14 @@
    "nz.western_union",
    "nz.xoom"
   ]
+ },
+ {
+  "country": "PR",
+  "currency": "USD",
+  "services": [
+   "pr.western_union",
+   "pr.remitly",
+   "pr.xoom"
+  ]
  }
 ]
