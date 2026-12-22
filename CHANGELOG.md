@@ -58,6 +58,7 @@
 - France: Western Union, Remitly and Xoom.
 - Gabon: Western Union, Remitly and Xoom.
 - Gambia: Western Union, Remitly, WorldRemit and Xoom.
+- Germany: Western Union, Remitly and Xoom.
 - Ghana: Western Union, Remitly, WorldRemit and Xoom.
 - Greece: Western Union, Remitly and Xoom.
 - Guatemala: Western Union, Remitly and WorldRemit.

@@ -1521,5 +1521,14 @@
    "fr.remitly",
    "fr.xoom"
   ]
+ },
+ {
+  "country": "DE",
+  "currency": "EUR",
+  "services": [
+   "de.western_union",
+   "de.remitly",
+   "de.xoom"
+  ]
  }
 ]

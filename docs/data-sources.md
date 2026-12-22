@@ -527,6 +527,16 @@ Rules the maintainer set on 2026-12-22:
 | `gm.worldremit` WorldRemit | GMD | `first_name`, `last_name`, `city`, `phone` mobile (required); `email` (optional) | MJ Financial Services, Easy Financial Services, Guaranty Trust Bank (GTBank), TC Bureau de Change, First International Bank, OG Financial Services | [Cash pickup in Gambia](https://www.worldremit.com/en/gambia/cash-pickup) |
 | `gm.xoom` Xoom | GMD | `name`, `address`, `phone` (required) | Zenith Bank, AGIB Bank, Skye Bank | [Send money to Gambia](https://www.xoom.com/gambia/send-money) |
 
+## Germany
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `de.western_union` Western Union | EUR | `name` (required) | none named for cash | [Send money to Germany](https://www.westernunion.com/us/en/send-money-to-germany.html) |
+| `de.remitly` Remitly | EUR | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Germany](https://www.remitly.com/us/en/money-transfer/send-money-to-germany) |
+| `de.xoom` Xoom | EUR | `name`, `address`, `phone` (required) | Ria | [Send money to Germany](https://www.xoom.com/germany/send-money) |
+
 ## Ghana
 
 **Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
