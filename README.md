@@ -87,6 +87,7 @@ The services each country lists, read on the providers' own pages; [docs/data-so
 | India | Western Union, Remitly, Xoom |
 | Indonesia | Western Union, Remitly, WorldRemit, Xoom |
 | Iraq | Western Union |
+| Jordan | Western Union, Remitly |
 | Kenya | Western Union, Remitly, WorldRemit, Xoom |
 | Laos | Western Union, Remitly, Xoom |
 | Lesotho | Western Union, Remitly |

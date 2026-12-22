@@ -305,6 +305,17 @@ Rules the maintainer set on 2026-12-22:
 |---|---|---|---|---|
 | `iq.western_union` Western Union | IQD | `name` (required) | none named for cash | [Send money to Iraq](https://www.westernunion.com/us/en/send-money-to-iraq.html) |
 
+## Jordan
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `jo.western_union` Western Union | JOD | `name` (required) | none named for cash | [Send money to Jordan](https://www.westernunion.com/us/en/send-money-to-jordan.html) |
+| `jo.remitly` Remitly | JOD | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Jordan](https://www.remitly.com/us/en/money-transfer/send-money-to-jordan) |
+
+- **Xoom** isn't listed: its calculator from the US offers JOD, USD and the page doesn't say which is paid out in cash.
+
 ## Kenya
 
 **Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them.

@@ -777,5 +777,13 @@
   "services": [
    "iq.western_union"
   ]
+ },
+ {
+  "country": "JO",
+  "currency": "JOD",
+  "services": [
+   "jo.western_union",
+   "jo.remitly"
+  ]
  }
 ]
