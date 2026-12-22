@@ -711,5 +711,114 @@
   "value": "x",
   "error": true,
   "why": "WorldRemit splits the name"
+ },
+ {
+  "service": "gh.worldremit",
+  "field": "phone",
+  "value": "024 412 3456",
+  "valid": true,
+  "complete": true,
+  "can_complete": true,
+  "formatted": "+233244123456",
+  "why": "a Ghana mobile, written the local way"
+ },
+ {
+  "service": "gh.worldremit",
+  "field": "phone",
+  "value": "030 221 2345",
+  "valid": false,
+  "complete": false,
+  "can_complete": false,
+  "formatted": "0302212345",
+  "reason": "invalid_number",
+  "why": "a landline in Accra, where WorldRemit texts a mobile"
+ },
+ {
+  "service": "et.western_union",
+  "field": "email",
+  "value": "abebe@example.com",
+  "valid": true,
+  "complete": true,
+  "can_complete": true,
+  "formatted": "abebe@example.com",
+  "why": "Western Union needs an email for cash pickup in Ethiopia"
+ },
+ {
+  "service": "et.western_union",
+  "field": "email",
+  "value": "",
+  "valid": false,
+  "complete": false,
+  "can_complete": true,
+  "formatted": "",
+  "reason": "empty",
+  "why": "a required email left empty"
+ },
+ {
+  "service": "kr.western_union",
+  "field": "city",
+  "value": "Seoul",
+  "valid": true,
+  "complete": true,
+  "can_complete": true,
+  "formatted": "Seoul"
+ },
+ {
+  "service": "kr.western_union",
+  "field": "city",
+  "value": "",
+  "valid": true,
+  "complete": true,
+  "can_complete": true,
+  "formatted": "",
+  "why": "an optional city left empty"
+ },
+ {
+  "service": "cg.worldremit",
+  "field": "city",
+  "value": "Pointe-Noire",
+  "valid": true,
+  "complete": true,
+  "can_complete": true,
+  "formatted": "Pointe-Noire",
+  "why": "a city or town"
+ },
+ {
+  "service": "za.worldremit",
+  "field": "email",
+  "value": "",
+  "valid": true,
+  "complete": true,
+  "can_complete": true,
+  "formatted": "",
+  "why": "optional, as at Mukuru; Sikhona needs one"
+ },
+ {
+  "service": "pe.western_union",
+  "field": "address",
+  "value": "Av. Larco 123, Miraflores",
+  "valid": true,
+  "complete": true,
+  "can_complete": true,
+  "formatted": "Av. Larco 123, Miraflores"
+ },
+ {
+  "service": "ng.xoom",
+  "field": "phone",
+  "value": "0803 123 4567",
+  "valid": true,
+  "complete": true,
+  "can_complete": true,
+  "formatted": "+2348031234567",
+  "why": "a Nigerian number, any type"
+ },
+ {
+  "service": "al.remitly",
+  "field": "name",
+  "value": "Arbër Hoxha",
+  "valid": true,
+  "complete": true,
+  "can_complete": true,
+  "formatted": "Arbër Hoxha"
  }
 ]
