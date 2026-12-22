@@ -1,0 +1,28 @@
+{
+    "country": "CN",
+    "services": [
+        {
+            "service": "cn.western_union",
+            "network": "western_union",
+            "name": "Western Union",
+            "provider": "Western Union",
+            "currencies": [
+                "CNY"
+            ],
+            "partners": [],
+            "fields": [
+                {
+                    "name": "name",
+                    "kind": "full_name",
+                    "required": true,
+                    "label": "Receiver's name"
+                }
+            ],
+            "source": {
+                "name": "Western Union: send money to China. Cash pickup at a Western Union agent location; receivers \"can pick up yuan in person\" at more than 27,000 agent locations. The page names no receiver details for cash pickup: the name is required because the receiver collects with ID. No lengths are published.",
+                "url": "https://www.westernunion.com/us/en/send-money-to-china.html",
+                "date": "2026-12-22"
+            }
+        }
+    ]
+}

@@ -1047,5 +1047,12 @@
    "mw.worldremit",
    "mw.xoom"
   ]
+ },
+ {
+  "country": "CN",
+  "currency": "CNY",
+  "services": [
+   "cn.western_union"
+  ]
  }
 ]

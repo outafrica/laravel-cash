@@ -75,6 +75,7 @@ The services each country lists, read on the providers' own pages; [docs/data-so
 | Cameroon | Western Union, Remitly, WorldRemit, Xoom |
 | Central African Republic | Western Union |
 | Chad | Western Union, Xoom |
+| China | Western Union |
 | Comoros | Western Union, Remitly, Xoom |
 | Cook Islands | Western Union |
 | Côte d'Ivoire | Western Union, Remitly, WorldRemit, Xoom |

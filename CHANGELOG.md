@@ -23,6 +23,7 @@
 - Cameroon: Western Union, Remitly, WorldRemit and Xoom.
 - Central African Republic: Western Union.
 - Chad: Western Union and Xoom.
+- China: Western Union.
 - Comoros: Western Union, Remitly and Xoom.
 - Cook Islands: Western Union.
 - Côte d'Ivoire: Western Union, Remitly, WorldRemit and Xoom.
