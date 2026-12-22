@@ -1136,5 +1136,15 @@
    "gt.remitly",
    "gt.worldremit"
   ]
+ },
+ {
+  "country": "MX",
+  "currency": "MXN",
+  "services": [
+   "mx.western_union",
+   "mx.remitly",
+   "mx.worldremit",
+   "mx.xoom"
+  ]
  }
 ]

@@ -648,6 +648,17 @@ Rules the maintainer set on 2026-12-22:
 | `mu.remitly` Remitly | MUR | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Mauritius](https://www.remitly.com/us/en/money-transfer/send-money-to-mauritius) |
 | `mu.xoom` Xoom | MUR | `name`, `address`, `phone` (required) | Mauritius Post Foreign Exchange Co Ltd | [Send money to Mauritius](https://www.xoom.com/mauritius/send-money) |
 
+## Mexico
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `mx.western_union` Western Union | MXN | `name` (required) | none named for cash | [Send money to Mexico](https://www.westernunion.com/us/en/send-money-to-mexico.html) |
+| `mx.remitly` Remitly | MXN | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Mexico](https://www.remitly.com/us/en/money-transfer/send-money-to-mexico) |
+| `mx.worldremit` WorldRemit | MXN | `first_name`, `last_name`, `city`, `phone` mobile (required); `email` (optional) | Farmacias Guadalajara, Walmart, Banorte, Banco Azteca, BBVA Bancomer, Bancoppel, Telecomm Telegrafos, Pagos Intermex, Chedraui, Farmapronto, Soriana, Bodegas Aurrera, Walmart Superama, Waldos | [Cash pickup in Mexico](https://www.worldremit.com/en/mexico/cash-pickup) |
+| `mx.xoom` Xoom | MXN | `name`, `address`, `phone` (required) | Oxxo, Elektra, BanCoppel | [Send money to Mexico](https://www.xoom.com/mexico/send-money) |
+
 ## Moldova
 
 **Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
