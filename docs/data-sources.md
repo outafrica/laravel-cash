@@ -1010,6 +1010,14 @@ Rules the maintainer set on 2026-12-22:
 | `ml.remitly` Remitly | XOF | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Mali](https://www.remitly.com/us/en/money-transfer/send-money-to-mali) |
 | `ml.xoom` Xoom | XOF | `name`, `address`, `phone` (required) | Banque Atlantique, Ecobank, Orabank, BMS | [Send money to Mali](https://www.xoom.com/mali/send-money) |
 
+## Marshall Islands
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `mh.western_union` Western Union | USD | `name` (required) | none named for cash | [Send money to Marshall Islands](https://www.westernunion.com/us/en/send-money-to-marshall-islands.html) |
+
 ## Mauritania
 
 **Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.

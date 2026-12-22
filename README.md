@@ -159,6 +159,7 @@ The services each country lists, read on the providers' own pages; [docs/data-so
 | Malaysia | Western Union, Remitly, Xoom |
 | Maldives | Western Union |
 | Mali | Western Union, Remitly, Xoom |
+| Marshall Islands | Western Union |
 | Mauritania | Remitly |
 | Mauritius | Western Union, Remitly, Xoom |
 | Mexico | Western Union, Remitly, WorldRemit, Xoom |

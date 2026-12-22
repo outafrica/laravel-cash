@@ -1717,5 +1717,12 @@
    "me.remitly",
    "me.xoom"
   ]
+ },
+ {
+  "country": "MH",
+  "currency": "USD",
+  "services": [
+   "mh.western_union"
+  ]
  }
 ]
