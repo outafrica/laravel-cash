@@ -117,3 +117,13 @@ Rules the maintainer set on 2026-12-22:
 | `zm.western_union` Western Union | ZMW | `name` (required) | none named for cash | [Send money to Zambia](https://www.westernunion.com/us/en/send-money-to-zambia.html) |
 | `zm.remitly` Remitly | ZMW | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Zambia](https://www.remitly.com/us/en/money-transfer/send-money-to-zambia) |
 | `zm.xoom` Xoom | ZMW | `name`, `address`, `phone` (required) | Ecobank, Ab Bank | [Send money to Zambia](https://www.xoom.com/zambia/send-money) |
+## Zimbabwe
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `zw.western_union` Western Union | USD | `name` (required) | none named for cash | [Send money to Zimbabwe](https://www.westernunion.com/us/en/send-money-to-zimbabwe.html) |
+| `zw.remitly` Remitly | USD | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Zimbabwe](https://www.remitly.com/us/en/money-transfer/send-money-to-zimbabwe) |
+| `zw.worldremit` WorldRemit | USD | `first_name`, `last_name`, `city`, `phone` mobile (required); `email` (optional) | Steward Bank, HelloPaisa, CBZ, ZB Bank, Quest Financial Services, BancABC, Conticash, Mukuru | [Cash pickup in Zimbabwe](https://www.worldremit.com/en/zimbabwe/cash-pickup) |
+| `zw.xoom` Xoom | USD | `name`, `address`, `phone` (required) | none named for cash | [Send money to Zimbabwe](https://www.xoom.com/zimbabwe/send-money) |

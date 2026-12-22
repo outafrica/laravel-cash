@@ -266,5 +266,15 @@
    "mz.western_union",
    "mz.remitly"
   ]
+ },
+ {
+  "country": "ZW",
+  "currency": "USD",
+  "services": [
+   "zw.western_union",
+   "zw.remitly",
+   "zw.worldremit",
+   "zw.xoom"
+  ]
  }
 ]

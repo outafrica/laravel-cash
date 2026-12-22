@@ -10,7 +10,8 @@
    "SO",
    "TZ",
    "UG",
-   "ZM"
+   "ZM",
+   "ZW"
   ],
   "why": "With no currency: every country with a service."
  },
@@ -31,7 +32,8 @@
   "currency": "USD",
   "countries": [
    "CD",
-   "SO"
+   "SO",
+   "ZW"
   ],
   "why": "No service pays out US dollars yet."
  },
