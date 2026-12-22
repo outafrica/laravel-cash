@@ -483,5 +483,12 @@
   "services": [
    "mr.remitly"
   ]
+ },
+ {
+  "country": "EG",
+  "currency": "USD",
+  "services": [
+   "eg.remitly"
+  ]
  }
 ]

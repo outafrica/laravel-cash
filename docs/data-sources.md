@@ -123,6 +123,17 @@ Rules the maintainer set on 2026-12-22:
 
 - **Xoom** isn't listed: its calculator from the US offers DJF, USD and the page doesn't say which is paid out in cash.
 
+## Egypt
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `eg.remitly` Remitly | USD | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Egypt](https://www.remitly.com/us/en/money-transfer/send-money-to-egypt) |
+
+- **Western Union** isn't listed: its calculator offers USD, EGP and the page doesn't say which is paid out in cash.
+- **Xoom** isn't listed: its calculator from the US offers EGP, USD and the page doesn't say which is paid out in cash.
+
 ## Equatorial Guinea
 
 **Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
