@@ -1648,5 +1648,12 @@
   "services": [
    "gi.western_union"
   ]
+ },
+ {
+  "country": "GU",
+  "currency": "USD",
+  "services": [
+   "gu.western_union"
+  ]
  }
 ]

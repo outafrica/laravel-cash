@@ -71,6 +71,7 @@
 - Gibraltar: Western Union.
 - Greece: Western Union, Remitly and Xoom.
 - Grenada: Western Union.
+- Guam: Western Union.
 - Guatemala: Western Union, Remitly and WorldRemit.
 - Guinea-Bissau: Western Union, Remitly and Xoom.
 - Guinea: Western Union, Remitly, WorldRemit and Xoom.
