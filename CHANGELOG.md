@@ -57,6 +57,7 @@
 - El Salvador: Western Union, Remitly, WorldRemit and Xoom.
 - Equatorial Guinea: Western Union and Remitly.
 - Eritrea: Western Union, Remitly and Xoom.
+- Estonia: Western Union and Remitly.
 - Ethiopia: Western Union, Remitly, WorldRemit and Xoom.
 - Fiji: Western Union, Remitly and Xoom.
 - Finland: Western Union, Remitly and Xoom.

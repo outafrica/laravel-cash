@@ -512,6 +512,15 @@ Rules the maintainer set on 2026-12-22:
 | `er.remitly` Remitly | ERN | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Eritrea](https://www.remitly.com/us/en/money-transfer/send-money-to-eritrea) |
 | `er.xoom` Xoom | ERN | `name`, `address`, `phone` (required) | Himbol | [Send money to Eritrea](https://www.xoom.com/eritrea/send-money) |
 
+## Estonia
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `ee.western_union` Western Union | EUR | `name` (required) | none named for cash | [Send money to Estonia](https://www.westernunion.com/us/en/send-money-to-estonia.html) |
+| `ee.remitly` Remitly | EUR | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Estonia](https://www.remitly.com/us/en/money-transfer/send-money-to-estonia) |
+
 ## Ethiopia
 
 **Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.

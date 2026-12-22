@@ -1596,5 +1596,13 @@
    "cy.western_union",
    "cy.remitly"
   ]
+ },
+ {
+  "country": "EE",
+  "currency": "EUR",
+  "services": [
+   "ee.western_union",
+   "ee.remitly"
+  ]
  }
 ]

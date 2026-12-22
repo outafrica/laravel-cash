@@ -109,6 +109,7 @@ The services each country lists, read on the providers' own pages; [docs/data-so
 | El Salvador | Western Union, Remitly, WorldRemit, Xoom |
 | Equatorial Guinea | Western Union, Remitly |
 | Eritrea | Western Union, Remitly, Xoom |
+| Estonia | Western Union, Remitly |
 | Ethiopia | Western Union, Remitly, WorldRemit, Xoom |
 | Fiji | Western Union, Remitly, Xoom |
 | Finland | Western Union, Remitly, Xoom |
