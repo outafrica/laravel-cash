@@ -10,6 +10,13 @@ Rules the maintainer set on 2026-12-22:
 - A pickup location the sender chooses in the provider's own flow is never a field. The locations the provider's pages name are listed in `partners`, for information.
 - A page that says the recipient's details are "such as" some fields makes none of them required.
 
+Rules for the world run, the same for every provider (2026-12-22):
+
+- A currency is listed when the page ties it to cash pickup, or it is the only payout currency the page's calculator shows. Where the calculator offers several and the page doesn't say which one cash is paid in, the service is left out of that country, and the country's section says so.
+- Western Union's pages for most countries share one text that lists the same ways to receive everywhere, mobile wallets in Australia included, so that text alone doesn't prove cash pickup: such a country is listed only when Western Union's agent locator also lists locations there. Those entries ask only for the receiver's name, as the shared text names no receiver details for cash pickup. Western Union's own pages for some 35 countries say more, and their entries follow them.
+- The pages read are the providers' pages for sending from the United States. A provider's fields from another sending country are the same unless a route says otherwise.
+- A page that shows a currency no longer in use (Bulgaria's lev, the Netherlands Antilles guilder) proves nothing for today's currency, so the service is left out there.
+
 ## Afghanistan
 
 **Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
@@ -1884,3 +1891,64 @@ Rules the maintainer set on 2026-12-22:
 | `zw.remitly` Remitly | USD | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Zimbabwe](https://www.remitly.com/us/en/money-transfer/send-money-to-zimbabwe) |
 | `zw.worldremit` WorldRemit | USD | `first_name`, `last_name`, `city`, `phone` mobile (required); `email` (optional) | Steward Bank, HelloPaisa, CBZ, ZB Bank, Quest Financial Services, BancABC, Conticash, Mukuru | [Cash pickup in Zimbabwe](https://www.worldremit.com/en/zimbabwe/cash-pickup) |
 | `zw.xoom` Xoom | USD | `name`, `address`, `phone` (required) | none named for cash | [Send money to Zimbabwe](https://www.xoom.com/zimbabwe/send-money) |
+
+## Not listed
+
+The world run read Western Union, Remitly, WorldRemit and Xoom, the providers whose public pages can be read. MoneyGram, Ria, Mukuru and LemFi refused automated reading in the Kenya run (HTTP 403) and weren't tried again; Sendwave's country pages weren't found; Small World's domain no longer serves the provider; Sigue says it no longer operates; Intermex pays out only in Latin America and wasn't read in this run. Regional services are for a later run.
+
+## No service yet
+
+The places country-utils lists where no service is listed, and why. A place may still have cash pickup from a provider not read here.
+
+- Algeria: none of the providers read has a page offering cash pickup there.
+- Andorra: Western Union: its agent locator lists no locations there.
+- Anguilla: Western Union: its calculator offers USD, XCD and the page doesn't say which is paid out in cash.
+- Ascension Island: none of the providers read has a page offering cash pickup there.
+- Azerbaijan: Western Union: its calculator offers AZN, USD and the page doesn't say which is paid out in cash.
+- Belarus: none of the providers read has a page offering cash pickup there.
+- Bermuda: none of the providers read has a page offering cash pickup there.
+- Bonaire, Sint Eustatius and Saba: none of the providers read has a page offering cash pickup there.
+- British Indian Ocean Territory: none of the providers read has a page offering cash pickup there.
+- Bulgaria: Remitly: its page shows BGN, a currency no longer in use; Western Union: its calculator offers EUR, BGN and the page doesn't say which is paid out in cash; Xoom: its calculator from the US offers EUR, USD and the page doesn't say which is paid out in cash.
+- Christmas Island: none of the providers read has a page offering cash pickup there.
+- Cocos (Keeling) Islands: none of the providers read has a page offering cash pickup there.
+- Cuba: none of the providers read has a page offering cash pickup there.
+- Curaçao: Western Union: its page shows ANG, a currency no longer in use.
+- Eswatini: none of the providers read has a page offering cash pickup there.
+- Falkland Islands (Malvinas): none of the providers read has a page offering cash pickup there.
+- Faroe Islands: none of the providers read has a page offering cash pickup there.
+- French Polynesia: none of the providers read has a page offering cash pickup there.
+- Greenland: none of the providers read has a page offering cash pickup there.
+- Guadeloupe: Western Union: its agent locator lists no locations there.
+- Guernsey: none of the providers read has a page offering cash pickup there.
+- Holy See: none of the providers read has a page offering cash pickup there.
+- Iceland: Western Union: its calculator offers ISK, EUR and the page doesn't say which is paid out in cash.
+- Iran: none of the providers read has a page offering cash pickup there.
+- Isle of Man: none of the providers read has a page offering cash pickup there.
+- Jersey: none of the providers read has a page offering cash pickup there.
+- Kazakhstan: Western Union: its calculator offers KZT, USD and the page doesn't say which is paid out in cash.
+- Kiribati: none of the providers read has a page offering cash pickup there.
+- Libya: none of the providers read has a page offering cash pickup there.
+- Monaco: none of the providers read has a page offering cash pickup there.
+- New Caledonia: none of the providers read has a page offering cash pickup there.
+- Norfolk Island: none of the providers read has a page offering cash pickup there.
+- North Korea: none of the providers read has a page offering cash pickup there.
+- Palestine: none of the providers read has a page offering cash pickup there.
+- Russian Federation: none of the providers read has a page offering cash pickup there.
+- Saint Barthélemy: none of the providers read has a page offering cash pickup there.
+- Saint Helena, Ascension and Tristan da Cunha: none of the providers read has a page offering cash pickup there.
+- Saint Martin (French part): none of the providers read has a page offering cash pickup there.
+- Saint Pierre and Miquelon: none of the providers read has a page offering cash pickup there.
+- San Marino: none of the providers read has a page offering cash pickup there.
+- Sao Tome and Principe: none of the providers read has a page offering cash pickup there.
+- Sint Maarten (Dutch part): Western Union: its calculator offers ANG, USD and the page doesn't say which is paid out in cash.
+- South Sudan: none of the providers read has a page offering cash pickup there.
+- Svalbard and Jan Mayen: none of the providers read has a page offering cash pickup there.
+- Syrian Arab Republic: none of the providers read has a page offering cash pickup there.
+- Tokelau: none of the providers read has a page offering cash pickup there.
+- Tristan da Cunha: none of the providers read has a page offering cash pickup there.
+- Tuvalu: none of the providers read has a page offering cash pickup there.
+- Venezuela: Western Union: its calculator shows no currency, and Venezuela pays out in more than one.
+- Wallis and Futuna: none of the providers read has a page offering cash pickup there.
+- Western Sahara: none of the providers read has a page offering cash pickup there.
+- Åland Islands: none of the providers read has a page offering cash pickup there.

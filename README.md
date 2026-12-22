@@ -16,7 +16,7 @@ It works offline and never sends what users type anywhere. Every entry comes fro
 
 It never handles amounts, compliance fields such as the sender's identity or the purpose of a payment, the pickup code a provider issues, or agent locations, and it never calls a provider or routes a payment. Compliance fields come with the integration rules of each payout corridor an app enables.
 
-**Status:** in development. Kenya has data; the rest of the world comes before the first release. [docs/answers.md](docs/answers.md) is the contract.
+**Status:** in development, before its first release. 193 countries have data from Western Union, Remitly, WorldRemit and Xoom; [docs/data-sources.md](docs/data-sources.md) names the places with none yet. [docs/answers.md](docs/answers.md) is the contract.
 
 ## What you need
 
