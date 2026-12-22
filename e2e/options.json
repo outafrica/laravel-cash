@@ -1604,5 +1604,12 @@
    "ee.western_union",
    "ee.remitly"
   ]
+ },
+ {
+  "country": "FM",
+  "currency": "USD",
+  "services": [
+   "fm.western_union"
+  ]
  }
 ]

@@ -152,6 +152,7 @@ The services each country lists, read on the providers' own pages; [docs/data-so
 | Mauritania | Remitly |
 | Mauritius | Western Union, Remitly, Xoom |
 | Mexico | Western Union, Remitly, WorldRemit, Xoom |
+| Micronesia | Western Union |
 | Moldova | Remitly |
 | Mongolia | Remitly, Xoom |
 | Morocco | Western Union, Remitly, WorldRemit, Xoom |

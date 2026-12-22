@@ -950,6 +950,14 @@ Rules the maintainer set on 2026-12-22:
 | `mx.worldremit` WorldRemit | MXN | `first_name`, `last_name`, `city`, `phone` mobile (required); `email` (optional) | Farmacias Guadalajara, Walmart, Banorte, Banco Azteca, BBVA Bancomer, Bancoppel, Telecomm Telegrafos, Pagos Intermex, Chedraui, Farmapronto, Soriana, Bodegas Aurrera, Walmart Superama, Waldos | [Cash pickup in Mexico](https://www.worldremit.com/en/mexico/cash-pickup) |
 | `mx.xoom` Xoom | MXN | `name`, `address`, `phone` (required) | Oxxo, Elektra, BanCoppel | [Send money to Mexico](https://www.xoom.com/mexico/send-money) |
 
+## Micronesia
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `fm.western_union` Western Union | USD | `name` (required) | none named for cash | [Send money to Micronesia](https://www.westernunion.com/us/en/send-money-to-micronesia.html) |
+
 ## Moldova
 
 **Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
