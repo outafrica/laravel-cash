@@ -58,6 +58,7 @@
 - Nepal: Western Union, Remitly, WorldRemit and Xoom.
 - Niger: Western Union, Remitly and Xoom.
 - Nigeria: Western Union, Remitly and Xoom.
+- Oman: Western Union, Remitly and Xoom.
 - Pakistan: Western Union, Remitly, WorldRemit and Xoom.
 - Philippines: Western Union, Remitly and WorldRemit.
 - Qatar: Western Union, Remitly, WorldRemit and Xoom.

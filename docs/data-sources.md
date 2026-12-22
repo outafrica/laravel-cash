@@ -537,6 +537,16 @@ Rules the maintainer set on 2026-12-22:
 | `ng.remitly` Remitly | NGN | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Nigeria](https://www.remitly.com/us/en/money-transfer/send-money-to-nigeria) |
 | `ng.xoom` Xoom | NGN | `name`, `address`, `phone` (required) | First Bank, Ecobank, Skye Bank | [Send money to Nigeria](https://www.xoom.com/nigeria/send-money) |
 
+## Oman
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `om.western_union` Western Union | OMR | `name` (required) | none named for cash | [Send money to Oman](https://www.westernunion.com/us/en/send-money-to-oman.html) |
+| `om.remitly` Remitly | OMR | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Oman](https://www.remitly.com/us/en/money-transfer/send-money-to-oman) |
+| `om.xoom` Xoom | OMR | `name`, `address`, `phone` (required) | Al Jadeed Exchange | [Send money to Oman](https://www.xoom.com/oman/send-money) |
+
 ## Pakistan
 
 **Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.

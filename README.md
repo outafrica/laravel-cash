@@ -110,6 +110,7 @@ The services each country lists, read on the providers' own pages; [docs/data-so
 | Nepal | Western Union, Remitly, WorldRemit, Xoom |
 | Niger | Western Union, Remitly, Xoom |
 | Nigeria | Western Union, Remitly, Xoom |
+| Oman | Western Union, Remitly, Xoom |
 | Pakistan | Western Union, Remitly, WorldRemit, Xoom |
 | Philippines | Western Union, Remitly, WorldRemit |
 | Qatar | Western Union, Remitly, WorldRemit, Xoom |

@@ -885,5 +885,14 @@
   "services": [
    "il.remitly"
   ]
+ },
+ {
+  "country": "OM",
+  "currency": "OMR",
+  "services": [
+   "om.western_union",
+   "om.remitly",
+   "om.xoom"
+  ]
  }
 ]
