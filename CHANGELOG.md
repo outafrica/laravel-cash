@@ -74,5 +74,6 @@
 - Uganda: Western Union, Remitly, WorldRemit and Xoom.
 - United Arab Emirates: Western Union, Remitly and Xoom.
 - Vietnam: Western Union and Remitly.
+- Yemen: Western Union.
 - Zambia: Western Union, Remitly and Xoom.
 - Zimbabwe: Western Union, Remitly, WorldRemit and Xoom.

@@ -126,6 +126,7 @@ The services each country lists, read on the providers' own pages; [docs/data-so
 | Uganda | Western Union, Remitly, WorldRemit, Xoom |
 | United Arab Emirates | Western Union, Remitly, Xoom |
 | Vietnam | Western Union, Remitly |
+| Yemen | Western Union |
 | Zambia | Western Union, Remitly, Xoom |
 | Zimbabwe | Western Union, Remitly, WorldRemit, Xoom |
 

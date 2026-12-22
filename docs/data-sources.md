@@ -701,6 +701,14 @@ Rules the maintainer set on 2026-12-22:
 
 - **Xoom** isn't listed: its calculator from the US offers VND, USD and the page doesn't say which is paid out in cash.
 
+## Yemen
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `ye.western_union` Western Union | USD | `name` (required) | none named for cash | [Send money to Yemen](https://www.westernunion.com/us/en/send-money-to-yemen.html) |
+
 ## Zambia
 
 **Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.

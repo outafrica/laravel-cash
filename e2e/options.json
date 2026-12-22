@@ -825,5 +825,12 @@
    "ae.remitly",
    "ae.xoom"
   ]
+ },
+ {
+  "country": "YE",
+  "currency": "USD",
+  "services": [
+   "ye.western_union"
+  ]
  }
 ]
