@@ -622,6 +622,17 @@ Rules the maintainer set on 2026-12-22:
 | `ug.remitly` Remitly | UGX | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Uganda](https://www.remitly.com/us/en/money-transfer/send-money-to-uganda) |
 | `ug.worldremit` WorldRemit | UGX | `first_name`, `last_name`, `city`, `phone` mobile (required); `email` (optional) | Shumuk Forex Bureau, La-Cedri Bureau de Change, City Forex Bureau, Finca, Pride Microfinance, Diamond Trust Bank, Guild Frank Forex Bureau, DFCU Bank, Finance Trust Bank | [Cash pickup in Uganda](https://www.worldremit.com/en/uganda/cash-pickup) |
 | `ug.xoom` Xoom | UGX | `name`, `address`, `phone` (required) | Cairo International Bank, Pay Uganda | [Send money to Uganda](https://www.xoom.com/uganda/send-money) |
+## Vietnam
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `vn.western_union` Western Union | VND | `name` (required) | none named for cash | [Send money to Vietnam](https://www.westernunion.com/us/en/send-money-to-vietnam.html) |
+| `vn.remitly` Remitly | VND | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Vietnam](https://www.remitly.com/us/en/money-transfer/send-money-to-vietnam) |
+
+- **Xoom** isn't listed: its calculator from the US offers VND, USD and the page doesn't say which is paid out in cash.
+
 ## Zambia
 
 **Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.

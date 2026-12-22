@@ -747,5 +747,13 @@
    "th.remitly",
    "th.xoom"
   ]
+ },
+ {
+  "country": "VN",
+  "currency": "VND",
+  "services": [
+   "vn.western_union",
+   "vn.remitly"
+  ]
  }
 ]
