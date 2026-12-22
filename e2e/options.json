@@ -596,5 +596,15 @@
    "bd.worldremit",
    "bd.xoom"
   ]
+ },
+ {
+  "country": "PK",
+  "currency": "PKR",
+  "services": [
+   "pk.western_union",
+   "pk.remitly",
+   "pk.worldremit",
+   "pk.xoom"
+  ]
  }
 ]
