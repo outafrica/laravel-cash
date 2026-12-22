@@ -180,6 +180,7 @@
 - Trinidad and Tobago: Western Union, Remitly and Xoom.
 - Tunisia: Western Union, Remitly, WorldRemit and Xoom.
 - Turkey: Remitly and WorldRemit.
+- Turks and Caicos Islands: Western Union.
 - Uganda: Western Union, Remitly, WorldRemit and Xoom.
 - United Arab Emirates: Western Union, Remitly and Xoom.
 - United Kingdom: Remitly and Xoom.
