@@ -1004,5 +1004,13 @@
   "services": [
    "ck.western_union"
   ]
+ },
+ {
+  "country": "WS",
+  "currency": "WST",
+  "services": [
+   "ws.western_union",
+   "ws.remitly"
+  ]
  }
 ]

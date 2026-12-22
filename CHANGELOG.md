@@ -73,6 +73,7 @@
 - Qatar: Western Union, Remitly, WorldRemit and Xoom.
 - Republic of the Congo: Western Union, Remitly and WorldRemit.
 - Rwanda: Remitly, WorldRemit and Xoom.
+- Samoa: Western Union and Remitly.
 - Senegal: Western Union, Remitly, WorldRemit and Xoom.
 - Seychelles: Western Union, Remitly and Xoom.
 - Sierra Leone: Western Union, Remitly and WorldRemit.
