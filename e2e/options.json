@@ -532,5 +532,14 @@
   "services": [
    "na.western_union"
   ]
+ },
+ {
+  "country": "GW",
+  "currency": "XOF",
+  "services": [
+   "gw.western_union",
+   "gw.remitly",
+   "gw.xoom"
+  ]
  }
 ]

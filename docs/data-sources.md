@@ -206,6 +206,16 @@ Rules the maintainer set on 2026-12-22:
 | `gn.worldremit` WorldRemit | GNF | `first_name`, `last_name`, `city`, `phone` mobile (required); `email` (optional) | Afro International | [Cash pickup in Guinea](https://www.worldremit.com/en/guinea-conakry/cash-pickup) |
 | `gn.xoom` Xoom | GNF | `name`, `address`, `phone` (required) | Jalloh, Wely Transfert, Afro International | [Send money to Guinea](https://www.xoom.com/guinea/send-money) |
 
+## Guinea-Bissau
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `gw.western_union` Western Union | XOF | `name` (required) | none named for cash | [Send money to Guinea-Bissau](https://www.westernunion.com/us/en/send-money-to-guinea-bissau.html) |
+| `gw.remitly` Remitly | XOF | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Guinea-Bissau](https://www.remitly.com/us/en/money-transfer/send-money-to-guinea-bissau) |
+| `gw.xoom` Xoom | XOF | `name`, `address`, `phone` (required) | Orabank | [Send money to Guinea-Bissau](https://www.xoom.com/guinea-bissau/send-money) |
+
 ## Kenya
 
 **Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them.

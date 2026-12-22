@@ -24,6 +24,7 @@
 - Gabon: Western Union, Remitly and Xoom.
 - Gambia: Western Union, Remitly, WorldRemit and Xoom.
 - Ghana: Western Union, Remitly, WorldRemit and Xoom.
+- Guinea-Bissau: Western Union, Remitly and Xoom.
 - Guinea: Western Union, Remitly, WorldRemit and Xoom.
 - Kenya: Western Union, Remitly, WorldRemit and Xoom.
 - Lesotho: Western Union and Remitly.
