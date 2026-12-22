@@ -173,6 +173,7 @@ The services each country lists, read on the providers' own pages; [docs/data-so
 | Sierra Leone | Western Union, Remitly, WorldRemit |
 | Singapore | Western Union, Xoom |
 | Slovakia | Western Union |
+| Slovenia | Western Union |
 | Solomon Islands | Western Union |
 | Somalia | Remitly, WorldRemit |
 | South Africa | Western Union, Remitly, WorldRemit |

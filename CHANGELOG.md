@@ -121,6 +121,7 @@
 - Sierra Leone: Western Union, Remitly and WorldRemit.
 - Singapore: Western Union and Xoom.
 - Slovakia: Western Union.
+- Slovenia: Western Union.
 - Solomon Islands: Western Union.
 - Somalia: Remitly and WorldRemit.
 - South Africa: Western Union, Remitly and WorldRemit.

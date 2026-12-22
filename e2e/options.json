@@ -1480,5 +1480,12 @@
   "services": [
    "rs.remitly"
   ]
+ },
+ {
+  "country": "SI",
+  "currency": "EUR",
+  "services": [
+   "si.western_union"
+  ]
  }
 ]

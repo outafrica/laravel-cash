@@ -1170,6 +1170,14 @@ Rules the maintainer set on 2026-12-22:
 |---|---|---|---|---|
 | `sk.western_union` Western Union | EUR | `name` (required) | none named for cash | [Send money to Slovakia](https://www.westernunion.com/us/en/send-money-to-slovakia.html) |
 
+## Slovenia
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `si.western_union` Western Union | EUR | `name` (required) | none named for cash | [Send money to Slovenia](https://www.westernunion.com/us/en/send-money-to-slovenia.html) |
+
 ## Solomon Islands
 
 **Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
