@@ -160,6 +160,7 @@ The services each country lists, read on the providers' own pages; [docs/data-so
 | Maldives | Western Union |
 | Mali | Western Union, Remitly, Xoom |
 | Marshall Islands | Western Union |
+| Martinique | Xoom |
 | Mauritania | Remitly |
 | Mauritius | Western Union, Remitly, Xoom |
 | Mexico | Western Union, Remitly, WorldRemit, Xoom |

@@ -1018,6 +1018,16 @@ Rules the maintainer set on 2026-12-22:
 |---|---|---|---|---|
 | `mh.western_union` Western Union | USD | `name` (required) | none named for cash | [Send money to Marshall Islands](https://www.westernunion.com/us/en/send-money-to-marshall-islands.html) |
 
+## Martinique
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `mq.xoom` Xoom | EUR | `name`, `address`, `phone` (required) | Business Informatique Communication Internet, Video Game Online De Valmer V G O De Valmer, Founajuice | [Send money to Martinique](https://www.xoom.com/martinique/send-money) |
+
+- **Western Union** isn't listed: its agent locator lists no locations there.
+
 ## Mauritania
 
 **Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.

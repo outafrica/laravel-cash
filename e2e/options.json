@@ -1738,5 +1738,12 @@
   "services": [
    "mp.western_union"
   ]
+ },
+ {
+  "country": "MQ",
+  "currency": "EUR",
+  "services": [
+   "mq.xoom"
+  ]
  }
 ]
