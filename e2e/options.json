@@ -1298,5 +1298,12 @@
   "services": [
    "sr.western_union"
   ]
+ },
+ {
+  "country": "UY",
+  "currency": "UYU",
+  "services": [
+   "uy.remitly"
+  ]
  }
 ]

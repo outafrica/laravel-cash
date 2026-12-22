@@ -1178,6 +1178,17 @@ Rules the maintainer set on 2026-12-22:
 | `ae.remitly` Remitly | AED | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to United Arab Emirates](https://www.remitly.com/us/en/money-transfer/send-money-to-united-arab-emirates) |
 | `ae.xoom` Xoom | AED | `name`, `address`, `phone` (required) | IME - Ria | [Send money to United Arab Emirates](https://www.xoom.com/united-arab-emirates/send-money) |
 
+## Uruguay
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `uy.remitly` Remitly | UYU | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Uruguay](https://www.remitly.com/us/en/money-transfer/send-money-to-uruguay) |
+
+- **Western Union** isn't listed: its calculator offers UYU, USD and the page doesn't say which is paid out in cash.
+- **Xoom** isn't listed: its calculator from the US offers UYU, USD and the page doesn't say which is paid out in cash.
+
 ## Uzbekistan
 
 **Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
