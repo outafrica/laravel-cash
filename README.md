@@ -109,6 +109,7 @@ The services each country lists, read on the providers' own pages; [docs/data-so
 | Senegal | Western Union, Remitly, WorldRemit, Xoom |
 | Seychelles | Western Union, Remitly, Xoom |
 | Sierra Leone | Western Union, Remitly, WorldRemit |
+| Singapore | Western Union, Xoom |
 | Somalia | Remitly, WorldRemit |
 | South Africa | Western Union, Remitly, WorldRemit |
 | Sri Lanka | Western Union, Remitly, WorldRemit |

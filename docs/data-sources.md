@@ -533,6 +533,15 @@ Rules the maintainer set on 2026-12-22:
 | `sl.remitly` Remitly | SLE | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Sierra Leone](https://www.remitly.com/us/en/money-transfer/send-money-to-sierra-leone) |
 | `sl.worldremit` WorldRemit | SLE | `first_name`, `last_name`, `city`, `phone` mobile (required); `email` (optional) | Afro International | [Cash pickup in Sierra Leone](https://www.worldremit.com/en/sierra-leone/cash-pickup) |
 
+## Singapore
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `sg.western_union` Western Union | SGD | `name` (required) | none named for cash | [Send money to Singapore](https://www.westernunion.com/us/en/send-money-to-singapore.html) |
+| `sg.xoom` Xoom | SGD | `name`, `address`, `phone` (required) | BKK Forex, Ameertech, Mass Express and Remittance and Exchange | [Send money to Singapore](https://www.xoom.com/singapore/send-money) |
+
 ## Somalia
 
 **Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.

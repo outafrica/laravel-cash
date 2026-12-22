@@ -730,5 +730,13 @@
   "services": [
    "ph.worldremit"
   ]
+ },
+ {
+  "country": "SG",
+  "currency": "SGD",
+  "services": [
+   "sg.western_union",
+   "sg.xoom"
+  ]
  }
 ]

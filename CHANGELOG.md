@@ -57,6 +57,7 @@
 - Senegal: Western Union, Remitly, WorldRemit and Xoom.
 - Seychelles: Western Union, Remitly and Xoom.
 - Sierra Leone: Western Union, Remitly and WorldRemit.
+- Singapore: Western Union and Xoom.
 - Somalia: Remitly and WorldRemit.
 - South Africa: Western Union, Remitly and WorldRemit.
 - Sri Lanka: Western Union, Remitly and WorldRemit.
