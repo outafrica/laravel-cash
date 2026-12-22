@@ -174,6 +174,7 @@ The services each country lists, read on the providers' own pages; [docs/data-so
 | Mozambique | Western Union, Remitly |
 | Myanmar | Western Union, Remitly |
 | Namibia | Western Union |
+| Nauru | Western Union |
 | Nepal | Western Union, Remitly, WorldRemit, Xoom |
 | Netherlands | Western Union, Remitly, Xoom |
 | Nicaragua | Western Union, Remitly, WorldRemit, Xoom |

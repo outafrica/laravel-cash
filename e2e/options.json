@@ -1759,5 +1759,12 @@
   "services": [
    "mt.western_union"
   ]
+ },
+ {
+  "country": "NR",
+  "currency": "AUD",
+  "services": [
+   "nr.western_union"
+  ]
  }
 ]

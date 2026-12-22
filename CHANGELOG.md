@@ -122,6 +122,7 @@
 - Mozambique: Western Union and Remitly.
 - Myanmar: Western Union and Remitly.
 - Namibia: Western Union.
+- Nauru: Western Union.
 - Nepal: Western Union, Remitly, WorldRemit and Xoom.
 - Netherlands: Western Union, Remitly and Xoom.
 - Nicaragua: Western Union, Remitly, WorldRemit and Xoom.

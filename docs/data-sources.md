@@ -1152,6 +1152,14 @@ Rules the maintainer set on 2026-12-22:
 |---|---|---|---|---|
 | `na.western_union` Western Union | NAD | `name` (required) | none named for cash | [Send money to Namibia](https://www.westernunion.com/us/en/send-money-to-namibia.html) |
 
+## Nauru
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `nr.western_union` Western Union | AUD | `name` (required) | none named for cash | [Send money to Nauru](https://www.westernunion.com/us/en/send-money-to-nauru.html) |
+
 ## Nepal
 
 **Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
