@@ -9,6 +9,7 @@
 - Afghanistan: Western Union.
 - Albania: Remitly.
 - Angola: Western Union and Remitly.
+- Antigua and Barbuda: Western Union, Remitly and Xoom.
 - Argentina: Western Union, Remitly, WorldRemit and Xoom.
 - Armenia: Remitly.
 - Australia: Western Union, Remitly and Xoom.
