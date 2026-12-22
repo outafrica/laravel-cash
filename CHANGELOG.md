@@ -12,6 +12,7 @@
 - Argentina: Western Union, Remitly, WorldRemit and Xoom.
 - Armenia: Remitly.
 - Australia: Western Union, Remitly and Xoom.
+- Austria: Western Union and Xoom.
 - Bahamas: Western Union and Remitly.
 - Bahrain: Western Union, Remitly and Xoom.
 - Bangladesh: Western Union, Remitly, WorldRemit and Xoom.

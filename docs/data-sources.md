@@ -68,6 +68,15 @@ Rules the maintainer set on 2026-12-22:
 | `au.remitly` Remitly | AUD | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Australia](https://www.remitly.com/us/en/money-transfer/send-money-to-australia) |
 | `au.xoom` Xoom | AUD | `name`, `address`, `phone` (required) | Ria | [Send money to Australia](https://www.xoom.com/australia/send-money) |
 
+## Austria
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `at.western_union` Western Union | EUR | `name` (required) | none named for cash | [Send money to Austria](https://www.westernunion.com/us/en/send-money-to-austria.html) |
+| `at.xoom` Xoom | EUR | `name`, `address`, `phone` (required) | Ria | [Send money to Austria](https://www.xoom.com/austria/send-money) |
+
 ## Bahamas
 
 **Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.

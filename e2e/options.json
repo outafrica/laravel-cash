@@ -1496,5 +1496,13 @@
    "es.remitly",
    "es.xoom"
   ]
+ },
+ {
+  "country": "AT",
+  "currency": "EUR",
+  "services": [
+   "at.western_union",
+   "at.xoom"
+  ]
  }
 ]
