@@ -208,5 +208,13 @@
    "rw.worldremit",
    "rw.xoom"
   ]
+ },
+ {
+  "country": "BI",
+  "currency": "BIF",
+  "services": [
+   "bi.remitly",
+   "bi.xoom"
+  ]
  }
 ]

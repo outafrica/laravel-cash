@@ -10,6 +10,17 @@ Rules the maintainer set on 2026-12-22:
 - A pickup location the sender chooses in the provider's own flow is never a field. The locations the provider's pages name are listed in `partners`, for information.
 - A page that says the recipient's details are "such as" some fields makes none of them required.
 
+## Burundi
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `bi.remitly` Remitly | BIF | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Burundi](https://www.remitly.com/us/en/money-transfer/send-money-to-burundi) |
+| `bi.xoom` Xoom | BIF | `name`, `address`, `phone` (required) | Regie Nationale des Postes, Mutec | [Send money to Burundi](https://www.xoom.com/burundi/send-money) |
+
+- **Western Union** isn't listed: its calculator offers BIF, USD and the page doesn't say which is paid out in cash.
+
 ## Kenya
 
 **Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them.
