@@ -1101,5 +1101,12 @@
   "services": [
    "bb.western_union"
   ]
+ },
+ {
+  "country": "DM",
+  "currency": "XCD",
+  "services": [
+   "dm.western_union"
+  ]
  }
 ]
