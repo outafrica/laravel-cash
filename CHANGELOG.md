@@ -21,6 +21,7 @@
 - Madagascar: Western Union, Remitly and Xoom.
 - Mali: Western Union, Remitly and Xoom.
 - Mozambique: Western Union and Remitly.
+- Niger: Western Union, Remitly and Xoom.
 - Republic of the Congo: Western Union, Remitly and WorldRemit.
 - Rwanda: Remitly, WorldRemit and Xoom.
 - Senegal: Western Union, Remitly, WorldRemit and Xoom.

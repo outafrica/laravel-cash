@@ -398,5 +398,14 @@
    "gn.worldremit",
    "gn.xoom"
   ]
+ },
+ {
+  "country": "NE",
+  "currency": "XOF",
+  "services": [
+   "ne.western_union",
+   "ne.remitly",
+   "ne.xoom"
+  ]
  }
 ]

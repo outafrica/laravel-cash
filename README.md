@@ -73,6 +73,7 @@ The services each country lists, read on the providers' own pages; [docs/data-so
 | Madagascar | Western Union, Remitly, Xoom |
 | Mali | Western Union, Remitly, Xoom |
 | Mozambique | Western Union, Remitly |
+| Niger | Western Union, Remitly, Xoom |
 | Republic of the Congo | Western Union, Remitly, WorldRemit |
 | Rwanda | Remitly, WorldRemit, Xoom |
 | Senegal | Western Union, Remitly, WorldRemit, Xoom |
