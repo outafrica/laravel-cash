@@ -1127,5 +1127,14 @@
    "sv.worldremit",
    "sv.xoom"
   ]
+ },
+ {
+  "country": "GT",
+  "currency": "GTQ",
+  "services": [
+   "gt.western_union",
+   "gt.remitly",
+   "gt.worldremit"
+  ]
  }
 ]

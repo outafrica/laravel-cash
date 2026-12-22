@@ -94,6 +94,7 @@ The services each country lists, read on the providers' own pages; [docs/data-so
 | Gabon | Western Union, Remitly, Xoom |
 | Gambia | Western Union, Remitly, WorldRemit, Xoom |
 | Ghana | Western Union, Remitly, WorldRemit, Xoom |
+| Guatemala | Western Union, Remitly, WorldRemit |
 | Guinea | Western Union, Remitly, WorldRemit, Xoom |
 | Guinea-Bissau | Western Union, Remitly, Xoom |
 | Guyana | Western Union, Remitly, Xoom |
