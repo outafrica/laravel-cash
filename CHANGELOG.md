@@ -69,6 +69,7 @@
 - Indonesia: Western Union, Remitly, WorldRemit and Xoom.
 - Iraq: Western Union.
 - Israel: Remitly.
+- Italy: Western Union, Remitly and Xoom.
 - Jamaica: Western Union, Remitly and WorldRemit.
 - Japan: Western Union and Remitly.
 - Jordan: Western Union and Remitly.
