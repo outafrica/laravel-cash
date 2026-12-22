@@ -829,6 +829,16 @@ Rules the maintainer set on 2026-12-22:
 |---|---|---|---|---|
 | `tl.remitly` Remitly | USD | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Timor-Leste](https://www.remitly.com/us/en/money-transfer/send-money-to-timor-leste) |
 
+## Tonga
+
+**Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.
+
+| Service | Currency | Fields | Partners | Source |
+|---|---|---|---|---|
+| `to.western_union` Western Union | TOP | `name` (required) | none named for cash | [Send money to Tonga](https://www.westernunion.com/us/en/send-money-to-tonga.html) |
+| `to.remitly` Remitly | TOP | `name` (required); `address`, `phone` (optional) | none named for cash | [Send money to Tonga](https://www.remitly.com/us/en/money-transfer/send-money-to-tonga) |
+| `to.xoom` Xoom | TOP | `name`, `address`, `phone` (required) | Rowena Financial Services | [Send money to Tonga](https://www.xoom.com/tonga/send-money) |
+
 ## Tunisia
 
 **Status:** read on the providers' sites on 2026-12-22, for the maintainer's approval with the pull request that adds them. Why each field is required or optional is in the entry's source `name`.

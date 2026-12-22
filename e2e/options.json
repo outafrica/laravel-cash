@@ -1012,5 +1012,14 @@
    "ws.western_union",
    "ws.remitly"
   ]
+ },
+ {
+  "country": "TO",
+  "currency": "TOP",
+  "services": [
+   "to.western_union",
+   "to.remitly",
+   "to.xoom"
+  ]
  }
 ]
