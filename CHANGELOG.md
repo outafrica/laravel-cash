@@ -135,6 +135,7 @@
 - Norway: Western Union and Xoom.
 - Oman: Western Union, Remitly and Xoom.
 - Pakistan: Western Union, Remitly, WorldRemit and Xoom.
+- Palau: Western Union.
 - Panama: Western Union, Remitly and WorldRemit.
 - Papua New Guinea: Western Union.
 - Paraguay: Remitly and WorldRemit.

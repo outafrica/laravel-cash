@@ -187,6 +187,7 @@ The services each country lists, read on the providers' own pages; [docs/data-so
 | Norway | Western Union, Xoom |
 | Oman | Western Union, Remitly, Xoom |
 | Pakistan | Western Union, Remitly, WorldRemit, Xoom |
+| Palau | Western Union |
 | Panama | Western Union, Remitly, WorldRemit |
 | Papua New Guinea | Western Union |
 | Paraguay | Remitly, WorldRemit |

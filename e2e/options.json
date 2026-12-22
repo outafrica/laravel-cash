@@ -1790,5 +1790,12 @@
    "pr.remitly",
    "pr.xoom"
   ]
+ },
+ {
+  "country": "PW",
+  "currency": "USD",
+  "services": [
+   "pw.western_union"
+  ]
  }
 ]

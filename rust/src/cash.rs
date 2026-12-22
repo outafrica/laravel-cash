@@ -159,6 +159,7 @@ pub(crate) const FILES: &[&str] = &[
     include_str!("../data/pl.json"),
     include_str!("../data/pr.json"),
     include_str!("../data/pt.json"),
+    include_str!("../data/pw.json"),
     include_str!("../data/py.json"),
     include_str!("../data/qa.json"),
     include_str!("../data/ro.json"),
