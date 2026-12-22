@@ -85,6 +85,7 @@ The services each country lists, read on the providers' own pages; [docs/data-so
 | Mauritania | Remitly |
 | Morocco | Western Union, Remitly, WorldRemit, Xoom |
 | Mozambique | Western Union, Remitly |
+| Namibia | Western Union |
 | Niger | Western Union, Remitly, Xoom |
 | Republic of the Congo | Western Union, Remitly, WorldRemit |
 | Rwanda | Remitly, WorldRemit, Xoom |

@@ -525,5 +525,12 @@
    "ao.western_union",
    "ao.remitly"
   ]
+ },
+ {
+  "country": "NA",
+  "currency": "NAD",
+  "services": [
+   "na.western_union"
+  ]
  }
 ]
