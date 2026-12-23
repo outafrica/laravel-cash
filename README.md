@@ -1,5 +1,6 @@
 # Laravel Cash
 
+[![OpenSSF Best Practices](https://www.bestpractices.dev/projects/18595/badge)](https://www.bestpractices.dev/projects/18595)
 [![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/outafrica/laravel-cash/badge)](https://scorecard.dev/viewer/?uri=github.com/outafrica/laravel-cash)
 
 The fields a cash pickup payout needs, such as the recipient's name exactly as on their ID, and checks for what users type into them, for Laravel apps in PHP, Rust and Go, with the same answers in all three.
